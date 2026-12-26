@@ -10,6 +10,8 @@ import importlib, json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "content"))
 C = importlib.import_module(sys.argv[1] if len(sys.argv) > 1 else "school_erp")
+for d in ("stage", "specs", "texts", "groups"):
+    os.makedirs(os.path.join(HERE, d), exist_ok=True)
 F = C.FOLDER
 SR = open(os.path.join(HERE, "sr.tpl.html"), encoding="utf-8").read()
 LV = open(os.path.join(HERE, "lv.tpl.html"), encoding="utf-8").read()
