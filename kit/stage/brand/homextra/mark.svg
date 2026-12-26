@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <!-- HomeXtra (Doorstep theme): a house outline on a graphite tile, the door in hazard yellow, the roof in safety orange. -->
+  <rect width="32" height="32" rx="8" fill="#16191d"/>
+  <path d="M5.5 15.5 16 6.8l10.5 8.7" stroke="#fb8c4a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M8.8 13.8V25h14.4V13.8" stroke="#ffffff" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="13.4" y="17.2" width="5.2" height="7.8" rx="1.2" fill="#f4bf3a"/>
+  <circle cx="17.3" cy="21.3" r=".8" fill="#16191d"/>
+</svg>

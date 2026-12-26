@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><title>Counter</title><defs><linearGradient id="posag" x1="40" y1="20" x2="470" y2="500" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#06b6d4"/><stop offset=".55" stop-color="#0e7490"/><stop offset="1" stop-color="#0b1220"/></linearGradient>
+      <radialGradient id="posah" cx="150" cy="70" r="380" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity=".34"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+      <clipPath id="posac"><rect x="16" y="16" width="480" height="480" rx="120"/></clipPath></defs><g clip-path="url(#posac)"><rect width="512" height="512" fill="url(#posag)"/><rect width="512" height="512" fill="url(#posah)"/></g>
+      <g transform="translate(126 136) scale(10.833333333333334)" fill="none" stroke="#000" stroke-opacity=".22" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2" />
+  <path d="M17 3h2a2 2 0 0 1 2 2v2" />
+  <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
+  <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
+  <path d="M8 7v10" />
+  <path d="M12 7v10" />
+  <path d="M17 7v10" /></g>
+      <g transform="translate(126 126) scale(10.833333333333334)" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2" />
+  <path d="M17 3h2a2 2 0 0 1 2 2v2" />
+  <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
+  <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
+  <path d="M8 7v10" />
+  <path d="M12 7v10" />
+  <path d="M17 7v10" /></g></svg>

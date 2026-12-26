@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><title>GetShorts Reel</title><defs>
+    <linearGradient id="rg" x1="40" y1="30" x2="480" y2="490" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff6a5b"/><stop offset=".22" stop-color="#ff4d6d"/><stop offset=".58" stop-color="#c026d3"/><stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <radialGradient id="rh" cx="140" cy="80" r="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rp" x1="200" y1="190" x2="330" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff4d6d"/><stop offset="1" stop-color="#c026d3"/>
+    </linearGradient>
+    <filter id="rs" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#2a0420" flood-opacity=".35"/></filter></defs><rect x="16" y="16" width="480" height="480" rx="120" fill="url(#rg)"/><rect x="16" y="16" width="480" height="480" rx="120" fill="url(#rh)"/><g transform="translate(256 256) scale(1) translate(-256 -256)">
+      <g transform="rotate(-8 256 256)" filter="url(#rs)"><rect x="160" y="104" width="192" height="304" rx="44" fill="#ffffff"/></g>
+      <g transform="rotate(-8 256 256)"><rect x="186" y="128" width="40" height="12" rx="6" fill="#ffffff"/>
+      <rect x="236" y="128" width="40" height="12" rx="6" fill="#ffffff" fill-opacity=".55"/>
+      <rect x="286" y="128" width="40" height="12" rx="6" fill="#ffffff" fill-opacity=".55"/><path d="M230 210 L306 256 L230 302 Z" fill="url(#rp)" stroke="url(#rp)" stroke-width="18" stroke-linejoin="round"/>
+      <rect x="196" y="356" width="120" height="12" rx="6" fill="#c026d3" fill-opacity=".22"/></g>
+    </g></svg>

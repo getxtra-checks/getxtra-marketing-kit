@@ -16,9 +16,9 @@ jobs:
     timeout-minutes: 170
     strategy:
       fail-fast: false
-      max-parallel: 8
+      max-parallel: 14
       matrix:
-        product: [hospital-management-system, hotel-management-system, restaurant-pos-system, crm-software-pro, hr-management-system-pro]
+        product: [billxtra, cardxtra, classixtra, ecommerce-portal-multi-vendor, ecommerce-portal-single-vendor, emitra, facextra, foodxtra, genxtra, get-ai, getshorts, homextra, inventory-management-system, jobxtra, library-management-system, listxtra, menuxtra, news-portal, newspaper-10, online-classes-tutorial-portal, online-exam-portal, point-of-sale-pos-system, real-estate-management-system, reviewxtra, sarkari-exam-result-portal, shortxtra, smmxtra, socialxtra, telegram-messaging-bot-control, tools]
         group: [carousels, reels-a, reels-b, video, video-install]
     defaults:
       run:
@@ -39,7 +39,7 @@ jobs:
       - name: Screens from the listing
         run: |
           mkdir -p out/shots
-          for f in listing/${{ matrix.product }}/*.webp; do ffmpeg -v error -y -i "$f" -q:v 2 "out/shots/$(basename "$f" .webp).jpg"; done
+          for f in listing/${{ matrix.product }}/*.*; do n=$(basename "$f"); ffmpeg -v error -y -i "$f" -q:v 2 "out/shots/${n%.*}.jpg"; done
           ls out/shots | wc -l
       - name: Make
         run: |
@@ -76,7 +76,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        product: [hospital-management-system, hotel-management-system, restaurant-pos-system, crm-software-pro, hr-management-system-pro]
+        product: [billxtra, cardxtra, classixtra, ecommerce-portal-multi-vendor, ecommerce-portal-single-vendor, emitra, facextra, foodxtra, genxtra, get-ai, getshorts, homextra, inventory-management-system, jobxtra, library-management-system, listxtra, menuxtra, news-portal, newspaper-10, online-classes-tutorial-portal, online-exam-portal, point-of-sale-pos-system, real-estate-management-system, reviewxtra, sarkari-exam-result-portal, shortxtra, smmxtra, socialxtra, telegram-messaging-bot-control, tools]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

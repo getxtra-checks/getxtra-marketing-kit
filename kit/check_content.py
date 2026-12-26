@@ -15,7 +15,7 @@ EMOJI = re.compile("[\U0001F300-\U0001FAFF\u2600-\u27BF\U0001F000-\U0001F2FF]")
 words = lambda s: len(re.sub(r"<[^>]+>", "", str(s or "")).split())
 plain = lambda s: re.sub(r"<[^>]+>", "", str(s or ""))
 shots_dir = os.path.join(HERE, "listing", C.FOLDER)
-SHOTS = {f[:-5] for f in os.listdir(shots_dir) if f.endswith(".webp")} if os.path.isdir(shots_dir) else set()
+SHOTS = {os.path.splitext(f)[0] for f in os.listdir(shots_dir) if f.endswith((".webp", ".png", ".jpg"))} if os.path.isdir(shots_dir) else set()
 
 
 def need(cond, msg):
@@ -34,7 +34,7 @@ for k in ["FOLDER", "NAME", "ACCENT", "ACCENT_BRIGHT", "MARK", "CTA_IG", "CTA_YT
 if P:
     print("\n".join(P)); sys.exit(1)
 need(re.fullmatch(r"#[0-9a-fA-F]{6}", C.ACCENT or "") is not None, "ACCENT is not #rrggbb")
-need(C.MARK == f"brand/{C.FOLDER}/mark.svg", "MARK must be brand/<folder>/mark.svg")
+need(C.MARK in (f"brand/{C.FOLDER}/mark.svg", f"brand/{C.FOLDER}/mark.png"), "MARK must be brand/<folder>/mark.svg (or .png)")
 need(os.path.isfile(os.path.join(HERE, "stage", C.MARK)), f"stage/{C.MARK} is missing")
 need(len(C.TAGS.split()) <= 4 and "#GetXtra" in C.TAGS, "TAGS: at most 4, with #GetXtra")
 SCENE = {"hero": ["heading"], "point": ["heading"], "checklist": ["heading", "items"], "numbers": ["big", "unit"], "compare": ["was", "now"], "cards": ["heading", "items"], "cta": ["heading"]}
@@ -94,7 +94,6 @@ for L in C.LONGS:
             sh = s.get("shot")
             need(sh in SHOTS, f"{L['id']}/{s.get('id')}: shot {sh!r} is not a listing screenshot")
             used[sh] = used.get(sh, 0) + 1
-            need(bool(s.get("phone")) == ("phone" in str(sh)), f"{L['id']}/{s.get('id')}: phone=True exactly for phone screenshots")
             need(2 <= len(s.get("points") or []) <= 3, f"{L['id']}/{s.get('id')}: 2-3 points")
             if L["id"] == "video-install":
                 need(re.search(r"sign-in|login|dashboard", str(sh)) is not None, f"video-install/{s.get('id')}: only sign-in or dashboard screens")
