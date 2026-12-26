@@ -16,9 +16,9 @@ jobs:
     timeout-minutes: 170
     strategy:
       fail-fast: false
-      max-parallel: 5
+      max-parallel: 8
       matrix:
-        product: [chatbox, advocate-management-system, gym-management-fitness-system]
+        product: [hospital-management-system, hotel-management-system, restaurant-pos-system, crm-software-pro, hr-management-system-pro]
         group: [carousels, reels-a, reels-b, video, video-install]
     defaults:
       run:
@@ -76,7 +76,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        product: [chatbox, advocate-management-system, gym-management-fitness-system]
+        product: [hospital-management-system, hotel-management-system, restaurant-pos-system, crm-software-pro, hr-management-system-pro]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

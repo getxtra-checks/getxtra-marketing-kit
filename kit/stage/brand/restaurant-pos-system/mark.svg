@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><title>Spice</title><defs><linearGradient id="rposag" x1="40" y1="20" x2="470" y2="500" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f59e0b"/><stop offset=".55" stop-color="#c2410c"/><stop offset="1" stop-color="#2b1306"/></linearGradient>
+      <radialGradient id="rposah" cx="150" cy="70" r="380" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity=".34"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+      <clipPath id="rposac"><circle cx="256" cy="256" r="240"/></clipPath></defs><g clip-path="url(#rposac)"><rect width="512" height="512" fill="url(#rposag)"/><rect width="512" height="512" fill="url(#rposah)"/></g>
+      <g transform="translate(126 136) scale(10.833333333333334)" fill="none" stroke="#000" stroke-opacity=".22" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 11v5" />
+  <path d="M14 11v5" />
+  <path d="M6 12.65c0-.457-.316-.844-.727-1.041A4 4 0 017.52 4.034a1.53 1.53 0 001.367-.547 4 4 0 016.225 0 1.53 1.53 0 001.367.547 4 4 0 012.248 7.575c-.411.197-.727.584-.727 1.04V19a2 2 0 01-2 2H8a2 2 0 01-2-2z" />
+  <path d="M6 16h12" /></g>
+      <g transform="translate(126 126) scale(10.833333333333334)" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M10 11v5" />
+  <path d="M14 11v5" />
+  <path d="M6 12.65c0-.457-.316-.844-.727-1.041A4 4 0 017.52 4.034a1.53 1.53 0 001.367-.547 4 4 0 016.225 0 1.53 1.53 0 001.367.547 4 4 0 012.248 7.575c-.411.197-.727.584-.727 1.04V19a2 2 0 01-2 2H8a2 2 0 01-2-2z" />
+  <path d="M6 16h12" /></g></svg>
