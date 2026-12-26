@@ -117,7 +117,7 @@ REELS = [
          say="सर्वर पर सिर्फ़ एक क्रॉन लाइन। न कंपोज़र, न नोड जे एस।"),
     CTA_IG]),
   dict(id="reel-08", style="editorial", feature="A neighbourhood directory people can trust", scenes=[
-    dict(id="hook", type="hero", label="For local businesses", heading="Your neighbourhood, honestly listed.", tagline="भरोसे से भरा पड़ोस।",
+    dict(id="hook", type="hero", label="For local businesses", heading="Your street, honestly listed.", tagline="भरोसे से भरा पड़ोस।",
          say="आपके मोहल्ले की दुकानें, ईमानदारी से, एक जगह।"),
     dict(id="one", type="point", heading="One member, one review per business.", body="Reviews can be checked before they show.",
          say="हर सदस्य एक बिज़नेस पर एक ही रिव्यू दे सकता है।"),

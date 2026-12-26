@@ -240,7 +240,7 @@ POSTS = [
     dict(type="point", label="02 · Changes", heading="Reschedule or cancel without a call.", body="By the site's own rules, with the refund shown first before a cancel."),
     dict(type="point", label="03 · Extra work", heading="Extra work waits for approval.", body="The professional adds extra items; the customer approves them before paying.", pill="बिना पूछे कुछ नहीं"),
     dict(type="checklist", label="04 · After", heading="When the visit is done", items=["Pay or download the invoice", "Rate with photos", "Tip the professional", "Claim a free revisit"]),
-    dict(type="cards", label="05 · Help", heading="Help inside the booking", items=[["Chat", "phone numbers hidden"], ["Tickets", "on a booking or not"], ["SOS", "alerts the support desk"]]),
+    dict(type="cards", label="05 · Help", heading="Help, built in", items=[["Chat", "phone numbers hidden"], ["Tickets", "on a booking or not"], ["SOS", "alerts the support desk"]]),
     dict(_CTA, heading="Let customers <span class='hl'>follow</span> along.", q="Want the details?", hq="डिटेल्स चाहिए? कमेंट कीजिए।"),
   ]),
   dict(account="ig-getxtrascripts", feature="What is under the hood, for developers",

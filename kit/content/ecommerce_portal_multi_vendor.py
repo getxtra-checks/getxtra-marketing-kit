@@ -241,7 +241,7 @@ POSTS = [
     dict(type="point", label="02 · KYC", heading="Check each seller before approval.", body="The operator's admin shows each seller's KYC checklist, and the operator approves sellers."),
     dict(type="point", label="03 · Agreement", heading="The seller agreement comes first.", body="The seller portal checks for a pending seller agreement before the seller works on."),
     dict(type="checklist", label="04 · Desk", heading="What every seller gets", items=["A desk with the day first", "Orders, listings and money", "The next payout", "A health score"]),
-    dict(type="cards", label="05 · Buyers", heading="And buyers simply shop", items=[["One cart", "many sellers inside"], ["Parcels", "one per seller"], ["Tracking", "placed to delivered"]]),
+    dict(type="cards", label="05 · Buyers", heading="Buyers just shop", items=[["One cart", "many sellers inside"], ["Parcels", "one per seller"], ["Tracking", "placed to delivered"]]),
     dict(_CTA, heading="Open your own <span class='hl'>bazaar</span>.", q="Planning a marketplace?", hq="मार्केटप्लेस का प्लान है? कमेंट कीजिए।"),
   ]),
   dict(account="ig-getxtrascripts", feature="How the code keeps sellers apart",

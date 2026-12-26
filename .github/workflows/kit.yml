@@ -18,7 +18,7 @@ jobs:
       fail-fast: false
       max-parallel: 14
       matrix:
-        product: [billxtra, cardxtra, classixtra, ecommerce-portal-multi-vendor, ecommerce-portal-single-vendor, emitra, facextra, foodxtra, genxtra, get-ai, getshorts, homextra, inventory-management-system, jobxtra, library-management-system, listxtra, menuxtra, news-portal, newspaper-10, online-classes-tutorial-portal, online-exam-portal, point-of-sale-pos-system, real-estate-management-system, reviewxtra, sarkari-exam-result-portal, shortxtra, smmxtra, socialxtra, telegram-messaging-bot-control, tools]
+        product: [ecommerce-portal-multi-vendor, homextra, listxtra, newspaper-10]
         group: [carousels, reels-a, reels-b, video, video-install]
     defaults:
       run:
@@ -76,7 +76,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        product: [billxtra, cardxtra, classixtra, ecommerce-portal-multi-vendor, ecommerce-portal-single-vendor, emitra, facextra, foodxtra, genxtra, get-ai, getshorts, homextra, inventory-management-system, jobxtra, library-management-system, listxtra, menuxtra, news-portal, newspaper-10, online-classes-tutorial-portal, online-exam-portal, point-of-sale-pos-system, real-estate-management-system, reviewxtra, sarkari-exam-result-portal, shortxtra, smmxtra, socialxtra, telegram-messaging-bot-control, tools]
+        product: [ecommerce-portal-multi-vendor, homextra, listxtra, newspaper-10]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -85,6 +85,15 @@ jobs:
         run: (sudo apt-get update -qq || true) && sudo apt-get install -y -qq ffmpeg > /dev/null
       - name: Texts of the product
         run: cd kit && python mk.py "$(echo '${{ matrix.product }}' | tr '-' '_')"
+      - name: Items made by the earlier run (kit/PREV_RUN), under this run's
+        if: hashFiles('kit/PREV_RUN') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          mkdir -p prev kit/out
+          gh run download "$(cat kit/PREV_RUN)" --pattern 'out-${{ matrix.product }}-*' --dir prev
+          for d in prev/*/; do cp -r "$d". kit/out/; done
       - uses: actions/download-artifact@v4
         with: { pattern: 'out-${{ matrix.product }}-*', path: kit/out, merge-multiple: true }
       - name: Pack

@@ -244,7 +244,7 @@ POSTS = [
     dict(type="hero", label="For developers", heading="cPanel install notes for a news theme.", tagline="सही ज़िप, सही फ़ोल्डर।"),
     dict(type="checklist", label="01 · Server", heading="Check these first", items=["PHP 7.4, better 8.1", "WordPress 6.7 or newer", "memory_limit 128M", "gd for demo images"]),
     dict(type="point", label="02 · The ZIP", heading="Not GitHub's Download ZIP button.", body="Main branch holds only the README. Take newspaper-10.zip from Releases, or WordPress says style.css is missing.", pill="Releases से लीजिए"),
-    dict(type="point", label="03 · Folder", heading="themes/newspaper-10/style.css, one level deep.", body="Not themes/newspaper-10/newspaper-10/style.css. The ZIP is only about 300 KB."),
+    dict(type="point", label="03 · Folder", heading="One folder deep.", body="themes/newspaper-10/style.css, not a folder inside a folder. The ZIP is only about 300 KB."),
     dict(type="point", label="04 · Cache", heading="LiteSpeed Cache needs a short TTL.", body="Default Public Cache TTL 86400 or less, and Purge All after a new post, so the date stays current."),
     dict(type="cards", label="05 · Debugging", heading="When something breaks", items=[["WP_DEBUG_LOG", "three lines in wp-config"], ["debug.log", "read the last lines"], ["403 on upload", "use File Manager"]]),
     dict(_CTA, heading="Install it the <span class='hl'>right</span> way.", q="Questions about hosting?", hq="होस्टिंग पर सवाल? कमेंट में पूछिए।"),
