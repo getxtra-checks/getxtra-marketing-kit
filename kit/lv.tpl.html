@@ -1,0 +1,102 @@
+<!doctype html>
+<!-- Skill long video (owner, 26 Dec 2026): the accepted instagram-carousel skill look (editorial: white, grid, the
+     product's accent, Poppins + Hind) as a 16:9 YouTube video with the product's real screens. 768x432 design x2.5 ->
+     1920x1080. Each chapter follows the voice timeline (window.TL). Long videos may carry the product's name (owner's
+     rule), so a small name tag sits top left; screens come from the shots folder (?shots=). SPEC injected by mk.py. -->
+<html lang="en"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+@font-face { font-family: "Hind"; src: url(fonts/Hind-SemiBold-devanagari.woff2) format("woff2"); font-weight: 400 700; }
+:root { --accent: #9f1239; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 768px; height: 432px; overflow: hidden; }
+body { font-family: "Poppins", "Hind", sans-serif; background: #fff; color: #0c1729; }
+#v { position: absolute; inset: 0; overflow: hidden; background: #fff; }
+.ov { position: absolute; inset: 0; z-index: 0; background-image: linear-gradient(rgba(0,0,0,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(0,0,0,.035) 1px, transparent 1px); background-size: 32px 32px; }
+.tag { position: absolute; top: 18px; left: 26px; z-index: 6; display: flex; align-items: center; gap: 8px; font-size: 10px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; }
+.tag img { width: 22px; height: 22px; border-radius: 50%; border: 1.5px solid var(--accent); background: #fff; padding: 3px; }
+.tag span { opacity: .7; }
+.prog { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: rgba(0,0,0,.06); z-index: 6; } .prog i { display: block; height: 100%; background: var(--accent); }
+.ch { position: absolute; inset: 0; z-index: 2; }
+.hi { font-family: "Hind", "Poppins", sans-serif; }
+.w { display: inline-block; }
+/* title chapter */
+.title { display: flex; flex-direction: column; justify-content: center; padding: 0 70px; }
+.title .label { font-size: 13px; font-weight: 600; color: var(--accent); text-transform: uppercase; letter-spacing: .6px; margin-bottom: 12px; }
+.title .heading { font-size: 44px; font-weight: 700; line-height: 1.08; letter-spacing: -.6px; max-width: 600px; }
+.title .tagline { font-size: 18px; color: #4a5568; margin-top: 14px; max-width: 560px; line-height: 1.45; }
+/* screen chapter: words left, the real screen right */
+.screen .txt { position: absolute; left: 26px; top: 60px; width: 238px; bottom: 30px; display: flex; flex-direction: column; justify-content: center; }
+.screen .no { font-size: 12px; font-weight: 700; color: var(--accent); letter-spacing: 1px; margin-bottom: 8px; }
+.screen .heading { font-size: 26px; font-weight: 700; line-height: 1.12; letter-spacing: -.3px; }
+.screen .pts { margin-top: 12px; }
+.screen .pt { display: flex; gap: 8px; margin-top: 8px; font-size: 13px; line-height: 1.4; color: #2d3748; }
+.screen .pt b { flex: none; width: 18px; height: 18px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 10px; display: grid; place-items: center; margin-top: 1px; }
+.screen .frame { position: absolute; right: 22px; top: 52px; width: 474px; height: 330px; border-radius: 12px; overflow: hidden; background: #f1f1ee; border: 1px solid #e3e3df; box-shadow: 0 10px 30px rgba(12,23,41,.12); }
+.screen .bar { height: 20px; background: #f6f6f4; border-bottom: 1px solid #e6e6e2; display: flex; align-items: center; gap: 5px; padding: 0 10px; }
+.screen .bar i { width: 7px; height: 7px; border-radius: 50%; background: #d9d9d4; }
+.screen .pic { position: absolute; top: 20px; left: 0; right: 0; bottom: 0; overflow: hidden; }
+.screen .pic img { position: absolute; left: 0; top: 0; width: 100%; transform-origin: 50% 0; }
+.screen.phone .frame { width: 190px; height: 360px; right: 140px; top: 40px; border-radius: 26px; border: 6px solid #0c1729; }
+.screen.phone .bar { display: none; } .screen.phone .pic { top: 0; }
+/* closing chapter */
+.end { display: flex; flex-direction: column; justify-content: center; padding: 0 70px; background: #f5f5f0; }
+.end .heading { font-size: 36px; font-weight: 700; line-height: 1.12; max-width: 620px; }
+.end .q { font-size: 20px; font-weight: 600; margin-top: 16px; } .end .hq { font-size: 18px; color: #4a5568; margin-top: 8px; }
+.hl { background: var(--accent); color: #fff; padding: 1px 8px; border-radius: 4px; }
+</style></head><body><div id="v"></div>
+<script>
+const SPEC = __SPEC__;
+document.documentElement.style.setProperty("--accent", SPEC.accent);
+const SHOTS = new URLSearchParams(location.search).get("shots") || "shots";
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const ease = (x) => { x = clamp(x); return 1 - Math.pow(1 - x, 3); };
+const E = (t, t0, d = 0.45) => ease((t - t0) / d);
+const smooth = (x) => { x = clamp(x); return x * x * (3 - 2 * x); };
+const hindi = (s) => /[\u0900-\u097F]/.test(String(s || "")) ? " hi" : "";
+const wordsOf = (h) => String(h).split(/\s+/).filter(Boolean).map((x) => `<span class="w">${x}</span>`).join(" ");
+let T = window.TL;
+if (!T || !T.scenes) { let s = 0; T = { scenes: SPEC.scenes.map((x) => { const o = { id: x.id, start: s, dur: 5 }; s += 5; return o; }) }; T.total = s; }
+const BY = Object.fromEntries(T.scenes.map((s) => [s.id, s]));
+const TOTAL = T.total;
+
+function chHTML(s, i) {
+  if (s.type === "title") return `<div class="ch title" id="c${i}">${s.label ? `<div class="label" data-safe>${s.label}</div>` : ""}<h1 class="heading${hindi(s.heading)}" data-safe>${wordsOf(s.heading)}</h1>${s.tagline ? `<p class="tagline${hindi(s.tagline)} r" data-safe>${s.tagline}</p>` : ""}</div>`;
+  if (s.type === "end") return `<div class="ch end" id="c${i}"><h2 class="heading" data-safe>${s.heading}</h2>${s.q ? `<p class="q r" data-safe>${s.q}</p>` : ""}${s.hq ? `<p class="hq hi r" data-safe>${s.hq}</p>` : ""}</div>`;
+  return `<div class="ch screen ${s.phone ? "phone" : ""}" id="c${i}"><div class="txt">${s.no ? `<div class="no" data-safe>${s.no}</div>` : ""}<h2 class="heading${hindi(s.heading)}" data-safe>${wordsOf(s.heading)}</h2>
+    <div class="pts">${(s.points || []).map((p, j) => `<div class="pt r"><b>${j + 1}</b><span data-safe>${p}</span></div>`).join("")}</div></div>
+    <div class="frame r"><div class="bar"><i></i><i></i><i></i></div><div class="pic"><img src="${SHOTS}/${s.shot}.jpg" alt=""></div></div></div>`;
+}
+const V = document.getElementById("v");
+V.innerHTML = `<div class="ov"></div><div class="tag"><img src="${SPEC.mark || 'brand/mark.svg'}" alt=""><b data-safe>${SPEC.name}</b></div><div class="prog"><i></i></div>` + SPEC.scenes.map(chHTML).join("");
+const N = SPEC.scenes.map((s, i) => { const el = document.getElementById("c" + i); return { s, el, words: [...el.querySelectorAll(".heading .w")], r: [...el.querySelectorAll(".r, .no, .label")], img: el.querySelector(".pic img"), pic: el.querySelector(".pic") }; });
+const BAR = V.querySelector(".prog i"), TAG = V.querySelector(".tag");
+const rise = (el, k, d = 18) => { el.style.opacity = k; el.style.transform = `translateY(${(1 - k) * d}px)`; };
+
+function render(t) {
+  BAR.style.width = clamp(t / TOTAL) * 100 + "%";
+  let cur = 0; N.forEach((n, i) => { if (t >= (BY[n.s.id] || { start: 0 }).start) cur = i; });
+  TAG.style.opacity = N[cur].s.type === "screen" || !N[cur].s.type ? 1 : 0.0;
+  N.forEach((n, i) => {
+    const tl = BY[n.s.id] || { start: 0, dur: 5 }, t0 = tl.start, end = t0 + tl.dur;
+    if (i !== cur && !(i === cur - 1 && t < end + 0.3)) { n.el.style.opacity = 0; return; }
+    const out = i === N.length - 1 ? 0 : clamp((t - end) / 0.3);
+    n.el.style.opacity = 1 - out;
+    n.words.forEach((w, j) => rise(w, E(t, t0 + 0.05 + j * 0.04, 0.4)));
+    n.r.forEach((el, j) => rise(el, E(t, t0 + 0.25 + j * 0.18, 0.45)));
+    // a portrait screenshot (a phone) goes in the phone frame by itself
+    if (n.img && n.img.naturalWidth && !n.el._shape) { n.el._shape = 1; n.el.classList.toggle("phone", n.img.naturalHeight > n.img.naturalWidth * 1.3); }
+    if (n.img && n.img.naturalWidth) {
+      // a slow camera move down the real screen: start at the top, end at the chapter's focus (focus 0..1 of the spare height)
+      const k = smooth((t - t0) / Math.max(1, tl.dur));
+      const boxW = n.pic.clientWidth, boxH = n.pic.clientHeight, ih = n.img.naturalHeight * boxW / n.img.naturalWidth;
+      const z = 1 + (n.s.zoom ?? 0.06) * k, spare = Math.max(0, ih * z - boxH);
+      n.img.style.transform = `translateY(${-spare * (n.s.focus ?? 0.35) * k}px) scale(${z})`;
+    }
+  });
+}
+render(0);
+window.REEL = { KIND: "video", SIZE: [768, 432], SCALE: 2.5, FPS: 24, DURATION: TOTAL, SFX: SPEC.scenes.slice(1).map((s) => [(BY[s.id] || { start: 0 }).start, "whoosh"]),
+  ZONE: { top: 10, bottom: 422, left: 12, right: 756 }, STILLS: [],
+  render, ready: () => Promise.all([document.fonts.ready, ...[...document.images].map((im) => im.decode().catch(() => {}))]).then(() => render(0)) };
+</script></body></html>

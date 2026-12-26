@@ -1,0 +1,114 @@
+<!doctype html>
+<!-- Account carousel built on the installed instagram-carousel skill. One template, 4 styles (editorial / bold /
+     tweet / showcase). 420x525 design, 2.5714x -> 1080x1350. Poppins (Latin) + Hind (Devanagari). Shared components:
+     profile header, grid/grain/dot overlay per style, progress bar, arrow, handle, white textured CTA. The sample
+     accent is sanitised to the product's brand colour (--accent). SPEC injected by gen. -->
+<html lang="en"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,700&display=swap" rel="stylesheet">
+<style>
+@font-face { font-family: "Hind"; src: url(fonts/Hind-SemiBold-devanagari.woff2) format("woff2"); font-weight: 400 700; }
+:root { --accent: #9f1239; --accent-bright: #d11d4e; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 420px; height: 525px; overflow: hidden; }
+body { font-family: "Poppins", "Hind", sans-serif; }
+#s { width: 420px; height: 525px; }
+.slide { width: 420px; height: 525px; position: relative; overflow: hidden; }
+.slide > * { position: relative; z-index: 2; }
+.ov { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+/* overlays */
+.grid .ov { background-image: linear-gradient(rgba(0,0,0,.03) 1px, transparent 1px), linear-gradient(90deg, rgba(0,0,0,.03) 1px, transparent 1px); background-size: 40px 40px; }
+.grain .ov { opacity: .04; background-size: 180px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='g'%3E%3CfeTurbulence baseFrequency='0.65' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E"); }
+.dots-ov .ov { background-image: radial-gradient(circle, rgba(0,0,0,.06) 1px, transparent 1px); background-size: 24px 24px; }
+/* profile header */
+.ph { position: absolute; top: 20px; left: 24px; z-index: 5; display: flex; align-items: center; gap: 10px; }
+.pic { width: 40px; height: 40px; border-radius: 50%; border: 2px solid var(--accent); overflow: hidden; background: #fff; display: grid; place-items: center; flex-shrink: 0; }
+.pic img { width: 30px; height: 30px; }
+.pname { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; }
+.psub { font-size: 8px; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; opacity: .6; }
+/* progress + arrow + handle */
+.prog { position: absolute; bottom: 0; left: 0; right: 0; padding: 14px 28px 18px; z-index: 10; display: flex; align-items: center; gap: 10px; }
+.prog .tr { flex: 1; height: 3px; border-radius: 2px; overflow: hidden; } .prog .fl { height: 100%; border-radius: 2px; }
+.prog .lb { font-size: 10px; font-weight: 500; }
+.arrow { position: absolute; bottom: 36px; right: 24px; width: 44px; height: 44px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 18px; z-index: 5; }
+.wm { position: absolute; bottom: 28px; left: 24px; font-size: 9px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; z-index: 5; opacity: .35; }
+.body { padding: 78px 32px 60px; height: 100%; display: flex; flex-direction: column; }
+.pill { display: inline-block; align-self: flex-start; margin-top: 24px; padding: 13px 24px; background: var(--accent); color: #fff; font-family: "Hind"; font-size: 16px; font-weight: 600; border-radius: 100px; }
+.hi { font-family: "Hind"; }
+/* ---- EDITORIAL (light) ---- */
+.slide.editorial { background: #fff; color: #0c1729; } .slide.editorial.alt { background: #f8f8f6; }
+.editorial .label { font-size: 14px; font-weight: 600; color: var(--accent); text-transform: uppercase; letter-spacing: .5px; margin-bottom: 14px; }
+.editorial .heading { font-size: 38px; font-weight: 700; line-height: 1.12; letter-spacing: -.5px; }
+.editorial .hero .heading { font-size: 42px; }
+.editorial .tagline, .editorial .btext { font-size: 17px; line-height: 1.55; color: #4a5568; margin-top: 14px; }
+.editorial .chk { display: flex; gap: 12px; margin-top: 14px; align-items: flex-start; } .editorial .chk .c { flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--accent); color: #fff; display: grid; place-items: center; font-size: 14px; font-weight: 700; margin-top: 1px; } .editorial .chk .t { font-size: 18px; font-weight: 500; }
+.editorial .body { justify-content: center; }
+/* ---- BOLD (dark) ---- */
+.slide.bold { background: #15090e; color: #fff; } .slide.bold.alt { background: #1e0d13; }
+.bold .body { justify-content: center; align-items: center; text-align: center; }
+.bold .label { font-size: 30px; font-weight: 700; color: var(--accent-bright); letter-spacing: .5px; text-transform: uppercase; margin-bottom: 16px; }
+.bold .heading { font-size: 46px; font-weight: 700; line-height: 1.05; letter-spacing: -1px; }
+.bold .hero { align-items: flex-start; text-align: left; } .bold .hero .heading { font-size: 52px; }
+.bold .tagline, .bold .btext { font-size: 18px; font-style: italic; line-height: 1.5; margin-top: 18px; max-width: 340px; }
+.bold .pill { align-self: center; }
+.bold .chk { display: flex; gap: 12px; margin-top: 12px; align-items: center; justify-content: center; } .bold .chk .c { color: var(--accent-bright); font-weight: 800; } .bold .chk .t { font-size: 20px; font-weight: 600; }
+/* ---- TWEET (light sage, left) ---- */
+.slide.tweet { background: #eef1ea; color: #14201a; } .slide.tweet.alt { background: #e6ebe2; }
+.tweet .body { justify-content: center; }
+.tweet .label { font-size: 30px; font-weight: 700; color: var(--accent); letter-spacing: .5px; text-transform: uppercase; margin-bottom: 16px; }
+.tweet .heading { font-size: 38px; font-weight: 700; line-height: 1.15; }
+.tweet .hero { align-items: center; text-align: center; } .tweet .hero .heading { font-size: 40px; }
+.tweet .tagline, .tweet .btext { font-size: 18px; line-height: 1.6; margin-top: 14px; } .tweet .em { font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.tweet .pill { border: 2px solid var(--accent); background: transparent; color: var(--accent); font-weight: 600; }
+.tweet .chk { display: flex; gap: 12px; margin-top: 14px; align-items: flex-start; } .tweet .chk .c { flex: none; width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--accent); color: var(--accent); display: grid; place-items: center; font-size: 13px; font-weight: 700; } .tweet .chk .t { font-size: 18px; font-weight: 500; }
+.tweet .diamond { display: flex; align-items: center; justify-content: center; gap: 8px; margin: 20px 0; } .tweet .diamond .ln { height: 1px; width: 40px; background: rgba(0,0,0,.2); } .tweet .diamond i { width: 7px; height: 7px; background: var(--accent); transform: rotate(45deg); }
+/* ---- SHOWCASE (warm gradient, centered) ---- */
+.slide.showcase { background: linear-gradient(180deg, #f6efe4 0%, #ece0d0 100%); color: #2d2a26; } .slide.showcase.alt { background: linear-gradient(180deg, #f3ebdd 0%, #e8dccb 100%); }
+.showcase .body { justify-content: flex-start; padding-top: 96px; align-items: center; text-align: center; }
+.showcase .label { font-size: 20px; font-weight: 600; color: #a09890; margin-bottom: 10px; }
+.showcase .heading { font-size: 36px; font-weight: 700; line-height: 1.12; }
+.showcase .tagline, .showcase .btext { font-size: 16px; line-height: 1.5; color: #5a5651; margin-top: 14px; max-width: 320px; }
+.showcase .pill { align-self: center; }
+.showcase .cards { display: flex; flex-direction: column; gap: 12px; margin-top: 18px; width: 100%; }
+.showcase .crd { display: flex; align-items: center; gap: 12px; background: #fff; border-radius: 14px; padding: 12px 16px; box-shadow: 0 2px 8px rgba(0,0,0,.06); text-align: left; }
+.showcase .crd .ic { width: 42px; height: 42px; border-radius: 11px; background: var(--accent); display: grid; place-items: center; flex: none; } .showcase .crd .ic img { width: 26px; height: 26px; }
+.showcase .crd b { font-size: 16px; font-weight: 600; display: block; } .showcase .crd span { font-size: 13px; color: #5a5651; }
+/* ---- CTA (white, all styles) ---- */
+.slide.cta { background: #f5f5f0 !important; color: #0c1729; }
+.cta .body { justify-content: flex-start; padding-top: 92px; }
+.cta .heading { font-size: 30px; font-weight: 700; line-height: 1.15; }
+.cta .hl { background: var(--accent); color: #fff; padding: 2px 8px; border-radius: 4px; }
+.cta .q { font-size: 22px; font-weight: 600; margin-top: 16px; }
+.cta .hq { font-family: "Hind"; font-size: 19px; font-weight: 600; color: #4a5568; margin-top: 8px; }
+.cta .save { font-size: 22px; font-weight: 700; color: var(--accent); margin-top: 26px; }
+.cta .mark { position: absolute; bottom: 72px; right: 26px; width: 108px; height: 108px; border-radius: 50%; background: #fff; border: 3px solid var(--accent); display: grid; place-items: center; z-index: 4; } .cta .mark img { width: 64px; height: 64px; }
+</style></head><body><div id="s"></div>
+<script>
+const SPEC = __SPEC__;
+document.documentElement.style.setProperty("--accent", SPEC.accent);
+const ST = SPEC.style, N = SPEC.slides.length;
+const OVR = { editorial: "grid", bold: "grain", tweet: "", showcase: "dots-ov" };
+const LIGHT = ST !== "bold";
+const MARK = `<span class="pic"><img src="${SPEC.mark || 'brand/mark.svg'}" alt=""></span>`;
+const ph = () => `<div class="ph">${MARK}<div><div class="pname" data-safe>${SPEC.name}</div><div class="psub" data-safe>${SPEC.sub}</div></div></div>`;
+function prog(i) { const pct = (i + 1) / N * 100; const tr = LIGHT ? "rgba(0,0,0,.08)" : "rgba(255,255,255,.14)"; const fl = LIGHT ? SPEC.accent : "#fff"; const lb = LIGHT ? "rgba(0,0,0,.32)" : "rgba(255,255,255,.5)";
+  return `<div class="prog"><div class="tr" style="background:${tr}"><div class="fl" style="width:${pct}%;background:${fl}"></div></div><span class="lb" style="color:${lb}">${i + 1}/${N}</span></div>`; }
+function arrow() { const b = LIGHT ? "rgba(0,0,0,.2)" : "rgba(255,255,255,.3)", c = LIGHT ? "rgba(0,0,0,.5)" : "rgba(255,255,255,.6)"; return `<div class="arrow" style="border:1.5px solid ${b};color:${c}">→</div>`; }
+const wm = () => `<div class="wm" style="color:${LIGHT ? '#0c1729' : '#fff'}">${SPEC.handle}</div>`;
+const chrome = (i, cta) => ph() + (cta ? "" : arrow()) + wm() + prog(i);
+const ovr = () => OVR[ST] ? `<div class="ov"></div>` : "";
+
+function slideHTML(sl, i) {
+  const alt = i % 2 === 1 ? "alt" : "";
+  const cls = `slide ${ST} ${OVR[ST]} ${alt} ${sl.type === "cta" ? "cta" : ""}`;
+  let inner = "";
+  if (sl.type === "hero") inner = `<div class="body hero">${sl.label ? `<div class="label" data-safe>${sl.label}</div>` : ""}<h1 class="heading" data-safe>${sl.heading}</h1>${sl.tagline ? `<p class="tagline hi" data-safe>${sl.tagline}</p>` : ""}</div>`;
+  else if (sl.type === "point") inner = `<div class="body">${sl.label ? `<div class="label" data-safe>${sl.label}</div>` : ""}<h2 class="heading" data-safe>${sl.heading}</h2>${sl.body ? `<p class="btext" data-safe>${sl.body}</p>` : ""}${sl.pill ? `<span class="pill" data-safe>${sl.pill}</span>` : ""}</div>`;
+  else if (sl.type === "checklist") inner = `<div class="body">${sl.label ? `<div class="label" data-safe>${sl.label}</div>` : ""}<h2 class="heading" style="margin-bottom:18px" data-safe>${sl.heading}</h2>${sl.items.map((t) => `<div class="chk"><span class="c">✓</span><span class="t" data-safe>${t}</span></div>`).join("")}${sl.pill ? `<span class="pill" data-safe>${sl.pill}</span>` : ""}</div>`;
+  else if (sl.type === "cards") inner = `<div class="body">${sl.label ? `<div class="label" data-safe>${sl.label}</div>` : ""}<h2 class="heading" data-safe>${sl.heading}</h2><div class="cards">${sl.items.map((it) => `<div class="crd"><span class="ic"><img src="${SPEC.mark || 'brand/mark.svg'}" alt=""></span><div><b data-safe>${it[0]}</b><span data-safe>${it[1]}</span></div></div>`).join("")}</div></div>`;
+  else if (sl.type === "cta") return `<div class="${cls}">${ovr()}<div class="body"><h2 class="heading" data-safe>${sl.heading}</h2><p class="q" data-safe>${sl.q}</p><p class="hq" data-safe>${sl.hq}</p><p class="save" data-safe>${sl.save}</p><p class="hq" style="margin-top:6px" data-safe>${sl.small}</p></div><div class="mark"><img src="${SPEC.mark || 'brand/mark.svg'}" alt=""></div>${ph()}${wm()}${prog(i)}</div>`;
+  return `<div class="${cls}">${ovr()}${inner}${chrome(i, false)}</div>`;
+}
+const SLIDES = SPEC.slides.map((sl, i) => slideHTML(sl, i));
+document.getElementById("s").innerHTML = SLIDES[0];
+window.REEL = { KIND: "slides", SIZE: [420, 525], SCALE: 2.5714, SLIDES: N, slide: (i) => { document.getElementById("s").innerHTML = SLIDES[i]; }, ready: () => document.fonts.ready };
+</script></body></html>

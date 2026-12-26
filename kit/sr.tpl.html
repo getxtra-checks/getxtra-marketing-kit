@@ -1,0 +1,155 @@
+<!doctype html>
+<!-- Skill reel / Short (owner, 26 Dec 2026): the accepted instagram-carousel skill look as a 9:16 video. Same 4 styles
+     as sc.tpl.html (editorial / bold / tweet / showcase), same overlays and progress bar, Poppins + Hind. 432x768 design
+     x2.5 -> 1080x1920. Each scene follows the voice timeline (window.TL from tts.py). No handle, no label, no logo, no
+     product name card at the end (owner's rules for Reels and Shorts). SPEC injected by mk.py. -->
+<html lang="en"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,700&display=swap" rel="stylesheet">
+<style>
+@font-face { font-family: "Hind"; src: url(fonts/Hind-SemiBold-devanagari.woff2) format("woff2"); font-weight: 400 700; }
+:root { --accent: #9f1239; --accent-bright: #d11d4e; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 432px; height: 768px; overflow: hidden; }
+body { font-family: "Poppins", "Hind", sans-serif; }
+#v { position: absolute; inset: 0; overflow: hidden; }
+.ov { position: absolute; inset: 0; pointer-events: none; z-index: 1; }
+.grid .ov { background-image: linear-gradient(rgba(0,0,0,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(0,0,0,.035) 1px, transparent 1px); background-size: 40px 40px; }
+.grain .ov { opacity: .05; background-size: 180px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='g'%3E%3CfeTurbulence baseFrequency='0.65' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E"); }
+.dots-ov .ov { background-image: radial-gradient(circle, rgba(0,0,0,.06) 1px, transparent 1px); background-size: 24px 24px; }
+.sc { position: absolute; inset: 0; z-index: 2; display: flex; flex-direction: column; justify-content: center; padding: 70px 54px 170px 32px; }
+.sc > * { will-change: transform, opacity; }
+.hi { font-family: "Hind", "Poppins", sans-serif; }
+.w { display: inline-block; }
+/* progress (the skill's bar, at the top in a video) */
+.prog { position: absolute; top: 52px; left: 32px; right: 54px; height: 3px; border-radius: 2px; z-index: 5; overflow: hidden; }
+.prog i { display: block; height: 100%; border-radius: 2px; }
+.label { font-size: 15px; font-weight: 600; text-transform: uppercase; letter-spacing: .6px; margin-bottom: 14px; }
+.heading { font-size: 40px; font-weight: 700; line-height: 1.1; letter-spacing: -.5px; }
+.hero .heading { font-size: 46px; }
+.tagline, .btext { font-size: 21px; line-height: 1.5; margin-top: 16px; }
+.chk { display: flex; gap: 12px; margin-top: 14px; align-items: flex-start; }
+.chk .c { flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font-size: 14px; font-weight: 700; margin-top: 2px; }
+.chk .t { font-size: 21px; font-weight: 500; line-height: 1.3; }
+.big { font-size: 112px; font-weight: 800; line-height: .95; letter-spacing: -3px; font-variant-numeric: tabular-nums; }
+.unit { font-size: 26px; font-weight: 700; margin-top: 8px; }
+.cmp { margin-top: 6px; } .cmp .it { margin-top: 30px; }
+.cmp .was { position: relative; display: inline-block; font-size: 30px; font-weight: 500; line-height: 1.3; opacity: .62; }
+.cmp .was s { position: absolute; left: 0; top: 54%; height: 4px; border-radius: 2px; }
+.cmp .now { font-size: 42px; font-weight: 700; line-height: 1.12; margin-top: 10px; }
+.cmp .tag { display: inline-block; font-size: 16px; font-weight: 700; letter-spacing: 1.2px; padding: 5px 12px; border-radius: 5px; margin-bottom: 10px; }
+.cards { display: flex; flex-direction: column; gap: 12px; margin-top: 20px; }
+.crd { display: flex; align-items: center; gap: 14px; border-radius: 14px; padding: 16px 18px; }
+.crd .ic { width: 12px; height: 44px; border-radius: 6px; flex: none; }
+.crd b { font-size: 22px; font-weight: 600; display: block; } .crd span { font-size: 17px; }
+.pill { display: inline-block; align-self: flex-start; margin-top: 26px; padding: 14px 26px; border-radius: 100px; font-family: "Hind", "Poppins"; font-size: 19px; font-weight: 600; }
+.cta .heading { font-size: 38px; } .cta .q { font-size: 25px; font-weight: 600; margin-top: 18px; } .cta .hq { font-size: 21px; margin-top: 10px; }
+.hl { padding: 2px 10px; border-radius: 6px; }
+/* ---- EDITORIAL ---- */
+.editorial { background: #fff; color: #0c1729; } .editorial .label { color: var(--accent); }
+.editorial .tagline, .editorial .btext { color: #4a5568; } .editorial .chk .c { background: var(--accent); color: #fff; }
+.editorial .big, .editorial .unit { color: var(--accent); } .editorial .unit { color: #0c1729; }
+.editorial .cmp s { background: var(--accent); } .editorial .cmp .tag { background: #f1f1ee; color: #4a5568; } .editorial .cmp .tag.ok { background: var(--accent); color: #fff; }
+.editorial .crd { background: #f8f8f6; border: 1px solid #ececea; } .editorial .crd .ic { background: var(--accent); } .editorial .crd span { color: #4a5568; }
+.editorial .pill, .editorial .hl { background: var(--accent); color: #fff; } .editorial .prog { background: rgba(0,0,0,.08); } .editorial .prog i { background: var(--accent); }
+/* ---- BOLD ---- */
+.bold { background: #15090e; color: #fff; } .bold .label { color: var(--accent-bright); font-size: 24px; font-weight: 700; }
+.bold .heading { font-size: 46px; line-height: 1.04; letter-spacing: -1px; } .bold .hero .heading { font-size: 52px; }
+.bold .tagline, .bold .btext { font-style: italic; color: rgba(255,255,255,.82); } .bold .chk .c { color: var(--accent-bright); font-size: 20px; font-weight: 800; }
+.bold .big { color: #fff; } .bold .unit { color: var(--accent-bright); }
+.bold .cmp s { background: var(--accent-bright); } .bold .cmp .tag { background: rgba(255,255,255,.1); color: rgba(255,255,255,.7); } .bold .cmp .tag.ok { background: var(--accent-bright); color: #fff; }
+.bold .crd { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); } .bold .crd .ic { background: var(--accent-bright); } .bold .crd span { color: rgba(255,255,255,.7); }
+.bold .pill, .bold .hl { background: var(--accent-bright); color: #fff; } .bold .prog { background: rgba(255,255,255,.14); } .bold .prog i { background: #fff; }
+/* ---- TWEET ---- */
+.tweet { background: #eef1ea; color: #14201a; } .tweet .label { color: var(--accent); font-size: 22px; font-weight: 700; }
+.tweet .heading { font-size: 38px; line-height: 1.16; } .tweet .hero .heading { font-size: 42px; }
+.tweet .tagline, .tweet .btext { color: #33413a; } .tweet .chk .c { border: 2px solid var(--accent); color: var(--accent); }
+.tweet .big { color: var(--accent); } .tweet .cmp s { background: var(--accent); } .tweet .cmp .tag { background: #e2e7dd; color: #33413a; } .tweet .cmp .tag.ok { background: var(--accent); color: #fff; }
+.tweet .crd { background: #f6f8f3; border: 1px solid #dce2d6; } .tweet .crd .ic { background: var(--accent); } .tweet .crd span { color: #33413a; }
+.tweet .pill { border: 2px solid var(--accent); color: var(--accent); background: transparent; } .tweet .hl { background: var(--accent); color: #fff; }
+.tweet .prog { background: rgba(0,0,0,.08); } .tweet .prog i { background: var(--accent); }
+.tweet .rule { display: flex; align-items: center; gap: 8px; margin: 22px 0 0; } .tweet .rule .ln { height: 1px; width: 44px; background: rgba(0,0,0,.2); } .tweet .rule i { width: 8px; height: 8px; background: var(--accent); transform: rotate(45deg); }
+/* ---- SHOWCASE ---- */
+.showcase { background: #f3eadc; color: #2d2a26; } .showcase .sc { align-items: center; text-align: center; padding-left: 44px; padding-right: 58px; }
+.showcase .label { color: #8f8578; font-size: 20px; } .showcase .heading { font-size: 38px; } .showcase .tagline, .showcase .btext { color: #5a5651; }
+.showcase .chk { justify-content: center; } .showcase .chk .c { background: var(--accent); color: #fff; }
+.showcase .big { color: var(--accent); } .showcase .cmp s { background: var(--accent); } .showcase .cmp .tag { background: #fff; color: #5a5651; } .showcase .cmp .tag.ok { background: var(--accent); color: #fff; }
+.showcase .cards { width: 100%; } .showcase .crd { background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,.06); text-align: left; } .showcase .crd .ic { background: var(--accent); } .showcase .crd span { color: #5a5651; }
+.showcase .pill, .showcase .hl { background: var(--accent); color: #fff; } .showcase .pill { align-self: center; }
+.showcase .prog { background: rgba(0,0,0,.08); } .showcase .prog i { background: var(--accent); }
+/* the last scene: white, as the carousels' CTA slide */
+.cta-bg { background: #f5f5f0 !important; color: #0c1729 !important; }
+.cta-bg .label { color: var(--accent) !important; } .cta-bg .hq { color: #4a5568; } .cta-bg .hl { background: var(--accent) !important; color: #fff !important; }
+</style></head><body><div id="v"></div>
+<script>
+const SPEC = __SPEC__;
+document.documentElement.style.setProperty("--accent", SPEC.accent);
+document.documentElement.style.setProperty("--accent-bright", SPEC.accentBright || SPEC.accent);
+const ST = SPEC.style, OVR = { editorial: "grid", bold: "grain", tweet: "", showcase: "dots-ov" }[ST];
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const ease = (x) => { x = clamp(x); return 1 - Math.pow(1 - x, 3); };
+const E = (t, t0, d = 0.42) => ease((t - t0) / d);
+const esc = (s) => String(s ?? "");
+const wordsOf = (html) => esc(html).split(/(<[^>]+>[^<]*<\/[^>]+>|\s+)/).filter((x) => x && !/^\s+$/.test(x)).map((x) => `<span class="w">${x}</span>`).join(" ");
+const hindi = (s) => /[\u0900-\u097F]/.test(esc(s)) ? " hi" : "";
+
+// the voice timeline (no timeline = the size probe: 3 s a scene)
+let T = window.TL;
+if (!T || !T.scenes) { let s = 0; T = { scenes: SPEC.scenes.map((x) => { const o = { id: x.id, start: s, dur: 3 }; s += 3; return o; }) }; T.total = s; }
+const BY = Object.fromEntries(T.scenes.map((s) => [s.id, s]));
+const TOTAL = T.total;
+
+function sceneHTML(s) {
+  const L = s.label ? `<div class="label${hindi(s.label)}" data-safe>${s.label}</div>` : "";
+  const H = (cls) => `<h2 class="heading${hindi(s.heading)}" data-safe>${wordsOf(s.heading)}</h2>`;
+  if (s.type === "hero") return `${L}${H()}${s.tagline ? `<p class="tagline${hindi(s.tagline)}" data-safe>${s.tagline}</p>` : ""}${ST === "tweet" ? `<div class="rule"><span class="ln"></span><i></i><span class="ln"></span></div>` : ""}`;
+  if (s.type === "point") return `${L}${H()}${s.body ? `<p class="btext${hindi(s.body)}" data-safe>${s.body}</p>` : ""}${s.pill ? `<span class="pill" data-safe>${s.pill}</span>` : ""}`;
+  if (s.type === "checklist") return `${L}${H()}<div>${s.items.map((t) => `<div class="chk it"><span class="c">✓</span><span class="t${hindi(t)}" data-safe>${t}</span></div>`).join("")}</div>`;
+  if (s.type === "numbers") return `${L}<div class="big" data-n="${esc(s.big)}" data-safe>${esc(s.big)}</div><div class="unit${hindi(s.unit)}" data-safe>${s.unit}</div>${s.body ? `<p class="btext${hindi(s.body)}" data-safe>${s.body}</p>` : ""}`;
+  if (s.type === "compare") return `${L}<div class="cmp"><span class="tag">${s.tagWas || "MYTH"}</span><br><span class="was${hindi(s.was)}" data-safe>${s.was}<s></s></span><div class="it"><span class="tag ok">${s.tagNow || "FACT"}</span><div class="now${hindi(s.now)}" data-safe>${s.now}</div></div></div>`;
+  if (s.type === "cards") return `${L}${H()}<div class="cards">${s.items.map((it) => `<div class="crd it"><span class="ic"></span><div><b data-safe>${it[0]}</b><span data-safe>${it[1]}</span></div></div>`).join("")}</div>`;
+  if (s.type === "cta") return `${L}<h2 class="heading" data-safe>${s.heading}</h2>${s.q ? `<p class="q" data-safe>${s.q}</p>` : ""}${s.hq ? `<p class="hq hi" data-safe>${s.hq}</p>` : ""}`;
+  return H();
+}
+
+const V = document.getElementById("v");
+V.className = `${ST} ${OVR || ""}`;
+V.innerHTML = `<div class="ov"></div><div class="prog"><i></i></div>` + SPEC.scenes.map((s, i) => `<div class="sc ${s.type === "hero" ? "hero" : ""} ${s.type === "cta" ? "cta" : ""}" id="sc${i}">${sceneHTML(s)}</div>`).join("");
+const NODES = SPEC.scenes.map((s, i) => { const el = document.getElementById("sc" + i); return { s, el, label: el.querySelector(".label"), words: [...el.querySelectorAll(".heading .w")],
+  rest: [...el.querySelectorAll(".tagline, .btext, .pill, .q, .hq, .unit, .rule")], items: [...el.querySelectorAll(".it")], big: el.querySelector(".big"),
+  was: el.querySelector(".was"), strike: el.querySelector(".was s"), tag0: el.querySelector(".cmp > .tag") }; });
+const BAR = V.querySelector(".prog i");
+const rise = (el, k, d = 26) => { if (!el) return; el.style.opacity = k; el.style.transform = `translateY(${(1 - k) * d}px)`; };
+
+function render(t) {
+  BAR.style.width = (clamp(t / TOTAL) * 100) + "%";
+  let cur = 0;
+  NODES.forEach((n, i) => { const tl = BY[n.s.id]; if (tl && t >= tl.start) cur = i; });
+  V.classList.toggle("cta-bg", NODES[cur].s.type === "cta");
+  NODES.forEach((n, i) => {
+    const tl = BY[n.s.id] || { start: 0, dur: 3 };
+    const t0 = tl.start, end = t0 + tl.dur, last = i === NODES.length - 1;
+    if (i !== cur && !(i === cur - 1 && t < t0 + tl.dur + 0.22)) { n.el.style.opacity = 0; return; }
+    // leave: the outgoing scene fades up and out while the next one comes in
+    const out = last ? 0 : clamp((t - end) / 0.22);
+    n.el.style.opacity = 1 - out;
+    n.el.style.transform = `translateY(${-out * 18}px)`;
+    const a = t0 + 0.04;
+    rise(n.label, E(t, a, 0.36), 14);
+    n.words.forEach((w, j) => rise(w, E(t, a + 0.08 + j * 0.045, 0.38)));
+    const after = a + 0.12 + n.words.length * 0.045;
+    n.rest.forEach((el, j) => rise(el, E(t, after + j * 0.12, 0.4), 18));
+    n.items.forEach((el, j) => rise(el, E(t, a + 0.25 + j * Math.min(0.42, (tl.dur - 0.8) / Math.max(1, n.items.length)), 0.4), 22));
+    if (n.big) {
+      rise(n.big, E(t, a, 0.3), 30);
+      const raw = n.big.dataset.n, m = raw.match(/^(\D*)(\d+)(.*)$/);
+      if (m && !/[–\-.]/.test(raw)) n.big.textContent = m[1] + Math.round(Number(m[2]) * E(t, a + 0.05, 0.8)) + m[3];
+    }
+    if (n.was) { rise(n.tag0, E(t, a, 0.3), 10); rise(n.was, E(t, a + 0.05, 0.36), 16); n.strike.style.width = (E(t, a + 0.7, 0.45) * 100) + "%"; }
+  });
+}
+const SFX = SPEC.scenes.map((s) => [ (BY[s.id] || { start: 0 }).start, s.type === "compare" ? "thud" : s.type === "cta" ? "ding" : "whoosh" ]).filter((x, i) => i > 0 || SPEC.scenes[0].type !== "hero");
+render(0);
+window.REEL = { KIND: "video", SIZE: [432, 768], SCALE: 2.5, FPS: 30, DURATION: TOTAL, SFX,
+  ZONE: { top: 46, bottom: 612, left: 24, right: 384 }, STILLS: [["cover", Math.min(TOTAL - 0.1, (BY[SPEC.scenes[0].id].start + 1.4))]],
+  render, ready: () => document.fonts.ready.then(() => render(0)) };
+</script></body></html>

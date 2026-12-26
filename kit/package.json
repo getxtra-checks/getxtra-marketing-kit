@@ -1,0 +1,9 @@
+{
+  "name": "getxtra-reel-maker",
+  "private": true,
+  "type": "module",
+  "description": "Marketing v3: motion-graphics videos, covers and slides for GetXtra products (HTML stage rendered frame by frame, edge-tts voice, ffmpeg).",
+  "dependencies": {
+    "playwright": "1.49.1"
+  }
+}
