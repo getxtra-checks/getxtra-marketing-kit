@@ -20,7 +20,7 @@ jobs:
       fail-fast: false
       max-parallel: 20
       matrix:
-        product: [billxtra, cardxtra, chatbox, classixtra, ecommerce-portal-multi-vendor, emitra, foodxtra, genxtra, get-ai, getshorts, homextra, hotel-management-system, inventory-management-system, jobxtra, listxtra, menuxtra, news-portal, online-classes-tutorial-portal, point-of-sale-pos-system, real-estate-management-system, reviewxtra, sarkari-exam-result-portal, shortxtra, smmxtra, telegram-messaging-bot-control, tools]
+        product: [hotel-management-system]
         group: [carousels, reels-a, reels-b]
     defaults:
       run:
@@ -78,7 +78,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        product: [billxtra, cardxtra, chatbox, classixtra, ecommerce-portal-multi-vendor, emitra, foodxtra, genxtra, get-ai, getshorts, homextra, hotel-management-system, inventory-management-system, jobxtra, listxtra, menuxtra, news-portal, online-classes-tutorial-portal, point-of-sale-pos-system, real-estate-management-system, reviewxtra, sarkari-exam-result-portal, shortxtra, smmxtra, telegram-messaging-bot-control, tools]
+        product: [hotel-management-system]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

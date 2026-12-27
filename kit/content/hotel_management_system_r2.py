@@ -27,7 +27,7 @@ REELS = [
          say="डेवलपर्स के लिए आज एक मॉड्यूल खोलते हैं, ऑनलाइन पेमेंट्स।"),
     dict(id="where", type="point", label="Settings", heading="Its settings live per property.", body="Admin → Folios, cash & GST → Online payments.",
          say="सेटिंग हर प्रॉपर्टी की अलग। एडमिन में फ़ोलियोज़, कैश और जी एस टी, फिर ऑनलाइन पेमेंट्स।"),
-    dict(id="gateways", type="cards", label="Gateways", heading="Seven gateways, your own accounts.", items=[["New in 2.0.0", "Razorpay, Cashfree, Paytm, Stripe"], ["Already there", "PhonePe, PayU and PayPal"], ["Merchant", "your own accounts"]],
+    dict(id="gateways", type="cards", label="Gateways", heading="Seven gateways.", items=[["New", "Razorpay, Cashfree, Paytm, Stripe"], ["Also", "PhonePe, PayU, PayPal"], ["Money", "to your own accounts"]],
          say="रेज़रपे, कैशफ़्री, पेटीएम, स्ट्राइप, फ़ोनपे, पेयू और पेपाल। सब आपके अपने मर्चेंट अकाउंट पर।"),
     dict(id="links", type="point", label="Links", heading="Payment links that expire.", body="After the property's link days; sent by e-mail, WhatsApp or SMS.",
          say="पेमेंट लिंक प्रॉपर्टी के तय दिनों के बाद एक्सपायर। फ़ोलियो से ईमेल, व्हाट्सऐप या एस एम एस पर।"),
