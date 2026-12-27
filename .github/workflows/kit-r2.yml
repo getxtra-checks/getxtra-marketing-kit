@@ -20,7 +20,7 @@ jobs:
       fail-fast: false
       max-parallel: 20
       matrix:
-        product: [advocate-management-system, billxtra, cardxtra, chatbox, classixtra, crm-software-pro, ecommerce-portal-multi-vendor, ecommerce-portal-single-vendor, emitra, facextra, foodxtra, genxtra, get-ai, getshorts, gym-management-fitness-system, homextra, hospital-management-system, hotel-management-system, hr-management-system-pro, inventory-management-system, jobxtra, library-management-system, listxtra, menuxtra, news-portal, newspaper-10, online-classes-tutorial-portal, online-exam-portal, point-of-sale-pos-system, real-estate-management-system, restaurant-pos-system, reviewxtra, sarkari-exam-result-portal, school-erp, shortxtra, smmxtra, socialxtra, telegram-messaging-bot-control, tools]
+        product: [billxtra, cardxtra, chatbox, classixtra, ecommerce-portal-multi-vendor, emitra, foodxtra, genxtra, get-ai, getshorts, homextra, hotel-management-system, inventory-management-system, jobxtra, listxtra, menuxtra, news-portal, online-classes-tutorial-portal, point-of-sale-pos-system, real-estate-management-system, reviewxtra, sarkari-exam-result-portal, shortxtra, smmxtra, telegram-messaging-bot-control, tools]
         group: [carousels, reels-a, reels-b]
     defaults:
       run:
@@ -78,7 +78,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        product: [advocate-management-system, billxtra, cardxtra, chatbox, classixtra, crm-software-pro, ecommerce-portal-multi-vendor, ecommerce-portal-single-vendor, emitra, facextra, foodxtra, genxtra, get-ai, getshorts, gym-management-fitness-system, homextra, hospital-management-system, hotel-management-system, hr-management-system-pro, inventory-management-system, jobxtra, library-management-system, listxtra, menuxtra, news-portal, newspaper-10, online-classes-tutorial-portal, online-exam-portal, point-of-sale-pos-system, real-estate-management-system, restaurant-pos-system, reviewxtra, sarkari-exam-result-portal, school-erp, shortxtra, smmxtra, socialxtra, telegram-messaging-bot-control, tools]
+        product: [billxtra, cardxtra, chatbox, classixtra, ecommerce-portal-multi-vendor, emitra, foodxtra, genxtra, get-ai, getshorts, homextra, hotel-management-system, inventory-management-system, jobxtra, listxtra, menuxtra, news-portal, online-classes-tutorial-portal, point-of-sale-pos-system, real-estate-management-system, reviewxtra, sarkari-exam-result-portal, shortxtra, smmxtra, telegram-messaging-bot-control, tools]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

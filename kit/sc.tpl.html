@@ -10,7 +10,7 @@
 :root { --accent: #9f1239; --accent-bright: #d11d4e; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html, body { width: 420px; height: 525px; overflow: hidden; }
-body { font-family: "Poppins", "Hind", sans-serif; }
+body { font-family: "Poppins", "Hind", sans-serif; overflow-wrap: anywhere; } /* round 2: a file path or a long token wraps instead of running over the edge */
 #s { width: 420px; height: 525px; }
 .slide { width: 420px; height: 525px; position: relative; overflow: hidden; }
 .slide > * { position: relative; z-index: 2; }

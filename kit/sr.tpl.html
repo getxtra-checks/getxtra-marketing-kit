@@ -10,7 +10,7 @@
 :root { --accent: #9f1239; --accent-bright: #d11d4e; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html, body { width: 432px; height: 768px; overflow: hidden; }
-body { font-family: "Poppins", "Hind", sans-serif; }
+body { font-family: "Poppins", "Hind", sans-serif; overflow-wrap: anywhere; } /* round 2: a file path or a long token wraps instead of running over the edge */
 #v { position: absolute; inset: 0; overflow: hidden; }
 .ov { position: absolute; inset: 0; pointer-events: none; z-index: 1; }
 .grid .ov { background-image: linear-gradient(rgba(0,0,0,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(0,0,0,.035) 1px, transparent 1px); background-size: 40px 40px; }
