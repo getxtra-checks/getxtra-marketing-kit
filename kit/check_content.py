@@ -29,7 +29,8 @@ def text_ok(where, *vals):
             P.append(f"{where}: emoji in {str(v)[:40]!r}")
 
 
-for k in ["FOLDER", "NAME", "ACCENT", "ACCENT_BRIGHT", "MARK", "CTA_IG", "CTA_YT", "TAGS", "REELS", "SHORTS", "LONGS", "POSTS", "SUBTITLE"]:
+FIRST = getattr(C, "FIRST", 1)  # round 2: reel-09..16, post-09..16, no Shorts or long videos
+for k in ["FOLDER", "NAME", "ACCENT", "ACCENT_BRIGHT", "MARK", "CTA_IG", "TAGS", "REELS", "POSTS", "SUBTITLE"] + (["CTA_YT", "SHORTS", "LONGS"] if FIRST == 1 else []):
     need(hasattr(C, k), f"missing {k}")
 if P:
     print("\n".join(P)); sys.exit(1)
@@ -64,18 +65,18 @@ def scenes(where, sc, n0, n1, cta):
 
 need(len(C.REELS) == 8, f"{len(C.REELS)} Reels (want 8)")
 for i, r in enumerate(C.REELS):
-    need(r.get("id") == f"reel-{i + 1:02d}", f"reel {i}: id must be reel-{i + 1:02d}")
+    need(r.get("id") == f"reel-{i + FIRST:02d}", f"reel {i}: id must be reel-{i + FIRST:02d}")
     need(r.get("style") == STYLES[i], f"{r.get('id')}: style must be {STYLES[i]} (account {ACCOUNTS[i]})")
     need(r.get("feature") and words(r["feature"]) <= 9, f"{r.get('id')}: feature")
     scenes(r.get("id"), r.get("scenes", []), 6, 9, C.CTA_IG)
-need(len(C.SHORTS) == 2, "want 2 Shorts")
-for i, s in enumerate(C.SHORTS):
+need(FIRST > 1 or len(C.SHORTS) == 2, "want 2 Shorts")
+for i, s in enumerate(getattr(C, "SHORTS", [])):
     need(s.get("id") == f"short-{i + 1:02d}", f"short {i}: id")
     need(s.get("style") in ("editorial", "bold", "tweet", "showcase"), f"{s.get('id')}: style")
     need(s.get("title") and len(s["title"]) <= 100 and "#shorts" in s["title"], f"{s.get('id')}: title ≤100 chars with #shorts")
     scenes(s.get("id"), s.get("scenes", []), 4, 6, C.CTA_YT)
-need([L.get("id") for L in C.LONGS] == ["video", "video-install"], "LONGS must be [video, video-install]")
-for L in C.LONGS:
+need(FIRST > 1 or [L.get("id") for L in C.LONGS] == ["video", "video-install"], "LONGS must be [video, video-install]")
+for L in getattr(C, "LONGS", []):
     sc = L.get("scenes", [])
     need(L.get("file") in (C.FOLDER, C.FOLDER + "-install"), f"{L.get('id')}: file")
     need(L.get("title") and len(L["title"]) <= 100, f"{L.get('id')}: title ≤100 chars")
@@ -100,7 +101,7 @@ for L in C.LONGS:
     need(all(n <= 2 for n in used.values()), f"{L['id']}: a screenshot used more than twice")
 need(len(C.POSTS) == 8, f"{len(C.POSTS)} posts (want 8)")
 for i, p in enumerate(C.POSTS):
-    w = f"post-{i + 1:02d}"
+    w = f"post-{i + FIRST:02d}"
     need(p.get("account") == ACCOUNTS[i], f"{w}: account must be {ACCOUNTS[i]}")
     need(p.get("feature") and p.get("caption"), f"{w}: feature and caption")
     sl = p.get("slides", [])
@@ -122,5 +123,16 @@ heads = [plain(s.get("heading")) for p in C.POSTS for s in p.get("slides", []) i
 need(len(heads) == len(set(heads)), "posts: two slides have the same heading (each post needs its own slides)")
 hooks = [plain(r["scenes"][0].get("heading")) for r in C.REELS]
 need(len(hooks) == len(set(hooks)), "Reels: two hooks are the same")
-print("\n".join(P) if P else f"OK {mod}: 8 Reels, 2 Shorts, 2 long videos, 8 posts")
+R1NAME = getattr(C, "ROUND1", mod.replace("_r2", ""))
+if FIRST > 1 and R1NAME:
+    # round 2: no hook, feature or slide heading may repeat the first round's (kit/content/<module>.py)
+    R1 = importlib.import_module(R1NAME)
+    old = {plain(r["scenes"][0].get("heading")).lower() for r in R1.REELS} | {str(r.get("feature", "")).lower() for r in R1.REELS} \
+        | {plain(s.get("heading")).lower() for p in R1.POSTS for s in p.get("slides", []) if s.get("type") != "cta"} | {str(p.get("feature", "")).lower() for p in R1.POSTS}
+    for r in C.REELS:
+        need(plain(r["scenes"][0].get("heading")).lower() not in old and str(r.get("feature", "")).lower() not in old, f"{r['id']}: hook or feature repeats the first round")
+    for i, p in enumerate(C.POSTS):
+        same = [plain(s.get("heading")) for s in p.get("slides", []) if s.get("type") != "cta" and plain(s.get("heading")).lower() in old]
+        need(not same and str(p.get("feature", "")).lower() not in old, f"post-{i + FIRST:02d}: repeats the first round {same[:2]}")
+print("\n".join(P) if P else f"OK {mod}: 8 Reels" + (", 2 Shorts, 2 long videos" if FIRST == 1 else f" (reel-{FIRST:02d}..)") + ", 8 posts")
 sys.exit(1 if P else 0)

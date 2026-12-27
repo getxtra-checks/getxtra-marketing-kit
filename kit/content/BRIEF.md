@@ -61,3 +61,17 @@ Then run `python3 kit/check_content.py <module>` until it prints OK.
 Also set `SUBTITLE_HI` (a 1–3 word Hindi subtitle, used on the भक्ति भावना carousel). `CTA_IG` and `CTA_YT` are copied
 from school_erp.py with only the Hindi `hq` line made to fit the product (keep "GETXTRA" and "link in bio").
 `MARK` file is already in place at kit/stage/brand/<folder>/mark.svg. The listing screenshots are kit/listing/<folder>/*.webp.
+
+## Round 2 (owner, 27 Dec 2026: new Reels and Posts for after February) — kit/content/<module>_r2.py
+
+- File `kit/content/<module>_r2.py`. Start with `from <module> import FOLDER, NAME, SUBTITLE, SUBTITLE_HI, MARK, ACCENT, ACCENT_BRIGHT, CTA_IG, TAGS`
+  (School ERP has no round-1 module: write those constants yourself and set `ROUND1 = None`), then `FIRST = 9`.
+- `REELS`: 8, ids `reel-09` … `reel-16`, the same account order and styles as round 1 (reel-09 = account 1 editorial … reel-16 =
+  account 8 editorial). `POSTS`: 8, accounts in the same order (they become post-09 … post-16). No SHORTS, no LONGS.
+- Every hook, feature and slide heading is NEW: read the round-1 file and do not repeat its concepts, hooks, features or
+  headings (check_content.py refuses a repeat). Same facts rule: only the README / how-install / CHANGELOG.
+- Round-2 angles per account (all different from round 1): 1 before/after of one daily task; 2 one module explained for a
+  developer (files, settings, how it is extended); 3 a first-person "5 things I check every morning"; 4 the questions buyers
+  ask, answered; 5 a tour of one screen at a time; 6 tips and shortcuts most users miss; 7 a checklist "before you choose
+  software for X"; 8 calm, people-first: how it helps staff and families (Hindi-first).
+- Check with `python3 kit/check_content.py <module>_r2` until it prints OK.

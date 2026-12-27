@@ -1,0 +1,106 @@
+# Marketing kit, round 2 (owner, 27 Dec 2026: "ha sabhi ke liye bana do"): reel-09..16 and post-09..16 of every product,
+# from kit/content/<module>_r2.py. Each pack has pack-add.json (the new items) to add to the product's pack.json on GitHub.
+# Marketing kit v3 (owner, 26 Dec 2026): several products at once, each in the accepted skill look. A product's real
+# screens are its store listing screenshots (kit/listing/<folder>/*.webp). Per product: 8 carousels, 8 Reels, 2 Shorts,
+# 2 long videos (features, install), then the pack as the store's Marketing reads it. Nothing is published.
+# Public on purpose (free Actions): no product code, no product package, no secret is in this repository.
+name: Marketing kit round 2
+on:
+  push:
+    branches: [round2]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  make:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        product: [advocate-management-system, billxtra, cardxtra, chatbox, classixtra, crm-software-pro, ecommerce-portal-multi-vendor, ecommerce-portal-single-vendor, emitra, facextra, foodxtra, genxtra, get-ai, getshorts, gym-management-fitness-system, homextra, hospital-management-system, hotel-management-system, hr-management-system-pro, inventory-management-system, jobxtra, library-management-system, listxtra, menuxtra, news-portal, newspaper-10, online-classes-tutorial-portal, online-exam-portal, point-of-sale-pos-system, real-estate-management-system, restaurant-pos-system, reviewxtra, sarkari-exam-result-portal, school-erp, shortxtra, smmxtra, socialxtra, telegram-messaging-bot-control, tools]
+        group: [carousels, reels-a, reels-b]
+    defaults:
+      run:
+        working-directory: kit
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Tools
+        run: |
+          (sudo apt-get update -qq || true) && sudo apt-get install -y -qq ffmpeg fonts-noto-core > /dev/null
+          pip install -q edge-tts
+          npm install --no-audit --no-fund && npx playwright install --with-deps chromium > /dev/null
+      - name: Stages, voice and texts of the product
+        run: python mk.py "$(echo '${{ matrix.product }}' | tr '-' '_')_r2"
+      - name: Screens from the listing
+        run: |
+          mkdir -p out/shots
+          for f in listing/${{ matrix.product }}/*.*; do [ -e "$f" ] || continue; n=$(basename "$f"); ffmpeg -v error -y -i "$f" -q:v 2 "out/shots/${n%.*}.jpg"; done
+          ls out/shots | wc -l
+      - name: Make
+        run: |
+          set +e; FAIL=""
+          for ID in $(jq -r --arg g "${{ matrix.group }}" '.[$g][]' "groups/${{ matrix.product }}.json"); do
+            if [ -s ONLY_R2 ] && ! grep -qx "$ID" ONLY_R2; then continue; fi   # a rerun of only the items listed in kit/ONLY_R2
+            O="out/$ID"; mkdir -p "$O"; echo "::group::$ID"
+            if [ -f "specs/$ID.json" ]; then python tts.py "specs/$ID.json" "$O" || { FAIL="$FAIL $ID(voice)"; echo "::endgroup::"; continue; }; fi
+            node render.mjs "$ID" out/shots "$O" || FAIL="$FAIL $ID(layout)"
+            if [ -n "$(ls -A "$O/frames" 2>/dev/null)" ]; then
+              python sfx.py "$O"; FPS=$(cat "$O/fps.txt")
+              ffmpeg -v error -y -framerate ${FPS:-30} -i "$O/frames/%05d.jpg" -i "$O/voice.wav" -i "$O/sfx.wav" \
+                -filter_complex "[2:a]volume=0.3[s];[1:a][s]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]" \
+                -map 0:v -map "[a]" -c:v libx264 -preset slow -crf 20 -pix_fmt yuv420p -profile:v high -r ${FPS:-30} \
+                -c:a aac -b:a 160k -ar 48000 -shortest -movflags +faststart "$O/$ID.mp4" || FAIL="$FAIL $ID(mux)"
+              ffprobe -v error -show_entries stream=width,height:format=duration,size -of compact "$O/$ID.mp4"
+              DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$O/$ID.mp4")
+              ffmpeg -v error -y -i "$O/$ID.mp4" -vf "fps=40/${DUR},scale=-2:360,tile=10x4" -frames:v 1 -q:v 3 "$O/sheet.jpg"
+              rm -rf "$O/frames" "$O/aud" "$O/sfx.wav"
+            fi
+            cat "$O/qa.json" 2>/dev/null | head -c 600; echo
+            echo "::endgroup::"
+          done
+          rm -rf out/shots
+          [ -z "$FAIL" ] || { echo "failed:$FAIL"; exit 1; }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'out-${{ matrix.product }}-${{ matrix.group }}', path: kit/out, retention-days: 7, if-no-files-found: ignore }
+  pack:
+    needs: make
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        product: [advocate-management-system, billxtra, cardxtra, chatbox, classixtra, crm-software-pro, ecommerce-portal-multi-vendor, ecommerce-portal-single-vendor, emitra, facextra, foodxtra, genxtra, get-ai, getshorts, gym-management-fitness-system, homextra, hospital-management-system, hotel-management-system, hr-management-system-pro, inventory-management-system, jobxtra, library-management-system, listxtra, menuxtra, news-portal, newspaper-10, online-classes-tutorial-portal, online-exam-portal, point-of-sale-pos-system, real-estate-management-system, restaurant-pos-system, reviewxtra, sarkari-exam-result-portal, school-erp, shortxtra, smmxtra, socialxtra, telegram-messaging-bot-control, tools]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Tools
+        run: (sudo apt-get update -qq || true) && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Texts of the product
+        run: cd kit && python mk.py "$(echo '${{ matrix.product }}' | tr '-' '_')_r2"
+      - name: Items made by the earlier run (kit/PREV_RUN), under this run's
+        if: hashFiles('kit/PREV_RUN_R2') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          mkdir -p prev kit/out
+          gh run download "$(cat kit/PREV_RUN_R2)" --pattern 'out-${{ matrix.product }}-*' --dir prev
+          for d in prev/*/; do cp -r "$d". kit/out/; done
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'out-${{ matrix.product }}-*', path: kit/out, merge-multiple: true }
+      - name: Pack
+        run: |
+          python kit/pack.py "$(echo '${{ matrix.product }}' | tr '-' '_')_r2" kit/out pack
+          du -sh pack/*
+      - uses: actions/upload-artifact@v4
+        with: { name: 'pack-${{ matrix.product }}', path: pack, retention-days: 7 }

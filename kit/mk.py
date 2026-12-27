@@ -13,6 +13,9 @@ C = importlib.import_module(sys.argv[1] if len(sys.argv) > 1 else "school_erp")
 for d in ("stage", "specs", "texts", "groups"):
     os.makedirs(os.path.join(HERE, d), exist_ok=True)
 F = C.FOLDER
+# round 2 (owner, 27 Dec 2026: "ha sabhi ke liye bana do"): reel-09..16 and post-09..16, the same accounts in the same order
+FIRST = getattr(C, "FIRST", 1)
+TAG = "" if FIRST == 1 else f"-r{(FIRST - 1) // 8 + 1}"
 SR = open(os.path.join(HERE, "sr.tpl.html"), encoding="utf-8").read()
 LV = open(os.path.join(HERE, "lv.tpl.html"), encoding="utf-8").read()
 CAROUSELS = ["ig-getxtra.store", "ig-getxtrascripts", "ig-kamleshchopra7611", "fb-code-primex", "fb-getxtra-store", "fb-getxtra-store-updatess",
@@ -48,14 +51,14 @@ STYLES = dict(zip(CAROUSELS, ["editorial", "bold", "tweet", "bold", "showcase", 
 for p in getattr(C, "POSTS", []):
     acc = p["account"]
     sub = SUBS.get(acc) or (C.SUBTITLE if acc == "ig-getxtra.store" else getattr(C, "SUBTITLE_HI", C.SUBTITLE))
-    stage(SC, f"{F}-sc-{acc}", dict(style=STYLES[acc], accent=C.ACCENT, handle=HANDLES[acc], name=C.NAME, sub=sub, mark=MARK, slides=p["slides"]))
-run = [f"{F}-sc-{c}" for c in CAROUSELS]
-for it in C.REELS + C.SHORTS:
+    stage(SC, f"{F}-sc{TAG}-{acc}", dict(style=STYLES[acc], accent=C.ACCENT, handle=HANDLES[acc], name=C.NAME, sub=sub, mark=MARK, slides=p["slides"]))
+run = [f"{F}-sc{TAG}-{c}" for c in CAROUSELS]
+for it in C.REELS + getattr(C, "SHORTS", []):
     sid = f"{F}-v2-{it['id']}"
     stage(SR, sid, dict(style=it["style"], accent=C.ACCENT, accentBright=C.ACCENT_BRIGHT, mark=MARK, scenes=it["scenes"]))
     voice(sid, it["scenes"], "+12%", 0.15, 0.2, 0.8)
     run.append(sid)
-for it in C.LONGS:
+for it in getattr(C, "LONGS", []):
     sid = f"{F}-v2-{it['id']}"
     scenes = [dict(s, type=s.get("type", "screen")) for s in it["scenes"]]
     stage(LV, sid, dict(accent=C.ACCENT, name=C.NAME, mark=MARK, scenes=scenes))
@@ -63,8 +66,8 @@ for it in C.LONGS:
     run.append(sid)
 open(os.path.join(HERE, "RUN"), "w").write("\n".join(run) + "\n")
 reels = [f"{F}-v2-{it['id']}" for it in C.REELS]
-groups = {"carousels": run[:8], "reels-a": reels[:4], "reels-b": reels[4:] + [f"{F}-v2-{it['id']}" for it in C.SHORTS]}
-for it in C.LONGS:
+groups = {"carousels": run[:8], "reels-a": reels[:4], "reels-b": reels[4:] + [f"{F}-v2-{it['id']}" for it in getattr(C, "SHORTS", [])]}
+for it in getattr(C, "LONGS", []):
     groups[it["id"]] = [f"{F}-v2-{it['id']}"]
 os.makedirs(os.path.join(HERE, "groups"), exist_ok=True)
 json.dump(groups, open(os.path.join(HERE, "groups", F + ".json"), "w"), indent=1)
@@ -78,18 +81,18 @@ for it in C.REELS:
     lines = [plain(s.get("heading") or s.get("now") or f"{s.get('big')} {s.get('unit')}") for s in sc[1:-1]][:3]
     cap = f"{hook}\n{sub}\n\n" + "\n".join("• " + l for l in lines if l) + f"\n\nComment GETXTRA and get the link. Link in bio.\n\n{C.TAGS}"
     text(f"{it['id']}-caption.txt", cap)
-for it in C.SHORTS:
+for it in getattr(C, "SHORTS", []):
     sc = it["scenes"]
     desc = plain(sc[0]["heading"]) + "\n\n" + "\n".join("• " + plain(s.get("heading", "")).rstrip(".") + (": " + ", ".join(s["items"]) if s.get("items") and isinstance(s["items"][0], str) else "") for s in sc[1:-1]) \
         + "\n\nComment GETXTRA. Link in bio.\n#shorts " + " ".join(C.TAGS.split()[:2]) + (" #GetXtra" if "#GetXtra" not in C.TAGS.split()[:2] else "")
     text(f"{it['id']}.txt", f"TITLE: {it['title']}\nDESCRIPTION:\n{desc}")
 POST_CAPTIONS = getattr(C, "POST_CAPTIONS", None) or [p["caption"] for p in C.POSTS]
 POST_FEATURES = getattr(C, "POST_FEATURES", None) or [p["feature"] for p in C.POSTS]
-for i, cap in enumerate(POST_CAPTIONS, 1):
+for i, cap in enumerate(POST_CAPTIONS, FIRST):
     text(f"post-{i:02d}-caption.txt", cap + f"\n\nComment GETXTRA and get the link. Link in bio.\n\n{C.TAGS}")
 json.dump({"longs": [dict(id=it["id"], file=it["file"], title=it["title"], feature=it["feature"], scenes=[dict(id=s["id"], name=plain(s.get("heading", "")), no=s.get("no", "")) for s in it["scenes"]],
-                          youtube=it.get("youtube", {})) for it in C.LONGS],
-           "reels": [dict(id=it["id"], feature=it["feature"]) for it in C.REELS], "shorts": [dict(id=it["id"], feature=it["feature"]) for it in C.SHORTS],
-           "posts": [dict(id=f"post-{i:02d}", carousel=c, feature=POST_FEATURES[i - 1]) for i, c in enumerate(CAROUSELS, 1)]},
+                          youtube=it.get("youtube", {})) for it in getattr(C, "LONGS", [])],
+           "reels": [dict(id=it["id"], feature=it["feature"]) for it in C.REELS], "shorts": [dict(id=it["id"], feature=it["feature"]) for it in getattr(C, "SHORTS", [])],
+           "posts": [dict(id=f"post-{i:02d}", carousel=TAG.lstrip("-") + ("-" if TAG else "") + c, feature=POST_FEATURES[i - FIRST]) for i, c in enumerate(CAROUSELS, FIRST)], "first": FIRST},
           open(os.path.join(HERE, "texts", F, "items.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(len(run), "items in RUN")

@@ -86,7 +86,9 @@ for p in items["posts"]:
     pack.append(dict(no=no, key=p["id"], kind="post", feature=p["feature"])); no += 1
 for k, L in enumerate(items["longs"][1:], 2):
     pack.append(dict(no=no, key=f"video-{k:02d}", kind="video", feature=L["feature"])); no += 1
-json.dump(dict(version=1, folder=F, items=pack), open(os.path.join(ig, "pack.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+# round 2 (reel-09.., post-09..): only the new items, added to the product's pack.json on GitHub when it is pushed
+json.dump(dict(version=1, folder=F, items=pack), open(os.path.join(ig, "pack.json" if items.get("first", 1) == 1 else "pack-add.json"), "w", encoding="utf-8"),
+          ensure_ascii=False, indent=1)
 for b in ("instagram", "yt-shorts", "youtube-videos"):
     n = sum(len(fs) for _, _, fs in os.walk(os.path.join(PACK, b, F)))
     print(f"{b}/{F}: {n} files")
