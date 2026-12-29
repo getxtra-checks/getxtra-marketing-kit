@@ -1,0 +1,88 @@
+name: CRM Nexus Pro v2.0.0 licensed feature narration
+on:
+  push:
+    branches: ['preview/crm-v200-licensed-voice-20261229']
+    paths: ['.github/workflows/crm-v200-feature-voice.yml']
+permissions: {}
+jobs:
+  voice:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        group: [fa, fb]
+    steps:
+      - name: Generate each requested original short narration once
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          CHATBOX_VOICE_GROUP: ${{ matrix.group }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os, json, base64, hashlib, pathlib, urllib.request, urllib.error, re, time
+          key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+          if not key:
+              raise SystemExit("ELEVENLABS_API_KEY is not configured for this workflow.")
+          groups = json.loads("{\"fa\":{\"c01\":\"[curious] बिजनेस में नई enquiries और पुराने follow ups एक साथ संभालना मुश्किल होता है। [calm] यह है CRM Nexus Pro दो पॉइंट जीरो, आपका अपना sales workspace।\",\"c02\":\"[calm] चलिए असली demo में admin login करते हैं। [calm] Dashboard पर leads, deals और sales activity का overview मिलता है, ताकि काम की शुरुआत स्पष्ट हो।\",\"c03\":\"[calm] Lead list में enquiry और उसका status देखें। [calm] Customer record खोलने पर संपर्क, संबंधित गतिविधियाँ और बातचीत की जानकारी एक ही जगह review कर सकते हैं।\",\"c04\":\"[calm] Deal pipeline अलग अलग sales stages में अवसर दिखाती है। [calm] किसी deal का detail खोलकर प्रगति, संभावित value और अगला कदम review करें।\",\"c05\":\"[calm] My Day में अपने follow ups और activities देखें। [calm] Calendar से तय कामों को समय के हिसाब से plan करें, ताकि important meeting छूटे नहीं।\",\"c06\":\"[calm] अपनी enquiry के लिए Hindi और English labels वाले web forms तैयार करें। [calm] यहाँ एक fictional form की दोनों भाषाओं में preview देख रहे हैं।\",\"c07\":\"[calm] Quotation का detail और उपलब्ध template options review करें। [calm] Sales order में संबंधित items देख सकते हैं, और invoice workflow के लिए draft तैयार करने का option है।\"},\"fb\":{\"c08\":\"[calm] Collections screen से overdue balance और payment reconciliation की स्थिति review करें। [calm] यह सिर्फ demo है, कोई असली payment process नहीं किया जा रहा।\",\"c09\":\"[curious] Nexus inbox में scoped communication records देखें। [calm] Google और Microsoft mailbox जोड़ने के लिए optional OAuth setup उपलब्ध है, लेकिन यहाँ कोई account connect नहीं करेंगे।\",\"c10\":\"[calm] Customer portal में access और support की settings review करें। [calm] Booking link की मदद से उपलब्ध समय साझा करने का workflow भी मौजूद है।\",\"c11\":\"[calm] Field workspace में visits और beats review करें। [calm] Offline field app और workflow builder जैसे tools अलग अलग operational काम संभालने के लिए उपलब्ध हैं।\",\"c12\":\"[calm] Local advisor में चुनी हुई business information review करें। [calm] Owner operations में backup और security की स्थिति देखें, और access settings से permissions संभालें।\",\"c13\":\"[excited] इस तरह lead से लेकर sales और follow up तक, एक workflow में CRM Nexus Pro। [calm] आज ही product खरीदने के लिए bio check करें या comment में लिखें GetXTRA।\"}}")
+          scripts = groups[os.environ["CHATBOX_VOICE_GROUP"]]
+          voice_id = "zT03pEAEi0VHKciJODfn"
+          model_id = "eleven_v4"
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, hdrs, newurl):
+                  return None
+          opener=urllib.request.build_opener(NoRedirect())
+          # Verify included commercial eligibility before any TTS; never log private account details.
+          try:
+              req=urllib.request.Request("https://api.elevenlabs.io/v1/user/subscription",headers={"xi-api-key":key})
+              with opener.open(req,timeout=30) as response:
+                  sub=json.loads(response.read(2*1024*1024))
+              tier=str(sub.get("tier","")).lower()
+              used=sub.get("character_count")
+              limit=sub.get("character_limit")
+              if tier not in ("starter","creator","pro","scale","business","enterprise"):
+                  print("Commercial-plan verification: not confirmed; no speech requested")
+                  raise SystemExit(1)
+              if not isinstance(used,int) or not isinstance(limit,int) or limit-used<max(2500, 3*sum(len(x) for x in scripts.values())):
+                  print("Included capacity not confirmed; no overage or speech requested")
+                  raise SystemExit(1)
+              print("Commercial-plan and included capacity verified")
+          except urllib.error.HTTPError as e:
+              print("Subscription verification HTTP",e.code,"No speech requested")
+              raise SystemExit(1)
+          output=pathlib.Path("voice-result");output.mkdir()
+          statuses=[]
+          for number,text in scripts.items():
+              payload={"text":text,"model_id":model_id,"language_code":"hi","voice_settings":{"stability":0.36,"similarity_boost":0.75}}
+              req=urllib.request.Request("https://api.elevenlabs.io/v1/text-to-speech/"+voice_id+"/with-timestamps?output_format=mp3_44100_128",data=json.dumps(payload,ensure_ascii=False).encode("utf-8"),headers={"xi-api-key":key,"Content-Type":"application/json"},method="POST")
+              try:
+                  with opener.open(req,timeout=90) as response:
+                      result=json.loads(response.read(8*1024*1024));request_id=response.headers.get("request-id","")
+                  audio=base64.b64decode(result["audio_base64"],validate=True)
+                  alignment=result.get("alignment");normalized=result.get("normalized_alignment")
+                  if len(audio)<1000 or not (alignment or normalized):raise ValueError("Incomplete response")
+                  folder=output/number;folder.mkdir()
+                  (folder/"voice.mp3").write_bytes(audio)
+                  (folder/"alignment.json").write_text(json.dumps({"alignment":alignment,"normalized_alignment":normalized,"text":text},ensure_ascii=False,indent=2),encoding="utf-8")
+                  receipt={"reel":number,"voice_id":voice_id,"model_id":model_id,"characters":len(text),"audio_sha256":hashlib.sha256(audio).hexdigest(),"request_id":request_id,"has_alignment":True}
+                  (folder/"receipt.json").write_text(json.dumps(receipt,indent=2),encoding="utf-8")
+                  statuses.append({"reel":number,"status":"success","characters":len(text)})
+                  print("Completed reel",number,"bytes",len(audio),flush=True)
+                  time.sleep(3)
+              except urllib.error.HTTPError as e:
+                  statuses.append({"reel":number,"status":"HTTP "+str(e.code)})
+                  print("Stopped at reel",number,"HTTP",e.code,"No retry.",flush=True);break
+              except (urllib.error.URLError,TimeoutError,ValueError,KeyError):
+                  statuses.append({"reel":number,"status":"unconfirmed or incomplete"})
+                  print("Stopped at reel",number,"No retry.",flush=True);break
+          (output/"batch-receipt.json").write_text(json.dumps(statuses,indent=2),encoding="utf-8")
+          PY
+      - name: Narration artifact (audio and timing only; no private product data)
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: crm-v200-feature-voice-${{ matrix.group }}
+          path: voice-result/
+          retention-days: 3
+          if-no-files-found: error
