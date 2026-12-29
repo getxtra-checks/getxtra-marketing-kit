@@ -1,0 +1,88 @@
+name: Nexus Market v2.0.0 licensed short narration
+on:
+  push:
+    branches: ['preview/multi-v200-licensed-voice-20261229']
+    paths: ['.github/workflows/multi-v200-short-voice.yml']
+permissions: {}
+jobs:
+  voice:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        group: [a, b, c, d]
+    steps:
+      - name: Generate each requested original short narration once
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          CHATBOX_VOICE_GROUP: ${{ matrix.group }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os, json, base64, hashlib, pathlib, urllib.request, urllib.error, re, time
+          key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+          if not key:
+              raise SystemExit("ELEVENLABS_API_KEY is not configured for this workflow.")
+          groups = json.loads("{\"a\":{\"r01\":\"[confident] अपनी वेबसाइट पर कई विक्रेताओं के साथ मार्केटप्लेस चलाएं। खरीदार एक कार्ट से खरीदारी करें, विक्रेता अपने स्टोर संभालें और ऑपरेटर अलग एडमिन से निगरानी रखे। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r02\":\"[curious] नए विक्रेता को मार्केटप्लेस में कैसे जोड़ें? बिजनेस डिटेल्स, बैंक और जरूरी दस्तावेज़ जमा हों, फिर एडमिन समीक्षा करके निर्णय ले। [confident] मंजूरी के बाद लाइव स्टेट तय करें। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r03\":\"[happy] हर विक्रेता का अपना स्टोर पेज, लोगो और प्रोडक्ट कैटलॉग। [calm] टीम की भूमिकाएं तय करें, और स्टोर में बदलाव की समीक्षा एडमिन से कराएं। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r04\":\"[curious] एक प्रोडक्ट, कई विक्रेता। साझा कैटलॉग में कीमत और ऑफर की तुलना करें। [confident] कैटेगरी नियम और मॉडरेशन से लिस्टिंग की समीक्षा करें। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\"},\"b\":{\"r05\":\"[curious] कई विक्रेताओं से खरीदारी? एक ही कार्ट में सभी आइटम, अलग अलग सेलर का डिलीवरी चार्ज और पूरा टोटल देखें। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r06\":\"[curious] पेमेंट की पुष्टि कैसे होगी? ऑनलाइन पेमेंट में गेटवे की पुष्टि के बाद ही ऑर्डर पेड होता है। कैश ऑन डिलीवरी भी सेलर की शर्तों पर मिलता है। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r07\":\"[curious] एक कार्ट, अलग अलग पार्सल? हर सेलर अपने शिपमेंट और ट्रैकिंग को संभालता है। खरीदार अपने ऑर्डर में सभी सेलर की स्थिति देख सकता है। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r08\":\"[curious] स्टॉक में कितना माल बचा है? हर सेलर अपने पिकअप लोकेशन का स्टॉक, होल्ड और उपलब्ध मात्रा देखे। स्टॉक ट्रांसफर और लेजर से बदलाव ट्रैक करें। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\"},\"c\":{\"r09\":\"[curious] हर विक्रेता की कमीशन दर अलग रखनी है? नेक्सस मार्केट में सेलर और कैटेगरी के हिसाब से फीस के नियम बनाइए। पब्लिश करने से पहले सिमुलेटर में असर जांचिए। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r10\":\"[curious] सेलर को कितना भुगतान देना है? नेक्सस मार्केट में उपलब्ध बैलेंस, पेंडिंग रकम और होल्ड अलग दिखते हैं। पेआउट रन की मंजूरी के बाद बैंक फाइल तैयार होती है। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r11\":\"[curious] रिटर्न पर खरीदार और विक्रेता की बात अलग है? नेक्सस मार्केट में रिक्वेस्ट, फोटो, क्वालिटी चेक और विवाद की टाइमलाइन देखें। अधिकारी के निर्णय और अनुमति से रिफंड प्रोसेस करें। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r12\":\"[curious] ऑफर में छूट का खर्च कौन उठाएगा? नेक्सस मार्केट में कूपन की सीमा, सेलर या मार्केटप्लेस का हिस्सा और सिमुलेटर देखें। मंजूरी के बाद ही प्रमोशन पब्लिश करें। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"s01\":\"[curious] एक ही प्रोडक्ट, कई सेलर्स? नेक्सस मार्केट में कीमत, उपलब्धता और डिस्पैच के आधार पर ऑफर की तुलना करें। अपना पसंदीदा सेलर चुनें। खरीदने के लिए चैनल प्रोफाइल देखें या कमेंट में गेट एक्स्ट्रा लिखें।\"},\"d\":{\"r13\":\"[curious] हर विक्रेता का अपना सेलर हब। [confident] टीम की जिम्मेदारी तय करें, ऑर्डर संभालें और अकाउंट हेल्थ में देर से डिस्पैच, रिटर्न और रेटिंग देखें। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r14\":\"[curious] ग्राहक को सही चुनाव कैसे मिले? [calm] नेक्सस मार्केट में प्रोडक्ट तुलना, विशलिस्ट और वेरिफाइड खरीद की समीक्षा दिखाएं। एडमिन संदिग्ध समीक्षा जांच सकता है। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r15\":\"[curious] पूरे मार्केटप्लेस का हाल एक जगह देखना है? [confident] ऑपरेटर डैशबोर्ड में ऑर्डर, फीस और सेलर रिपोर्ट देखें। सत्रह स्टोर लेआउट में अपना लुक चुनें। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r16\":\"[calm] अपनी होस्टिंग पर अपना मल्टी वेंडर मार्केटप्लेस चलाएं। पी एच पी, नया डेटाबेस और क्रॉन सेट करें। वैध लाइसेंस, साइन किए अपडेट और बैकअप का विकल्प है। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"s02\":\"[curious] विक्रेता का ऑर्डर आया, अब क्या करें? [confident] सेलर हब में ऑर्डर स्वीकार करें, बारकोड से पैकिंग जांचें और डिस्पैच स्टेटस संभालें। खरीदने के लिए चैनल प्रोफाइल देखें या कमेंट में गेट एक्स्ट्रा लिखें।\"}}")
+          scripts = groups[os.environ["CHATBOX_VOICE_GROUP"]]
+          voice_id = "zT03pEAEi0VHKciJODfn"
+          model_id = "eleven_v4"
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, hdrs, newurl):
+                  return None
+          opener=urllib.request.build_opener(NoRedirect())
+          # Verify included commercial eligibility before any TTS; never log private account details.
+          try:
+              req=urllib.request.Request("https://api.elevenlabs.io/v1/user/subscription",headers={"xi-api-key":key})
+              with opener.open(req,timeout=30) as response:
+                  sub=json.loads(response.read(2*1024*1024))
+              tier=str(sub.get("tier","")).lower()
+              used=sub.get("character_count")
+              limit=sub.get("character_limit")
+              if tier not in ("starter","creator","pro","scale","business","enterprise"):
+                  print("Commercial-plan verification: not confirmed; no speech requested")
+                  raise SystemExit(1)
+              if not isinstance(used,int) or not isinstance(limit,int) or limit-used<max(2500, 3*sum(len(x) for x in scripts.values())):
+                  print("Included capacity not confirmed; no overage or speech requested")
+                  raise SystemExit(1)
+              print("Commercial-plan and included capacity verified")
+          except urllib.error.HTTPError as e:
+              print("Subscription verification HTTP",e.code,"No speech requested")
+              raise SystemExit(1)
+          output=pathlib.Path("voice-result");output.mkdir()
+          statuses=[]
+          for number,text in scripts.items():
+              payload={"text":text,"model_id":model_id,"language_code":"hi","voice_settings":{"stability":0.36,"similarity_boost":0.75}}
+              req=urllib.request.Request("https://api.elevenlabs.io/v1/text-to-speech/"+voice_id+"/with-timestamps?output_format=mp3_44100_128",data=json.dumps(payload,ensure_ascii=False).encode("utf-8"),headers={"xi-api-key":key,"Content-Type":"application/json"},method="POST")
+              try:
+                  with opener.open(req,timeout=90) as response:
+                      result=json.loads(response.read(8*1024*1024));request_id=response.headers.get("request-id","")
+                  audio=base64.b64decode(result["audio_base64"],validate=True)
+                  alignment=result.get("alignment");normalized=result.get("normalized_alignment")
+                  if len(audio)<1000 or not (alignment or normalized):raise ValueError("Incomplete response")
+                  folder=output/number;folder.mkdir()
+                  (folder/"voice.mp3").write_bytes(audio)
+                  (folder/"alignment.json").write_text(json.dumps({"alignment":alignment,"normalized_alignment":normalized,"text":text},ensure_ascii=False,indent=2),encoding="utf-8")
+                  receipt={"reel":number,"voice_id":voice_id,"model_id":model_id,"characters":len(text),"audio_sha256":hashlib.sha256(audio).hexdigest(),"request_id":request_id,"has_alignment":True}
+                  (folder/"receipt.json").write_text(json.dumps(receipt,indent=2),encoding="utf-8")
+                  statuses.append({"reel":number,"status":"success","characters":len(text)})
+                  print("Completed reel",number,"bytes",len(audio),flush=True)
+                  time.sleep(3)
+              except urllib.error.HTTPError as e:
+                  statuses.append({"reel":number,"status":"HTTP "+str(e.code)})
+                  print("Stopped at reel",number,"HTTP",e.code,"No retry.",flush=True);break
+              except (urllib.error.URLError,TimeoutError,ValueError,KeyError):
+                  statuses.append({"reel":number,"status":"unconfirmed or incomplete"})
+                  print("Stopped at reel",number,"No retry.",flush=True);break
+          (output/"batch-receipt.json").write_text(json.dumps(statuses,indent=2),encoding="utf-8")
+          PY
+      - name: Narration artifact (audio and timing only; no private product data)
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: multi-v200-short-voice-${{ matrix.group }}
+          path: voice-result/
+          retention-days: 3
+          if-no-files-found: error
