@@ -1,0 +1,88 @@
+name: CRM Nexus Pro v2.0.0 licensed short narration
+on:
+  push:
+    branches: ['preview/crm-v200-licensed-voice-20261229']
+    paths: ['.github/workflows/crm-v200-short-voice.yml']
+permissions: {}
+jobs:
+  voice:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        group: [a, b, c, d]
+    steps:
+      - name: Generate each requested original short narration once
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          CHATBOX_VOICE_GROUP: ${{ matrix.group }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os, json, base64, hashlib, pathlib, urllib.request, urllib.error, re, time
+          key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+          if not key:
+              raise SystemExit("ELEVENLABS_API_KEY is not configured for this workflow.")
+          groups = json.loads("{\"a\":{\"r01\":\"हर ग्राहक की जानकारी अलग जगह है? नेक्सस कस्टमर थ्री सिक्स्टी में जुड़े डील, कोटेशन, इनवॉइस और गतिविधियां अपने अनुमत रिकॉर्ड में देखें। आज ही खरीदने के लिए बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\",\"r02\":\"वेबसाइट की नई इन्क्वायरी किसको दें? लीड कैप्चर से नियमों के अनुसार उपलब्ध सेल्स स्टाफ को लीड मिलती है। कोई उपलब्ध नहीं तो प्रदर्शित क्यू में इंतजार करती है। आज ही खरीदने के लिए बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\",\"r03\":\"डील किस स्टेज पर अटकी है? पाइपलाइन बोर्ड पर स्टेज, रकम और ओवरड्यू फॉलोअप देखें। जरूरी फील्ड भरकर कार्ड आगे बढ़ाएं, बदलाव हिस्ट्री में दर्ज होता है। आज ही खरीदने के लिए बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\",\"r04\":\"आज किस ग्राहक को फॉलोअप करना है? माय डे में आज की एक्टिविटी, ओवरड्यू काम और बिना नेक्स्ट स्टेप वाली लीड्स देखें। कैलेंडर में अगला काम प्लान करें। आज ही खरीदने के लिए बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\"},\"b\":{\"r05\":\"लीड फॉर्म में बदलाव चाहिए? हिंदी और इंग्लिश में प्रीव्यू देखें, फील्ड का क्रम बदलें और लैंडिंग पेज का ए या बी वेरिएंट चुनें। प्रीव्यू से पेज पब्लिश नहीं होता। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r06\":\"हर कोटेशन नए सिरे से बनाना जरूरी नहीं। प्राइवेट टेम्पलेट को दूसरे ड्राफ्ट में लगाएं। कैटलॉग की मौजूदा कीमतें फिर जांचें और फ्री टेक्स्ट की समीक्षा करें। कोटेशन अपने आप नहीं भेजा जाता। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r07\":\"ग्राहक ने कोटेशन स्वीकार किया? उसी स्वीकृत रिवीजन से सेल्स ऑर्डर कन्फर्म करें। अधिकृत कर्मचारी शेष मात्रा के लिए इनवॉइस ड्राफ्ट बना सकते हैं। स्टॉक या भुगतान अपने आप पोस्ट नहीं होता। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r08\":\"कलेक्शन वर्कस्पेस में बकाया और एजिंग देखें। दर्ज इलेक्ट्रॉनिक भुगतान को वास्तविक बैंक स्टेटमेंट की राशि, तारीख और रेफरेंस से मैनुअली मिलाएं। यह नया भुगतान या लाइव बैंक कनेक्शन नहीं है। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\"},\"c\":{\"r09\":\"ईमेल, व्हाट्सऐप, एस एम एस और कॉल के मौजूदा रिकॉर्ड एक जगह देखें। अपने अनुमत रिकॉर्ड में चैनल फिल्टर करें और निजी स्टार लगाएं। इससे नया मैसेज नहीं भेजा जाता। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r10\":\"गूगल या माइक्रोसॉफ्ट का अपना अधिकृत अकाउंट जोड़ें। मैनुअल रिफ्रेश से सीमित ईमेल जानकारी या आने वाले कैलेंडर इवेंट देखें। यह रीड ओनली स्नैपशॉट है, फुल सिंक नहीं। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r11\":\"ग्राहक को सिर्फ उसके अनुमत कोटेशन और इनवॉइस दिखाएं। सुरक्षित एक बार का इनवाइट अलग से दें। पोर्टल में ग्राहक सपोर्ट टिकट और हेल्प आर्टिकल भी देख सकता है। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r12\":\"मीटिंग का समय तय करना है? अपने लीड या कॉन्टैक्ट के लिए एक बार का बुकिंग लिंक बनाएं। उपलब्ध स्लॉट चुनते ही सी आर एम में मीटिंग दर्ज होती है, बाहरी कैलेंडर में नहीं। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"s01\":\"नई इन्क्वायरी से अगला फॉलोअप तय करें। लीड क्यू में रिकॉर्ड देखें, योग्य सेल्स स्टाफ को असाइन करें और जरूरत पर डील में बदलें। पाइपलाइन में अगला कदम साफ रखें। खरीदने के लिए चैनल प्रोफाइल देखें या कमेंट में गेट एक्स्ट्रा लिखें।\"},\"d\":{\"r13\":\"नया लीड आए तो नियम तय करें, शर्त जांचें और फॉलोअप का टास्क बनाएं। रन लॉग में नतीजा और गलती देखें। बाहरी मैसेज के लिए सेटअप और अनुमति जरूरी है। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r14\":\"फील्ड विजिट में इंटरनेट नहीं है? चेक इन और नोट ऑफलाइन कतार में रखिए। नेटवर्क आने पर सिंक करें और रिजेक्ट हुए काम की समीक्षा करें। बैकग्राउंड लोकेशन ट्रैकिंग नहीं होती। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r15\":\"सेल्स टारगेट की प्रगति और वेटेड पाइपलाइन का अनुमान देखें। नेक्सस सेल्स एडवाइजर अनुमत स्थानीय आंकड़े बताता है। वैकल्पिक ए आई में मंजूरी के बाद सिर्फ समेकित संख्याएं जाती हैं। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r16\":\"अपनी होस्टिंग पर नेक्सस सी आर एम चलाएं। ओनर ऑपरेटर सेंटर में सिस्टम हेल्थ देखें और पासफ्रेज से एन्क्रिप्टेड डेटाबेस आर्काइव बनाकर अलग से जांचें। यह लाइव रिस्टोर नहीं है। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"s02\":\"कोटेशन स्वीकार हुआ? उसी रिवीजन से सेल्स ऑर्डर कन्फर्म करें। अधिकृत स्टाफ शेष मात्रा का इनवॉइस ड्राफ्ट बना सकता है। भुगतान अपने आप नहीं होता। खरीदने के लिए चैनल प्रोफाइल देखें या कमेंट में गेट एक्स्ट्रा लिखें।\"}}")
+          scripts = groups[os.environ["CHATBOX_VOICE_GROUP"]]
+          voice_id = "zT03pEAEi0VHKciJODfn"
+          model_id = "eleven_v4"
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, hdrs, newurl):
+                  return None
+          opener=urllib.request.build_opener(NoRedirect())
+          # Verify included commercial eligibility before any TTS; never log private account details.
+          try:
+              req=urllib.request.Request("https://api.elevenlabs.io/v1/user/subscription",headers={"xi-api-key":key})
+              with opener.open(req,timeout=30) as response:
+                  sub=json.loads(response.read(2*1024*1024))
+              tier=str(sub.get("tier","")).lower()
+              used=sub.get("character_count")
+              limit=sub.get("character_limit")
+              if tier not in ("starter","creator","pro","scale","business","enterprise"):
+                  print("Commercial-plan verification: not confirmed; no speech requested")
+                  raise SystemExit(1)
+              if not isinstance(used,int) or not isinstance(limit,int) or limit-used<max(2500, 3*sum(len(x) for x in scripts.values())):
+                  print("Included capacity not confirmed; no overage or speech requested")
+                  raise SystemExit(1)
+              print("Commercial-plan and included capacity verified")
+          except urllib.error.HTTPError as e:
+              print("Subscription verification HTTP",e.code,"No speech requested")
+              raise SystemExit(1)
+          output=pathlib.Path("voice-result");output.mkdir()
+          statuses=[]
+          for number,text in scripts.items():
+              payload={"text":text,"model_id":model_id,"language_code":"hi","voice_settings":{"stability":0.36,"similarity_boost":0.75}}
+              req=urllib.request.Request("https://api.elevenlabs.io/v1/text-to-speech/"+voice_id+"/with-timestamps?output_format=mp3_44100_128",data=json.dumps(payload,ensure_ascii=False).encode("utf-8"),headers={"xi-api-key":key,"Content-Type":"application/json"},method="POST")
+              try:
+                  with opener.open(req,timeout=90) as response:
+                      result=json.loads(response.read(8*1024*1024));request_id=response.headers.get("request-id","")
+                  audio=base64.b64decode(result["audio_base64"],validate=True)
+                  alignment=result.get("alignment");normalized=result.get("normalized_alignment")
+                  if len(audio)<1000 or not (alignment or normalized):raise ValueError("Incomplete response")
+                  folder=output/number;folder.mkdir()
+                  (folder/"voice.mp3").write_bytes(audio)
+                  (folder/"alignment.json").write_text(json.dumps({"alignment":alignment,"normalized_alignment":normalized,"text":text},ensure_ascii=False,indent=2),encoding="utf-8")
+                  receipt={"reel":number,"voice_id":voice_id,"model_id":model_id,"characters":len(text),"audio_sha256":hashlib.sha256(audio).hexdigest(),"request_id":request_id,"has_alignment":True}
+                  (folder/"receipt.json").write_text(json.dumps(receipt,indent=2),encoding="utf-8")
+                  statuses.append({"reel":number,"status":"success","characters":len(text)})
+                  print("Completed reel",number,"bytes",len(audio),flush=True)
+                  time.sleep(3)
+              except urllib.error.HTTPError as e:
+                  statuses.append({"reel":number,"status":"HTTP "+str(e.code)})
+                  print("Stopped at reel",number,"HTTP",e.code,"No retry.",flush=True);break
+              except (urllib.error.URLError,TimeoutError,ValueError,KeyError):
+                  statuses.append({"reel":number,"status":"unconfirmed or incomplete"})
+                  print("Stopped at reel",number,"No retry.",flush=True);break
+          (output/"batch-receipt.json").write_text(json.dumps(statuses,indent=2),encoding="utf-8")
+          PY
+      - name: Narration artifact (audio and timing only; no private product data)
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: crm-v200-short-voice-${{ matrix.group }}
+          path: voice-result/
+          retention-days: 3
+          if-no-files-found: error
