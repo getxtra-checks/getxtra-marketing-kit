@@ -1,0 +1,88 @@
+name: BillXTRA ATLAS Finance Pro v2.1.0 licensed short narration
+on:
+  push:
+    branches: ['preview/billxtra-v210-licensed-voice-20261229']
+    paths: ['.github/workflows/billxtra-v210-short-voice.yml']
+permissions: {}
+jobs:
+  voice:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        group: [a, b, c, d]
+    steps:
+      - name: Generate each requested original short narration once
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          CHATBOX_VOICE_GROUP: ${{ matrix.group }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os, json, base64, hashlib, pathlib, urllib.request, urllib.error, re, time
+          key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+          if not key:
+              raise SystemExit("ELEVENLABS_API_KEY is not configured for this workflow.")
+          groups = json.loads("{\"a\":{\"r01\":\"[curious] काउंटर का कैश हिसाब कैसे रखें? बिल एक्स्ट्रा में लोकेशन चुनकर ओपनिंग कैश दर्ज करें। शिफ्ट बंद करते समय गिना हुआ कैश और अंतर का कारण सेव करें। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r02\":\"[curious] ग्राहक का कार्ट होल्ड करना है? होल्ड से स्टॉक या बिल पोस्ट नहीं होता। कार्ट फिर खोलें, ऑनलाइन नई कीमत जांचें और कैश या डिजिटल भुगतान का सही रिकॉर्ड दें। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r03\":\"[confident] बारकोड या एस के यू से आइटम चुनें। बिल एक्स्ट्रा में कार्ट की कीमत, स्टॉक और टैक्स ऑनलाइन जांचें। भुगतान मिलने की पुष्टि के बाद बिल और रसीद दर्ज करें। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r04\":\"[curious] ग्राहक को सामान बदलना है? बिल एक्स्ट्रा में पात्र बिक्री का पूरा रिटर्न दर्ज करें, सामान वापस लें और मूल भुगतान की वापसी सत्यापित करें। फिर नई बिक्री बनाएं। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\"},\"b\":{\"r05\":\"[curious] बिल का डिज़ाइन अपने बिजनेस जैसा चाहिए? इनवॉइस स्टूडियो में टेम्पलेट, रंग और पेपर साइज़ चुनें। असली प्रिंट प्रीव्यू देखें, टैक्स और कुल रकम नहीं बदलते। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r06\":\"[curious] कोटेशन से इनवॉइस तक काम आसान बनाएं। लिंक्ड सेल्स ऑर्डर से आंशिक इनवॉइस और चालान संभालें। क्रेडिट नोट में मूल बिल और लौटे सामान की जांच करें। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r07\":\"[curious] किस वेयरहाउस में कितना स्टॉक है? बैच, सीरियल और एक्सपायरी देखें। ट्रांसफर और वास्तविक स्टॉक काउंट से रिकॉर्ड मिलाएं। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r08\":\"[curious] पूरा माल अभी नहीं आया? पोस्टेड परचेज बिल से आंशिक रिसीविंग दर्ज करें। वैकल्पिक ए आई रीडर केवल ड्राफ्ट सुझाता है, असली बिल से जांचना जरूरी है। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\"},\"c\":{\"r09\":\"[curious] एक बिल बना, हिसाब भी दर्ज हुआ। बिल एक्स्ट्रा में डबल एंट्री से ट्रायल बैलेंस, प्रॉफिट एंड लॉस और बैलेंस शीट देखिए। आंकड़े अपने रिकॉर्ड से जांचें। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r10\":\"[calm] बैंक स्टेटमेंट की सी एस वी पहले प्रीव्यू करें। रकम और एंट्री मिलाकर रिकंसाइल करें, फिर खर्च की मंजूरी का रिकॉर्ड रखें। बिल एक्स्ट्रा में हर कदम जांच के साथ। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r11\":\"[calm] जी एस टी तैयारी के लिए बिल एक्स्ट्रा में वर्कपेपर और कंप्लायंस कैलेंडर देखें। तय अवधि की सी ए एक्सेस और प्रोफेशनल रिव्यू रखें। ऑटोमैटिक फाइलिंग नहीं होती। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r12\":\"[curious] अगले तेरह हफ्तों का कैश प्लान देखना है? बिल एक्स्ट्रा में दर्ज रकम से कैश प्रोजेक्शन और प्रोडक्ट या कॉस्ट सेंटर का योगदान समझें। अनुमान को गारंटी न मानें। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"s01\":\"[happy] अपना बिल अपने लेआउट में। बिल एक्स्ट्रा के इनवॉइस स्टूडियो में ए फोर और थर्मल प्रिंट प्रीव्यू देखें। अपनी कंपनी की जानकारी सेट करें। खरीदने के लिए चैनल प्रोफाइल देखें या कमेंट में गेट एक्स्ट्रा लिखें।\"},\"d\":{\"r13\":\"[curious] कई बिजनेस का हिसाब अलग रखते हैं? बिल एक्स्ट्रा के ओनर पोर्टफोलियो में एक्टिव बिजनेस की दर्ज बिक्री और बाकी रकम की तुलना करें। यह मैनेजमेंट सारांश है, कानूनी कंसोलिडेशन नहीं। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r14\":\"[curious] अगला स्टॉक प्लान कैसे करें? बिल एक्स्ट्रा ग्रोथ में दर्ज बिक्री से डिमांड का अनुमान, डुप्लीकेट संकेत और ग्राहक क्रेडिट रिव्यू देखें। ये सुझाव हैं, पक्की भविष्यवाणी नहीं। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r15\":\"[confident] सही व्यक्ति को सही एक्सेस दें। बिल एक्स्ट्रा में बिजनेस के अनुसार भूमिकाएं, सेशन और टू स्टेप वेरीफिकेशन संभालें। एन्क्रिप्टेड बैकअप और अलग सुरक्षित रिस्टोर ड्रिल का विकल्प है। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r16\":\"[calm] अपनी होस्टिंग पर अपना बिलिंग वर्कस्पेस चलाएं। बिल एक्स्ट्रा के लिए पी एच पी, नया डेटाबेस और क्रॉन सेट करें। वैध लाइसेंस, साइन किए अपडेट और रिव्यू के साथ वैकल्पिक ए आई सुविधा है। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"s02\":\"[excited] काउंटर पर कार्ट रोकना पड़े? बिल एक्स्ट्रा में होल्ड कार्ट फिर खोलें, ऑनलाइन नई कीमत जांचें और पुष्टि करके बिक्री दर्ज करें। खरीदने के लिए चैनल प्रोफाइल देखें या कमेंट में गेट एक्स्ट्रा लिखें।\"}}")
+          scripts = groups[os.environ["CHATBOX_VOICE_GROUP"]]
+          voice_id = "zT03pEAEi0VHKciJODfn"
+          model_id = "eleven_v4"
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, hdrs, newurl):
+                  return None
+          opener=urllib.request.build_opener(NoRedirect())
+          # Verify included commercial eligibility before any TTS; never log private account details.
+          try:
+              req=urllib.request.Request("https://api.elevenlabs.io/v1/user/subscription",headers={"xi-api-key":key})
+              with opener.open(req,timeout=30) as response:
+                  sub=json.loads(response.read(2*1024*1024))
+              tier=str(sub.get("tier","")).lower()
+              used=sub.get("character_count")
+              limit=sub.get("character_limit")
+              if tier not in ("starter","creator","pro","scale","business","enterprise"):
+                  print("Commercial-plan verification: not confirmed; no speech requested")
+                  raise SystemExit(1)
+              if not isinstance(used,int) or not isinstance(limit,int) or limit-used<max(2500, 3*sum(len(x) for x in scripts.values())):
+                  print("Included capacity not confirmed; no overage or speech requested")
+                  raise SystemExit(1)
+              print("Commercial-plan and included capacity verified")
+          except urllib.error.HTTPError as e:
+              print("Subscription verification HTTP",e.code,"No speech requested")
+              raise SystemExit(1)
+          output=pathlib.Path("voice-result");output.mkdir()
+          statuses=[]
+          for number,text in scripts.items():
+              payload={"text":text,"model_id":model_id,"language_code":"hi","voice_settings":{"stability":0.36,"similarity_boost":0.75}}
+              req=urllib.request.Request("https://api.elevenlabs.io/v1/text-to-speech/"+voice_id+"/with-timestamps?output_format=mp3_44100_128",data=json.dumps(payload,ensure_ascii=False).encode("utf-8"),headers={"xi-api-key":key,"Content-Type":"application/json"},method="POST")
+              try:
+                  with opener.open(req,timeout=90) as response:
+                      result=json.loads(response.read(8*1024*1024));request_id=response.headers.get("request-id","")
+                  audio=base64.b64decode(result["audio_base64"],validate=True)
+                  alignment=result.get("alignment");normalized=result.get("normalized_alignment")
+                  if len(audio)<1000 or not (alignment or normalized):raise ValueError("Incomplete response")
+                  folder=output/number;folder.mkdir()
+                  (folder/"voice.mp3").write_bytes(audio)
+                  (folder/"alignment.json").write_text(json.dumps({"alignment":alignment,"normalized_alignment":normalized,"text":text},ensure_ascii=False,indent=2),encoding="utf-8")
+                  receipt={"reel":number,"voice_id":voice_id,"model_id":model_id,"characters":len(text),"audio_sha256":hashlib.sha256(audio).hexdigest(),"request_id":request_id,"has_alignment":True}
+                  (folder/"receipt.json").write_text(json.dumps(receipt,indent=2),encoding="utf-8")
+                  statuses.append({"reel":number,"status":"success","characters":len(text)})
+                  print("Completed reel",number,"bytes",len(audio),flush=True)
+                  time.sleep(3)
+              except urllib.error.HTTPError as e:
+                  statuses.append({"reel":number,"status":"HTTP "+str(e.code)})
+                  print("Stopped at reel",number,"HTTP",e.code,"No retry.",flush=True);break
+              except (urllib.error.URLError,TimeoutError,ValueError,KeyError):
+                  statuses.append({"reel":number,"status":"unconfirmed or incomplete"})
+                  print("Stopped at reel",number,"No retry.",flush=True);break
+          (output/"batch-receipt.json").write_text(json.dumps(statuses,indent=2),encoding="utf-8")
+          PY
+      - name: Narration artifact (audio and timing only; no private product data)
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: billxtra-v210-short-voice-${{ matrix.group }}
+          path: voice-result/
+          retention-days: 3
+          if-no-files-found: error
