@@ -1,0 +1,88 @@
+name: Hospital Care v3.0.0 licensed short narration
+on:
+  push:
+    branches: ['preview/hospital-v300-licensed-voice-20261229']
+    paths: ['.github/workflows/hospital-v300-short-voice.yml']
+permissions: {}
+jobs:
+  voice:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        group: [a, b, c, d]
+    steps:
+      - name: Generate each requested original short narration once
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          CHATBOX_VOICE_GROUP: ${{ matrix.group }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os, json, base64, hashlib, pathlib, urllib.request, urllib.error, re, time
+          key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+          if not key:
+              raise SystemExit("ELEVENLABS_API_KEY is not configured for this workflow.")
+          groups = json.loads("{\"a\":{\"r01\":\"डॉक्टर ढूंढना अब आसान है। हिंदी या इंग्लिश में नाम या स्पेशलिटी खोजिए, फिर विभाग और लोकेशन चुनिए। हॉस्पिटल के प्रकाशित डॉक्टर तुरंत दिखेंगे। आज ही खरीदने के लिए बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\",\"r02\":\"ओपीडी में भीड़ संभालनी है? उपलब्ध स्लॉट से अपॉइंटमेंट बुक करें, चेक इन पर टोकन दें। पेयर्ड लॉबी स्क्रीन पर डॉक्टर, रूम और टोकन दिखें, मरीज का नाम नहीं। आज ही खरीदने के लिए बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\",\"r03\":\"रजिस्ट्रेशन की लंबी लाइन? सुविधा चालू होने पर मरीज प्राइवेट लिंक से घर पर जानकारी और सहमति भर सकता है। रिसेप्शन मूल आईडी जांचकर ही रिकॉर्ड अप्लाई करता है। आज ही खरीदने के लिए बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\",\"r04\":\"मरीज की जानकारी बिखरी हुई है? अधिकृत देखभाल स्टाफ रिकॉर्ड खोलकर नोट का ड्राफ्ट बना सकता है। साइन किया नोट बदलता नहीं, सुधार अलग एडेंडम में दर्ज होता है। आज ही खरीदने के लिए बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\"},\"b\":{\"r05\":\"कौन सा बेड खाली है? हॉस्पिटल के बेड बोर्ड में उपलब्ध, भर्ती और सफाई वाले बेड अलग दिखते हैं। ट्रांसफर करें तो पुराना बेड सफाई में जाता है। आज ही खरीदने के लिए बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\",\"r06\":\"मरीज़ के अटेंडेंट को नर्स बुलानी है? बेड का क्यू आर स्कैन करके स्टे पिन डालें और रिक्वेस्ट भेजें। डिस्चार्ज होते ही पुराना क्यू आर बंद। आज ही खरीदने के लिए बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\",\"r07\":\"फार्मेसी में कौन सा बैच पहले निकलेगा? स्टॉक में बैच, एक्सपायरी और उपलब्ध मात्रा देखें। काउंटर पर एक्सपायरी के क्रम से स्टॉक जारी होता है। आज ही खरीदने के लिए बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\",\"r08\":\"लैब में रिपोर्ट कहाँ अटकी है? ऑर्डर से सैंपल कलेक्शन, रिसीविंग और रिजल्ट एंट्री तक स्टेटस देखें। अधिकृत रिजल्ट ही रिपोर्ट में आता है। आज ही खरीदने के लिए बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\"},\"c\":{\"r09\":\"रेडियोलॉजी के ऑर्डर कहाँ अटके हैं? स्टडी का स्लॉट बुक करें, वर्कलिस्ट एक्सपोर्ट करें और रेडियोलॉजिस्ट का साइन किया रिपोर्ट रिकॉर्ड में देखें। इमेज आपके अलग पीएसीएस में रहती हैं। आज ही खरीदने के लिए बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\",\"r10\":\"अस्पताल बिलिंग में हर चार्ज का हिसाब चाहिए? विजिट के चार्ज से बिल बनाएं, काउंटर पर भुगतान दर्ज करें और पेशेंट लेजर में बैलेंस देखें। आज ही खरीदने के लिए बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\",\"r11\":\"इंश्योरेंस डेस्क पर कागज छूट रहे हैं? प्री ऑथ की चेकलिस्ट देखें, क्लेम फाइल तैयार करें और बीमा कंपनी का जवाब रिकॉर्ड करें। मंजूरी बीमा कंपनी देती है। आज ही खरीदने के लिए बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\",\"r12\":\"मरीज को रिपोर्ट चाहिए? अधिकृत दस्तावेज पेशेंट पोर्टल में देखें। एक रिपोर्ट का सीमित समय वाला शेयर लिंक बनाएं और जरूरत पर उसे बंद करें। आज ही खरीदने के लिए बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\",\"s01\":\"सही डॉक्टर चाहिए? हिंदी में डॉक्टर का नाम खोजिए, विभाग और लोकेशन चुनिए। ऑनलाइन बुकिंग चालू हो तो उपलब्ध ओपीडी स्लॉट चुन सकते हैं। आज ही खरीदने के लिए बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\"},\"d\":{\"r13\":\"अस्पताल की पूछताछ अब एक जगह। वेबसाइट फॉर्म की इन्क्वायरी देखें, स्टाफ को सौंपें और बुकिंग तक संभालें। कॉन्फ़िगर करने पर व्हाट्सऐप और मेटा लीड्स भी जुड़ती हैं। आज ही खरीदने के लिए बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\",\"r14\":\"बेड खाली हुआ, लेकिन सफाई बाकी है? बेड टर्नअराउंड में काम शुरू करें, क्लीन मार्क करें और बेड बोर्ड अपडेट देखें। मेंटेनेंस टिकट भी ट्रैक करें। आज ही खरीदने के लिए बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\",\"r15\":\"अस्पताल के आंकड़े और रिकॉर्ड संभालें समझदारी से। रिपोर्ट डैशबोर्ड देखें, स्टाफ को भूमिका और स्कोप के अनुसार एक्सेस दें। वैकल्पिक एआई सिर्फ गैर क्लिनिकल ड्राफ्ट बनाता है, समीक्षा इंसान करता है। आज ही खरीदने के लिए बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\",\"r16\":\"अपना क्लिनिक, नर्सिंग होम या हॉस्पिटल? अपने होस्टिंग पर इंस्टॉल करें, सेटअप प्रोफाइल चुनें और जरूरी मॉड्यूल चालू करें। नया ऑरोरा वेबसाइट लुक भी तैयार है। आज ही खरीदने के लिए बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\",\"s02\":\"डिस्चार्ज के बाद बेड सफाई में जाता है। हाउसकीपिंग टास्क शुरू करें, क्लीन मार्क करते ही बेड बोर्ड पर तैयार दिखेगा। आज ही खरीदने के लिए बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\"}}")
+          scripts = groups[os.environ["CHATBOX_VOICE_GROUP"]]
+          voice_id = "zT03pEAEi0VHKciJODfn"
+          model_id = "eleven_v4"
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, hdrs, newurl):
+                  return None
+          opener=urllib.request.build_opener(NoRedirect())
+          # Verify included commercial eligibility before any TTS; never log private account details.
+          try:
+              req=urllib.request.Request("https://api.elevenlabs.io/v1/user/subscription",headers={"xi-api-key":key})
+              with opener.open(req,timeout=30) as response:
+                  sub=json.loads(response.read(2*1024*1024))
+              tier=str(sub.get("tier","")).lower()
+              used=sub.get("character_count")
+              limit=sub.get("character_limit")
+              if tier not in ("starter","creator","pro","scale","business","enterprise"):
+                  print("Commercial-plan verification: not confirmed; no speech requested")
+                  raise SystemExit(1)
+              if not isinstance(used,int) or not isinstance(limit,int) or limit-used<max(2500, 3*sum(len(x) for x in scripts.values())):
+                  print("Included capacity not confirmed; no overage or speech requested")
+                  raise SystemExit(1)
+              print("Commercial-plan and included capacity verified")
+          except urllib.error.HTTPError as e:
+              print("Subscription verification HTTP",e.code,"No speech requested")
+              raise SystemExit(1)
+          output=pathlib.Path("voice-result");output.mkdir()
+          statuses=[]
+          for number,text in scripts.items():
+              payload={"text":text,"model_id":model_id,"language_code":"hi","voice_settings":{"stability":0.36,"similarity_boost":0.75}}
+              req=urllib.request.Request("https://api.elevenlabs.io/v1/text-to-speech/"+voice_id+"/with-timestamps?output_format=mp3_44100_128",data=json.dumps(payload,ensure_ascii=False).encode("utf-8"),headers={"xi-api-key":key,"Content-Type":"application/json"},method="POST")
+              try:
+                  with opener.open(req,timeout=90) as response:
+                      result=json.loads(response.read(8*1024*1024));request_id=response.headers.get("request-id","")
+                  audio=base64.b64decode(result["audio_base64"],validate=True)
+                  alignment=result.get("alignment");normalized=result.get("normalized_alignment")
+                  if len(audio)<1000 or not (alignment or normalized):raise ValueError("Incomplete response")
+                  folder=output/number;folder.mkdir()
+                  (folder/"voice.mp3").write_bytes(audio)
+                  (folder/"alignment.json").write_text(json.dumps({"alignment":alignment,"normalized_alignment":normalized,"text":text},ensure_ascii=False,indent=2),encoding="utf-8")
+                  receipt={"reel":number,"voice_id":voice_id,"model_id":model_id,"characters":len(text),"audio_sha256":hashlib.sha256(audio).hexdigest(),"request_id":request_id,"has_alignment":True}
+                  (folder/"receipt.json").write_text(json.dumps(receipt,indent=2),encoding="utf-8")
+                  statuses.append({"reel":number,"status":"success","characters":len(text)})
+                  print("Completed reel",number,"bytes",len(audio),flush=True)
+                  time.sleep(3)
+              except urllib.error.HTTPError as e:
+                  statuses.append({"reel":number,"status":"HTTP "+str(e.code)})
+                  print("Stopped at reel",number,"HTTP",e.code,"No retry.",flush=True);break
+              except (urllib.error.URLError,TimeoutError,ValueError,KeyError):
+                  statuses.append({"reel":number,"status":"unconfirmed or incomplete"})
+                  print("Stopped at reel",number,"No retry.",flush=True);break
+          (output/"batch-receipt.json").write_text(json.dumps(statuses,indent=2),encoding="utf-8")
+          PY
+      - name: Narration artifact (audio and timing only; no private product data)
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: hospital-v300-short-voice-${{ matrix.group }}
+          path: voice-result/
+          retention-days: 3
+          if-no-files-found: error
