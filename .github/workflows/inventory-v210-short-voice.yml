@@ -1,0 +1,88 @@
+name: Inventory XTRA Pro v2.1.0 licensed short narration
+on:
+  push:
+    branches: ['preview/inventory-v210-licensed-voice-20261229']
+    paths: ['.github/workflows/inventory-v210-short-voice.yml']
+permissions: {}
+jobs:
+  voice:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        group: [a, b, c, d]
+    steps:
+      - name: Generate each requested original short narration once
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          CHATBOX_VOICE_GROUP: ${{ matrix.group }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os, json, base64, hashlib, pathlib, urllib.request, urllib.error, re, time
+          key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+          if not key:
+              raise SystemExit("ELEVENLABS_API_KEY is not configured for this workflow.")
+          groups = json.loads("{\"a\":{\"r01\":\"गोदाम में आज क्या जरूरी है? कमांड सेंटर में अपने अनुमत वेयरहाउस का लो स्टॉक, एक्सपायरी, रिसीविंग और डिस्पैच देखें। आज ही खरीदने के लिए बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\",\"r02\":\"आइटम थ्री सिक्स्टी में स्टॉक, फोटो और कैटलॉग की जानकारी देखें। रजिस्टर्ड बारकोड चुनकर लेबल स्टूडियो में प्रीव्यू करें, फिर लेबल प्रिंट करें। आज ही खरीदने के लिए बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\",\"r03\":\"स्टॉक का हिसाब मिलाना है? एस के यू, वेयरहाउस और तारीख चुनें। लेजर और बैलेंस का फर्क, मालिक के अनुसार क्लोजिंग देखें। यह केवल जांच है, ऑटो रिपेयर नहीं। आज ही खरीदने के लिए बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\",\"r04\":\"सप्लायर का माल अपने स्टॉक जैसा नहीं है। कंसाइनमेंट में रिसीप्ट या रिटर्न का ड्राफ्ट जांचें, फिर पोस्ट करें। गलती पर कारण देकर रिवर्स करें। आज ही खरीदने के लिए बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\"},\"b\":{\"r05\":\"खरीद से पहले बजट जांचें। महीने और वेयरहाउस की अनुमति सीमा तय करें, वार्न या ब्लॉक मोड चुनें। ब्लैंकेट शेड्यूल में बची मात्रा और तारीख देखें। यह लेखा खर्च नहीं है। आज खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r06\":\"माल आने से पहले डॉक अपॉइंटमेंट तय करें। वेयरहाउस के काम के समय और स्लॉट देखें। आगमन दर्ज करें, फिर रिसीविंग और जी आर एन की समीक्षा करें। आज खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r07\":\"क्वालिटी जांच में समस्या मिली? सुधार कार्रवाई में कारण, सुधार और सबूत दर्ज करें। स्वतंत्र अधिकृत व्यक्ति सत्यापित करे या फिर खोले। इससे होल्ड स्टॉक रिलीज नहीं होता। आज खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r08\":\"पिक वेव में सेव किए गए स्टॉप का क्रम और टास्क देखें। पिकिंग, पैकिंग और डिस्पैच का रिकॉर्ड जांचें। यह यात्रा समय का ऑप्टिमाइजेशन नहीं है। आज खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\"},\"c\":{\"r09\":\"[curious] ऑर्डर आया, पर स्टॉक कम है? [calm] जारी सेल्स ऑर्डर में रिज़र्वेशन और बैक ऑर्डर अलग दिखते हैं। तारीख के हिसाब से उपलब्ध मात्रा जाँचें। [excited] आज खरीदने के लिए बायो देखें या कमेंट करें गेट एक्स्ट्रा।\",\"r10\":\"[curious] गोदाम में गिनती अलग निकली? [calm] ट्रांसफर, स्टॉक काउंट और एडजस्टमेंट की समीक्षा करें। ज़रूरी मंज़ूरी और पोस्टिंग के बाद रिकॉर्ड बदलता है। [excited] आज खरीदने के लिए बायो देखें या कमेंट करें गेट एक्स्ट्रा।\",\"r11\":\"[curious] असेंबली से पहले कौन सा सामान कम है? [calm] बी ओ एम और मटेरियल प्लान में ज़रूरत, उपलब्ध स्टॉक और कमी की समीक्षा करें। [excited] आज खरीदने के लिए बायो देखें या कमेंट करें गेट एक्स्ट्रा।\",\"r12\":\"[curious] गोदाम में इंटरनेट गया? [calm] समर्थित फोन ऐप में स्कैन करके एन्क्रिप्टेड ऑफलाइन ड्राफ्ट रखें। वापस ऑनलाइन होकर बदलाव जाँचें, स्टॉक सर्वर से तय होता है। [excited] आज खरीदने के लिए बायो देखें या कमेंट करें गेट एक्स्ट्रा।\",\"s01\":\"[curious] किस बैच की एक्सपायरी पहले है? [calm] बैच और सीरियल की ट्रैकिंग से रिकॉर्ड देखें। [excited] आज खरीदने के लिए बायो देखें या कमेंट करें गेट एक्स्ट्रा।\"},\"d\":{\"r13\":\"भूमिका के अनुसार डैशबोर्ड देखें। जरूरी अनुरोध पर अलग पात्र कर्मचारियों की मंजूरी लें और वेयरहाउस में शिफ्ट व टास्क प्लान करें। यह पेरोल नहीं है। आज ही खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r14\":\"काउंटर पर आइटम स्कैन करें और उपलब्ध स्टॉक जांचें। अधिकृत ऑपरेटर अपने सेल्स इनवॉइस ड्राफ्ट में मात्रा बदल सकता है। अपने आप पोस्टिंग या भुगतान नहीं होता। आज ही खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r15\":\"पार्टनर को सीमित अकाउंट और सपोर्ट टिकट दें। सी आर एम ऑर्डर की फाइल में स्थानीय एस के यू मैप करके समीक्षा करें और ड्राफ्ट बनाएं। लाइव ट्रांसफर नहीं होता। आज ही खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r16\":\"अपनी होस्टिंग पर इन्वेंट्री एक्स्ट्रा प्रो चलाएं। डेटाबेस और अपलोड का बैकअप रखें। अलग वातावरण में इंटीग्रिटी ड्रिल से बैकअप जांचें। यह लाइव रिस्टोर नहीं है। आज ही खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"s02\":\"वेयरहाउस में माल आया? रिसीविंग के बाद क्वालिटी जांच करें। स्वीकृत माल पुट अवे में जाए और होल्ड माल क्वारंटीन में रहे। अलग मंजूरी के बिना रिलीज नहीं। आज ही खरीदने के लिए चैनल प्रोफाइल देखें या कमेंट में गेट एक्स्ट्रा लिखें।\"}}")
+          scripts = groups[os.environ["CHATBOX_VOICE_GROUP"]]
+          voice_id = "zT03pEAEi0VHKciJODfn"
+          model_id = "eleven_v4"
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, hdrs, newurl):
+                  return None
+          opener=urllib.request.build_opener(NoRedirect())
+          # Verify included commercial eligibility before any TTS; never log private account details.
+          try:
+              req=urllib.request.Request("https://api.elevenlabs.io/v1/user/subscription",headers={"xi-api-key":key})
+              with opener.open(req,timeout=30) as response:
+                  sub=json.loads(response.read(2*1024*1024))
+              tier=str(sub.get("tier","")).lower()
+              used=sub.get("character_count")
+              limit=sub.get("character_limit")
+              if tier not in ("starter","creator","pro","scale","business","enterprise"):
+                  print("Commercial-plan verification: not confirmed; no speech requested")
+                  raise SystemExit(1)
+              if not isinstance(used,int) or not isinstance(limit,int) or limit-used<max(2500, 3*sum(len(x) for x in scripts.values())):
+                  print("Included capacity not confirmed; no overage or speech requested")
+                  raise SystemExit(1)
+              print("Commercial-plan and included capacity verified")
+          except urllib.error.HTTPError as e:
+              print("Subscription verification HTTP",e.code,"No speech requested")
+              raise SystemExit(1)
+          output=pathlib.Path("voice-result");output.mkdir()
+          statuses=[]
+          for number,text in scripts.items():
+              payload={"text":text,"model_id":model_id,"language_code":"hi","voice_settings":{"stability":0.36,"similarity_boost":0.75}}
+              req=urllib.request.Request("https://api.elevenlabs.io/v1/text-to-speech/"+voice_id+"/with-timestamps?output_format=mp3_44100_128",data=json.dumps(payload,ensure_ascii=False).encode("utf-8"),headers={"xi-api-key":key,"Content-Type":"application/json"},method="POST")
+              try:
+                  with opener.open(req,timeout=90) as response:
+                      result=json.loads(response.read(8*1024*1024));request_id=response.headers.get("request-id","")
+                  audio=base64.b64decode(result["audio_base64"],validate=True)
+                  alignment=result.get("alignment");normalized=result.get("normalized_alignment")
+                  if len(audio)<1000 or not (alignment or normalized):raise ValueError("Incomplete response")
+                  folder=output/number;folder.mkdir()
+                  (folder/"voice.mp3").write_bytes(audio)
+                  (folder/"alignment.json").write_text(json.dumps({"alignment":alignment,"normalized_alignment":normalized,"text":text},ensure_ascii=False,indent=2),encoding="utf-8")
+                  receipt={"reel":number,"voice_id":voice_id,"model_id":model_id,"characters":len(text),"audio_sha256":hashlib.sha256(audio).hexdigest(),"request_id":request_id,"has_alignment":True}
+                  (folder/"receipt.json").write_text(json.dumps(receipt,indent=2),encoding="utf-8")
+                  statuses.append({"reel":number,"status":"success","characters":len(text)})
+                  print("Completed reel",number,"bytes",len(audio),flush=True)
+                  time.sleep(3)
+              except urllib.error.HTTPError as e:
+                  statuses.append({"reel":number,"status":"HTTP "+str(e.code)})
+                  print("Stopped at reel",number,"HTTP",e.code,"No retry.",flush=True);break
+              except (urllib.error.URLError,TimeoutError,ValueError,KeyError):
+                  statuses.append({"reel":number,"status":"unconfirmed or incomplete"})
+                  print("Stopped at reel",number,"No retry.",flush=True);break
+          (output/"batch-receipt.json").write_text(json.dumps(statuses,indent=2),encoding="utf-8")
+          PY
+      - name: Narration artifact (audio and timing only; no private product data)
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: inventory-v210-short-voice-${{ matrix.group }}
+          path: voice-result/
+          retention-days: 3
+          if-no-files-found: error
