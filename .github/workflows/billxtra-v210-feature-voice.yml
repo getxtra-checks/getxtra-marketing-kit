@@ -1,0 +1,88 @@
+name: BillXTRA ATLAS Finance Pro v2.1.0 licensed feature narration
+on:
+  push:
+    branches: ['preview/billxtra-v210-licensed-voice-20261229']
+    paths: ['.github/workflows/billxtra-v210-feature-voice.yml']
+permissions: {}
+jobs:
+  voice:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        group: [a, b]
+    steps:
+      - name: Generate each requested original short narration once
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          CHATBOX_VOICE_GROUP: ${{ matrix.group }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os, json, base64, hashlib, pathlib, urllib.request, urllib.error, re, time
+          key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+          if not key:
+              raise SystemExit("ELEVENLABS_API_KEY is not configured for this workflow.")
+          groups = json.loads("{\"a\":{\"c01\":\"[curious] दुकान के बिल, स्टॉक और पैसों का हिसाब अलग अलग रखना मुश्किल है? [confident] बिल एक्स्ट्रा एटलस फाइनेंस प्रो में बिलिंग से लेकर बिजनेस की वित्तीय रिपोर्ट तक एक साथ देखिए।\",\"c02\":\"[calm] होम पेज से अपने अकाउंट में लॉग इन करें। [happy] माय बुक्स डैशबोर्ड पर बिक्री, बकाया भुगतान और अलग अलग वर्कस्पेस तुरंत दिखाई देते हैं।\",\"c03\":\"[curious] रिटेल पी ओ एस में खुले काउंटर शिफ्ट से प्रोडक्ट चुनकर बास्केट तैयार करें। [confident] अगर ग्राहक को इंतजार करना है, तो कार्ट होल्ड करें और बाद में फिर खोलें।\",\"c04\":\"[calm] इनवॉइस स्टूडियो में डिजाइन, रंग और टेबल का लेआउट चुनिए। [happy] असली डॉक्यूमेंट का प्रीव्यू देखिए। डिजाइन बदलने पर वित्तीय जानकारी नहीं बदलती।\",\"c05\":\"[calm] डॉक्यूमेंट लिस्ट में इनवॉइस, कोटेशन और डिलीवरी चालान अलग फिल्टर से ढूंढिए। [confident] सेल्स रजिस्टर में दर्ज बिक्री की अवधि और रिपोर्ट देख सकते हैं।\",\"c06\":\"[curious] एटलस इन्वेंट्री में स्टॉक, वेयरहाउस और रीऑर्डर की कमी एक जगह देखें। [calm] बैच और लोकेशन की जानकारी के साथ आवंटित स्टॉक की निगरानी करें।\",\"c07\":\"[calm] चार्ट ऑफ अकाउंट्स में लेजर व्यवस्थित हैं। [confident] ट्रायल बैलेंस और प्रॉफिट एंड लॉस रिपोर्ट से बुक्स में दर्ज हिसाब की समीक्षा करें।\"},\"b\":{\"c08\":\"[curious] फाइनेंस प्रो पिछली कैश गतिविधि से तेरह सप्ताह के अलग प्लानिंग अनुमान दिखाता है। [calm] बैंक रिकंसिलिएशन में स्टेटमेंट और बुक्स की एंट्री मिलाने की सुविधा है।\",\"c09\":\"[calm] जी एस टी कंप्लायंस डेस्क पर बुक्स से तैयार रिटर्न रेडीनेस और रिव्यू की जानकारी देखें। [confident] यह फाइल किया हुआ रिटर्न नहीं है। फाइलिंग से पहले अपने सी ए से जांच करवाएं।\",\"c10\":\"[calm] बिजनेस पोर्टफोलियो में अपने अलग अलग व्यवसायों की बिक्री, खरीद और कलेक्शन साथ देखिए। [confident] यह मैनेजमेंट ओवरव्यू है। हर बिजनेस के अकाउंट्स और टैक्स रिकॉर्ड अलग रहते हैं।\",\"c11\":\"[curious] ग्रोथ वर्कस्पेस में अपनी बुक्स से सीधे सवाल पूछ सकते हैं। [happy] यहां डिमांड अनुमान, क्रेडिट लिमिट और डुप्लीकेट बिल की जांच के विकल्प मिलते हैं।\",\"c12\":\"[calm] सिक्योरिटी सेंटर में अपने लॉग इन डिवाइस और स्टाफ एक्सेस की समीक्षा करें। [confident] टू फैक्टर ऑथेंटिकेशन और रोल आधारित परमिशन के विकल्प भी उपलब्ध हैं।\",\"c13\":\"[happy] इस तरह बिल एक्स्ट्रा एटलस फाइनेंस प्रो में अपने बिजनेस के पूरे हिसाब को व्यवस्थित कीजिए। [excited] इस प्रोडक्ट को आज ही खरीदने के लिए चैनल प्रोफाइल देखें या कमेंट में लिखें गेट एक्स्ट्रा।\"}}")
+          scripts = groups[os.environ["CHATBOX_VOICE_GROUP"]]
+          voice_id = "zT03pEAEi0VHKciJODfn"
+          model_id = "eleven_v4"
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, hdrs, newurl):
+                  return None
+          opener=urllib.request.build_opener(NoRedirect())
+          # Verify included commercial eligibility before any TTS; never log private account details.
+          try:
+              req=urllib.request.Request("https://api.elevenlabs.io/v1/user/subscription",headers={"xi-api-key":key})
+              with opener.open(req,timeout=30) as response:
+                  sub=json.loads(response.read(2*1024*1024))
+              tier=str(sub.get("tier","")).lower()
+              used=sub.get("character_count")
+              limit=sub.get("character_limit")
+              if tier not in ("starter","creator","pro","scale","business","enterprise"):
+                  print("Commercial-plan verification: not confirmed; no speech requested")
+                  raise SystemExit(1)
+              if not isinstance(used,int) or not isinstance(limit,int) or limit-used<max(2500, 3*sum(len(x) for x in scripts.values())):
+                  print("Included capacity not confirmed; no overage or speech requested")
+                  raise SystemExit(1)
+              print("Commercial-plan and included capacity verified")
+          except urllib.error.HTTPError as e:
+              print("Subscription verification HTTP",e.code,"No speech requested")
+              raise SystemExit(1)
+          output=pathlib.Path("voice-result");output.mkdir()
+          statuses=[]
+          for number,text in scripts.items():
+              payload={"text":text,"model_id":model_id,"language_code":"hi","voice_settings":{"stability":0.36,"similarity_boost":0.75}}
+              req=urllib.request.Request("https://api.elevenlabs.io/v1/text-to-speech/"+voice_id+"/with-timestamps?output_format=mp3_44100_128",data=json.dumps(payload,ensure_ascii=False).encode("utf-8"),headers={"xi-api-key":key,"Content-Type":"application/json"},method="POST")
+              try:
+                  with opener.open(req,timeout=90) as response:
+                      result=json.loads(response.read(8*1024*1024));request_id=response.headers.get("request-id","")
+                  audio=base64.b64decode(result["audio_base64"],validate=True)
+                  alignment=result.get("alignment");normalized=result.get("normalized_alignment")
+                  if len(audio)<1000 or not (alignment or normalized):raise ValueError("Incomplete response")
+                  folder=output/number;folder.mkdir()
+                  (folder/"voice.mp3").write_bytes(audio)
+                  (folder/"alignment.json").write_text(json.dumps({"alignment":alignment,"normalized_alignment":normalized,"text":text},ensure_ascii=False,indent=2),encoding="utf-8")
+                  receipt={"reel":number,"voice_id":voice_id,"model_id":model_id,"characters":len(text),"audio_sha256":hashlib.sha256(audio).hexdigest(),"request_id":request_id,"has_alignment":True}
+                  (folder/"receipt.json").write_text(json.dumps(receipt,indent=2),encoding="utf-8")
+                  statuses.append({"reel":number,"status":"success","characters":len(text)})
+                  print("Completed reel",number,"bytes",len(audio),flush=True)
+                  time.sleep(3)
+              except urllib.error.HTTPError as e:
+                  statuses.append({"reel":number,"status":"HTTP "+str(e.code)})
+                  print("Stopped at reel",number,"HTTP",e.code,"No retry.",flush=True);break
+              except (urllib.error.URLError,TimeoutError,ValueError,KeyError):
+                  statuses.append({"reel":number,"status":"unconfirmed or incomplete"})
+                  print("Stopped at reel",number,"No retry.",flush=True);break
+          (output/"batch-receipt.json").write_text(json.dumps(statuses,indent=2),encoding="utf-8")
+          PY
+      - name: Narration artifact (audio and timing only; no private product data)
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: billxtra-v210-feature-voice-${{ matrix.group }}
+          path: voice-result/
+          retention-days: 3
+          if-no-files-found: error
