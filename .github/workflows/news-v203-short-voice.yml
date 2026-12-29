@@ -1,0 +1,88 @@
+name: NewsXTRA Pro v2.0.3 licensed short narration
+on:
+  push:
+    branches: ['preview/news-v203-licensed-voice-20261229']
+    paths: ['.github/workflows/news-v203-short-voice.yml']
+permissions: {}
+jobs:
+  voice:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        group: [a, b, c, d]
+    steps:
+      - name: Generate each requested original short narration once
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          CHATBOX_VOICE_GROUP: ${{ matrix.group }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os, json, base64, hashlib, pathlib, urllib.request, urllib.error, re, time
+          key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+          if not key:
+              raise SystemExit("ELEVENLABS_API_KEY is not configured for this workflow.")
+          groups = json.loads("{\"a\":{\"01\":\"खबर पढ़ने का नया अंदाज़। लीड स्टोरी, लेटेस्ट न्यूज़ और हिंदी इंग्लिश एडिशन, सब एक न्यूज़ पोर्टल पर। अपना डिजिटल न्यूज़रूम शुरू करें। बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\",\"02\":\"मोबाइल पर खबरें पढ़ना अब और आसान। लाइट और डार्क मोड, नीचे नेविगेशन और टेक्स्ट साइज़ कंट्रोल। अपने रीडर्स को दें बेहतर अनुभव। बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\",\"03\":\"रिपोर्टर ने खबर लिखी? पहले ड्राफ्ट, फिर सब एडिटिंग, रिव्यू और अप्रूवल। अधिकृत एडिटर के पब्लिश करने पर ही खबर लाइव। बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\",\"04\":\"हर रिपोर्टर को पूरी न्यूज़रूम एक्सेस क्यों दें? एडिशन, डेस्क और रीजन के हिसाब से परमिशन तय करें। लीगल रिस्क खबर पर दो अधिकृत लोगों की मंज़ूरी। बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\"},\"b\":{\"r05\":\"[curious] खबर लिखना आसान होना चाहिए। [calm] ब्लॉक एडिटर में हेडिंग, तस्वीर और गैलरी जोड़ें। रोमन में हिंदी टाइप करें। तस्वीर का हिंदी इंग्लिश कैप्शन और क्रेडिट संभालें। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r06\":\"[curious] तस्वीर की अनुमति कब खत्म होगी? [calm] मीडिया लाइब्रेरी में स्रोत, लाइसेंस और समाप्ति तारीख दर्ज करें। अधिकार खत्म होने पर प्रकाशन रुकता है। एजेंसी कॉपी अपने लाइसेंस के अनुसार समीक्षा करें। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r07\":\"[curious] रिपोर्टर के फोन में नेटवर्क नहीं? [calm] ब्राउज़र ऐप में खबर और तस्वीरें ड्राफ्ट करें। नेटवर्क आने पर सिंक दबाएं, फिर डेस्क समीक्षा करे। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r08\":\"[curious] लाइव अपडेट देना है? [calm] प्रकाशित लाइव ब्लॉग में नई अपडेट जोड़ें। अहम घटना पिन करें। ब्रेकिंग टिकर में शुरू और खत्म होने का समय सेट करें। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\"},\"c\":{\"r09\":\"खबर खोजने के लिए सही स्पेलिंग याद होना ज़रूरी नहीं। न्यूज़ एक्स्ट्रा प्रो में हिंदी और रोमन शब्दों से प्रकाशित खबरें खोजें। सेक्शन, जगह और तारीख के फ़िल्टर लगाएं। आज ही खरीदने के लिए बायो देखें या कमेंट करें गेट एक्स्ट्रा।\",\"r10\":\"अखबार के पन्ने अब डिजिटल भी पढ़ें। न्यूज़ एक्स्ट्रा प्रो में ई-पेपर का पेज बदलें, ज़ूम करें और पुराने अंक देखें। प्रकाशक पढ़ने की अनुमति तय करता है। आज ही खरीदने के लिए बायो देखें या कमेंट करें गेट एक्स्ट्रा।\",\"r11\":\"हर कहानी सिर्फ़ टेक्स्ट नहीं होती। न्यूज़ एक्स्ट्रा प्रो में फोटो गैलरी, वीडियो और वेब स्टोरी के अलग लेआउट बनाएं। प्रकाशित करें और मोबाइल पर पढ़ने का अनुभव दें। आज ही खरीदने के लिए बायो देखें या कमेंट करें गेट एक्स्ट्रा।\",\"r12\":\"प्रीमियम खबरों पर पढ़ने की सीमा तय करनी है? न्यूज़ एक्स्ट्रा प्रो में नई खबर के लिए मेंबर ओनली या मीटर्ड एक्सेस चुनें। निजी लेख को अलग एडिटर की मंज़ूरी चाहिए। खरीदने के लिए बायो देखें या कमेंट करें गेट एक्स्ट्रा।\",\"s01\":\"ई-पेपर पढ़ते समय पन्ना बदलें, ज़ूम करें और पुराना अंक खोलें। न्यूज़ एक्स्ट्रा प्रो में डिजिटल अखबार का अनुभव देखिए। खरीदने के लिए बायो देखें या कमेंट करें गेट एक्स्ट्रा।\"},\"d\":{\"13\":\"न्यूज़ वेबसाइट पर विज्ञापन कहाँ दिखेगा? स्लॉट और कैंपेन तय करें। सत्यापित विज्ञापनदाता क्रिएटिव का प्रूफ देखकर मंज़ूरी दे सकता है, बदलाव भी मांग सकता है। बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\",\"14\":\"हर न्यूज़ अलर्ट सबको भेजना ज़रूरी नहीं। रीडर अपनी पसंद के टॉपिक चुनें, न्यूज़लेटर की सहमति दें। पुश में क्वायट आवर्स और डेली लिमिट सेट करें। बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\",\"15\":\"कौन सी खबर ज़्यादा पढ़ी गई? लोकल एनालिटिक्स में व्यूज़, रीडिंग टाइम और ट्रैफिक सोर्स देखें। डेमो के नंबर सिर्फ उदाहरण हैं, असली ट्रैफिक नहीं। बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\",\"16\":\"अपनी होस्टिंग पर न्यूज़ पोर्टल चलाएँ। खाली डेटाबेस में इंस्टॉलर सेटअप करें। एस ई ओ सेटिंग्स और आर्काइव से प्रकाशित खबरें व्यवस्थित करें। बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\",\"S02\":\"रिपोर्टर की खबर सीधे लाइव नहीं। पहले ड्राफ्ट, फिर एडिटोरियल रिव्यू, और मंज़ूरी के बाद पब्लिश। एक ही पोर्टल पर न्यूज़रूम से रीडर तक। कमेंट में लिखें गेट एक्स्ट्रा।\"}}")
+          scripts = groups[os.environ["CHATBOX_VOICE_GROUP"]]
+          voice_id = "zT03pEAEi0VHKciJODfn"
+          model_id = "eleven_v4"
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, hdrs, newurl):
+                  return None
+          opener=urllib.request.build_opener(NoRedirect())
+          # Verify included commercial eligibility before any TTS; never log private account details.
+          try:
+              req=urllib.request.Request("https://api.elevenlabs.io/v1/user/subscription",headers={"xi-api-key":key})
+              with opener.open(req,timeout=30) as response:
+                  sub=json.loads(response.read(2*1024*1024))
+              tier=str(sub.get("tier","")).lower()
+              used=sub.get("character_count")
+              limit=sub.get("character_limit")
+              if tier not in ("starter","creator","pro","scale","business","enterprise"):
+                  print("Commercial-plan verification: not confirmed; no speech requested")
+                  raise SystemExit(1)
+              if not isinstance(used,int) or not isinstance(limit,int) or limit-used<max(2500, 3*sum(len(x) for x in scripts.values())):
+                  print("Included capacity not confirmed; no overage or speech requested")
+                  raise SystemExit(1)
+              print("Commercial-plan and included capacity verified")
+          except urllib.error.HTTPError as e:
+              print("Subscription verification HTTP",e.code,"No speech requested")
+              raise SystemExit(1)
+          output=pathlib.Path("voice-result");output.mkdir()
+          statuses=[]
+          for number,text in scripts.items():
+              payload={"text":text,"model_id":model_id,"language_code":"hi","voice_settings":{"stability":0.36,"similarity_boost":0.75}}
+              req=urllib.request.Request("https://api.elevenlabs.io/v1/text-to-speech/"+voice_id+"/with-timestamps?output_format=mp3_44100_128",data=json.dumps(payload,ensure_ascii=False).encode("utf-8"),headers={"xi-api-key":key,"Content-Type":"application/json"},method="POST")
+              try:
+                  with opener.open(req,timeout=90) as response:
+                      result=json.loads(response.read(8*1024*1024));request_id=response.headers.get("request-id","")
+                  audio=base64.b64decode(result["audio_base64"],validate=True)
+                  alignment=result.get("alignment");normalized=result.get("normalized_alignment")
+                  if len(audio)<1000 or not (alignment or normalized):raise ValueError("Incomplete response")
+                  folder=output/number;folder.mkdir()
+                  (folder/"voice.mp3").write_bytes(audio)
+                  (folder/"alignment.json").write_text(json.dumps({"alignment":alignment,"normalized_alignment":normalized,"text":text},ensure_ascii=False,indent=2),encoding="utf-8")
+                  receipt={"reel":number,"voice_id":voice_id,"model_id":model_id,"characters":len(text),"audio_sha256":hashlib.sha256(audio).hexdigest(),"request_id":request_id,"has_alignment":True}
+                  (folder/"receipt.json").write_text(json.dumps(receipt,indent=2),encoding="utf-8")
+                  statuses.append({"reel":number,"status":"success","characters":len(text)})
+                  print("Completed reel",number,"bytes",len(audio),flush=True)
+                  time.sleep(3)
+              except urllib.error.HTTPError as e:
+                  statuses.append({"reel":number,"status":"HTTP "+str(e.code)})
+                  print("Stopped at reel",number,"HTTP",e.code,"No retry.",flush=True);break
+              except (urllib.error.URLError,TimeoutError,ValueError,KeyError):
+                  statuses.append({"reel":number,"status":"unconfirmed or incomplete"})
+                  print("Stopped at reel",number,"No retry.",flush=True);break
+          (output/"batch-receipt.json").write_text(json.dumps(statuses,indent=2),encoding="utf-8")
+          PY
+      - name: Narration artifact (audio and timing only; no private product data)
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: news-v203-short-voice-${{ matrix.group }}
+          path: voice-result/
+          retention-days: 3
+          if-no-files-found: error
