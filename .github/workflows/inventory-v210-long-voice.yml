@@ -1,0 +1,88 @@
+name: Inventory XTRA Pro v2.1.0 licensed long narration
+on:
+  push:
+    branches: ['preview/inventory-v210-licensed-voice-20261229']
+    paths: ['.github/workflows/inventory-v210-long-voice.yml']
+permissions: {}
+jobs:
+  voice:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        group: [fa, fb, ia, ib]
+    steps:
+      - name: Generate each requested original long narration once
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          CHATBOX_VOICE_GROUP: ${{ matrix.group }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os, json, base64, hashlib, pathlib, urllib.request, urllib.error, re, time
+          key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+          if not key:
+              raise SystemExit("ELEVENLABS_API_KEY is not configured for this workflow.")
+          groups = json.loads("{\"fa\":{\"c01\":\"[curious] Warehouse में माल कहाँ रखा है और कितना बचा है, यह अंदाज़े से नहीं पता चलना चाहिए। यह है Inventory XTRA Pro दो पॉइंट एक, आपका inventory workspace।\",\"c02\":\"[calm] चलिए असली demo में admin login करते हैं। Stock command centre पर उपलब्ध stock, pending काम और purchase तथा sales का overview देख सकते हैं।\",\"c03\":\"[calm] Item catalogue में product photo, SKU और उसकी पहचान देखें। Item तीन सौ साठ view से warehouse stock, batches और movement details review कर सकते हैं।\",\"c04\":\"[calm] Stock reconciliation में SKU, warehouse, batch और owner के हिसाब से records compare करें। अंतर दिखने पर review करें, यह अपने आप stock को नहीं बदलता।\",\"c05\":\"[calm] Supplier consignment का stock अपनी inventory से अलग custody में track करें। Procurement budgets में authorization limits और blanket purchase schedule में बाकी quantities review करें।\",\"c06\":\"[calm] Dock appointment register में आने वाले माल की planning देखें। Goods receipt और inbound board में receiving, inspection और quality checking का workflow review करें।\"},\"fb\":{\"c07\":\"[calm] Sales order के साथ available stock और reservation की स्थिति देख सकते हैं। Allocation और available to promise review से quantity का फैसला लें, delivery की guarantee नहीं।\",\"c08\":\"[calm] Outbound board में picking, packing और dispatch के अलग चरण देखें। Pick path की saved sequence और warehouse handoff review करें, कोई courier ETA guarantee नहीं।\",\"c09\":\"[calm] Stock transfer में warehouse के बीच माल की recorded movement देखें। Stock counts के workspace में गिनती और variance review के विकल्प हैं।\",\"c10\":\"[calm] Assembly के लिए bill of materials और production orders की व्यवस्था है। Materials plan मौजूदा owned free stock से आवश्यकता compare करता है, खुद खरीदारी नहीं करता।\",\"c11\":\"[calm] Phone app और mobile review से scan तथा warehouse work का workflow संभालें। Counter sales में draft तैयार करने का workspace है, कोई असली sale यहाँ नहीं करेंगे।\",\"c12\":\"[calm] Approval rules में review और quorum controls देखें। Staff workload, secure partner access और owner security से जिम्मेदारी तथा audit की जानकारी संभाल सकते हैं।\",\"c13\":\"[excited] Inventory XTRA Pro में stock से purchase और dispatch तक, हर चरण का स्पष्ट workflow मिलता है। आज ही product खरीदने के लिए bio check करें या comment में लिखें GetXTRA।\"},\"ia\":{\"i01\":\"[calm] इन्वेंटरी एक्स्ट्रा प्रो की खरीदी हुई ज़िप फाइल एक्सट्रैक्ट करें। इंडेक्स फाइल वेबसाइट फोल्डर में सीधे रखें।\",\"i02\":\"[calm] स्टॉक का डेटा अलग रखने के लिए नया खाली डेटाबेस बनाएं। उसे यूज़र और ज़रूरी परमीशन दें।\",\"i03\":\"[calm] इंस्टॉलर में पी एच पी आठ दशमलव एक या नया वर्ज़न, ज़रूरी एक्सटेंशन और राइटेबल फोल्डर चेक करें।\",\"i04\":\"[calm] अब होस्ट, पोर्ट, डेटाबेस नाम, यूज़र और पासवर्ड भरें। कनेक्शन टेस्ट पास होने पर आगे बढ़ें।\",\"i05\":\"[calm] इन्वेंटरी साइट का नाम, एड्रेस और भाषा चुनें। असली बिजनेस के लिए लाइव मोड रखें, फिर ओनर एडमिन खाता बनाएं।\",\"i06\":\"[calm] ईमेल के लिए एस एम टी पी सेटअप भरें। अगर अभी तैयार नहीं है, तो लॉग मोड चुनकर आगे बढ़ें।\",\"i07\":\"[calm] असली डोमेन पर अपना खरीदा लाइसेंस एक्टिवेट करें। सिर्फ लोकल टेस्ट में बिना लाइसेंस इंस्टॉल कर सकते हैं।\"},\"ib\":{\"i08\":\"[calm] इंस्टॉलेशन पूरा हो गया है। असली होस्टिंग में दिखाया गया क्रॉन कमांड हर मिनट के लिए सेट करें और एच टी टी पी एस चालू रखें।\",\"i09\":\"[calm] सुरक्षा के लिए अब डिलीट इंस्टॉलर बटन दबाएं। इसके बाद एडमिन लॉगिन खोलें।\",\"i10\":\"[calm] अपना एडमिन ईमेल और पासवर्ड डालकर साइन इन करें। यही पहली ओनर लॉगिन है।\",\"i11\":\"[calm] अब असली डैशबोर्ड खुल गया है। ऊपर स्टॉक ऑन हैंड, सेल्स ऑर्डर और परचेज ऑर्डर के विकल्प हैं।\",\"i12\":\"[calm] सेटिंग में साइट का नाम और भाषा देख सकते हैं। सिस्टम में पी एच पी, डेटाबेस और शेड्यूलर की स्थिति चेक करें।\",\"i13\":\"[excited] इन्वेंटरी एक्स्ट्रा प्रो खरीदने के लिए चैनल प्रोफाइल देखें, या कमेंट में गेट एक्स्ट्रा लिखें।\"}}")
+          scripts = groups[os.environ["CHATBOX_VOICE_GROUP"]]
+          voice_id = "zT03pEAEi0VHKciJODfn"
+          model_id = "eleven_v4"
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, hdrs, newurl):
+                  return None
+          opener=urllib.request.build_opener(NoRedirect())
+          # Verify included commercial eligibility before any TTS; never log private account details.
+          try:
+              req=urllib.request.Request("https://api.elevenlabs.io/v1/user/subscription",headers={"xi-api-key":key})
+              with opener.open(req,timeout=30) as response:
+                  sub=json.loads(response.read(2*1024*1024))
+              tier=str(sub.get("tier","")).lower()
+              used=sub.get("character_count")
+              limit=sub.get("character_limit")
+              if tier not in ("starter","creator","pro","scale","business","enterprise"):
+                  print("Commercial-plan verification: not confirmed; no speech requested")
+                  raise SystemExit(1)
+              if not isinstance(used,int) or not isinstance(limit,int) or limit-used<max(2500, 3*sum(len(x) for x in scripts.values())):
+                  print("Included capacity not confirmed; no overage or speech requested")
+                  raise SystemExit(1)
+              print("Commercial-plan and included capacity verified")
+          except urllib.error.HTTPError as e:
+              print("Subscription verification HTTP",e.code,"No speech requested")
+              raise SystemExit(1)
+          output=pathlib.Path("voice-result");output.mkdir()
+          statuses=[]
+          for number,text in scripts.items():
+              payload={"text":text,"model_id":model_id,"language_code":"hi","voice_settings":{"stability":0.36,"similarity_boost":0.75}}
+              req=urllib.request.Request("https://api.elevenlabs.io/v1/text-to-speech/"+voice_id+"/with-timestamps?output_format=mp3_44100_128",data=json.dumps(payload,ensure_ascii=False).encode("utf-8"),headers={"xi-api-key":key,"Content-Type":"application/json"},method="POST")
+              try:
+                  with opener.open(req,timeout=90) as response:
+                      result=json.loads(response.read(8*1024*1024));request_id=response.headers.get("request-id","")
+                  audio=base64.b64decode(result["audio_base64"],validate=True)
+                  alignment=result.get("alignment");normalized=result.get("normalized_alignment")
+                  if len(audio)<1000 or not (alignment or normalized):raise ValueError("Incomplete response")
+                  folder=output/number;folder.mkdir()
+                  (folder/"voice.mp3").write_bytes(audio)
+                  (folder/"alignment.json").write_text(json.dumps({"alignment":alignment,"normalized_alignment":normalized,"text":text},ensure_ascii=False,indent=2),encoding="utf-8")
+                  receipt={"reel":number,"voice_id":voice_id,"model_id":model_id,"characters":len(text),"audio_sha256":hashlib.sha256(audio).hexdigest(),"request_id":request_id,"has_alignment":True}
+                  (folder/"receipt.json").write_text(json.dumps(receipt,indent=2),encoding="utf-8")
+                  statuses.append({"reel":number,"status":"success","characters":len(text)})
+                  print("Completed reel",number,"bytes",len(audio),flush=True)
+                  time.sleep(3)
+              except urllib.error.HTTPError as e:
+                  statuses.append({"reel":number,"status":"HTTP "+str(e.code)})
+                  print("Stopped at reel",number,"HTTP",e.code,"No retry.",flush=True);break
+              except (urllib.error.URLError,TimeoutError,ValueError,KeyError):
+                  statuses.append({"reel":number,"status":"unconfirmed or incomplete"})
+                  print("Stopped at reel",number,"No retry.",flush=True);break
+          (output/"batch-receipt.json").write_text(json.dumps(statuses,indent=2),encoding="utf-8")
+          PY
+      - name: Narration artifact (audio and timing only; no private product data)
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: inventory-v210-long-voice-${{ matrix.group }}
+          path: voice-result/
+          retention-days: 3
+          if-no-files-found: error
