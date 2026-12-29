@@ -1,0 +1,88 @@
+name: Advocate v4.0.1 licensed remaining narration
+on:
+  push:
+    branches: ['preview/advocate-v401-voice-completion-20261229']
+    paths: ['.github/workflows/advocate-v401-licensed-voice.yml']
+permissions: {}
+jobs:
+  voice:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        group: [a]
+    steps:
+      - name: Generate each requested original short narration once
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          CHATBOX_VOICE_GROUP: ${{ matrix.group }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os, json, base64, hashlib, pathlib, urllib.request, urllib.error, re, time
+          key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+          if not key:
+              raise SystemExit("ELEVENLABS_API_KEY is not configured for this workflow.")
+          groups = json.loads("{\"a\":{\"r10\":\"[curious] क्या हर स्टाफ को हर केस दिखना चाहिए? [calm] एडवोकेट में फर्म, ब्रांच और रोल के अनुसार एक्सेस तय करें। गोपनीय मामलों में अधिकृत टीम ही रिकॉर्ड देखे। खरीदने के लिए बायो देखें, या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r11\":\"[happy] अपने चेंबर की वेबसाइट को नई पहचान दें। पांच डिजाइन प्रीसेट, फोटो और लेआउट कंट्रोल से अपने कार्यालय की सही जानकारी दिखाएं। एडवोकेट खरीदने के लिए बायो देखें, या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r12\":\"[curious] आज की सुनवाई, बकाया काम और फीस कहां देखें? [calm] एडवोकेट के डैशबोर्ड पैनल अपने हिसाब से सजाएं। रिपोर्ट फिल्टर करें और सी एस वी डाउनलोड करें। खरीदने के लिए बायो देखें, या कमेंट में गेट एक्स्ट्रा लिखें।\",\"s01\":\"[curious] सुनवाई से पहले तैयारी कितनी हुई? एडवोकेट में हर सुनवाई की छह तैयारी जांच और दैनिक कॉज लिस्ट का प्रोग्रेस देखें। खरीदने के लिए चैनल प्रोफाइल देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"c13\":\"[calm] यह सॉफ्टवेयर आपके अपने होस्टिंग पर चलता है और बैकअप की जिम्मेदारी आपकी है। [excited] आज ही खरीदने के लिए चैनल प्रोफाइल देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"i02\":\"[calm] पहले नया खाली माय एस क्यू एल या मारिया डी बी डेटाबेस बनाएं। अलग यूज़र को केवल उस डेटाबेस की ज़रूरी अनुमति दें।\",\"i03\":\"इंस्टॉलर में पी एच पी आठ दशमलव एक या नया, एक्सटेंशन और फ़ोल्डर की अनुमतियां जांचिए। कंपोज़र और नोड जे एस की ज़रूरत नहीं है।\",\"i04\":\"होस्ट, पोर्ट, डेटाबेस का नाम, यूज़र और पासवर्ड भरें। टेस्ट कनेक्शन एंड कंटिन्यू दबाएं। खाली डेटाबेस की जांच सफल हो गई है।\",\"i05\":\"अपने चैंबर का नाम, सही वेबसाइट पता और भाषा चुनें। असली ऑफिस के लिए लाइव वेबसाइट चुनें। एडमिन का नाम, ईमेल और मज़बूत पासवर्ड भरें।\",\"i06\":\"ईमेल के लिए अपना एस एम टी पी अकाउंट सेट करें। अभी लॉग मोड चुन रहे हैं, ताकि टेस्ट में कोई ईमेल बाहर न जाए।\",\"i07\":\"असली डोमेन पर खरीदी हुई वैध लाइसेंस ज़रूरी है। केवल लोकल टेस्ट में इंस्टॉलर खुद बिना लाइसेंस आगे बढ़ने देता है।\",\"i08\":\"इंस्टॉलेशन पूरा हो गया। सी पैनल में हर मिनट चलने वाली क्रॉन लाइन लगाएं और लाइव वेबसाइट पर एच टी टी पी एस चालू रखें।\",\"i09\":\"सुरक्षा के लिए डिलीट इंस्टॉलर एंड ओपन द एडमिन दबाएं। हमारी वास्तविक जांच में इंस्टॉलर हट गया है।\",\"i10\":\"अब अपने एडमिन ईमेल और पासवर्ड से लॉग इन कीजिए। यह बिल्कुल नया लोकल ऑफिस है।\",\"i11\":\"यह रहा असली एडमिन डैशबोर्ड। नए ऑफिस में अभी कोई असली क्लाइंट या केस रिकॉर्ड नहीं है।\",\"i12\":\"सेटिंग्स में अपना ब्रांड और भाषा चुनें। सिस्टम में क्रॉन और बाकी ज़रूरी जांचें पूरी करें।\",\"i13\":\"[happy] अपना डिजिटल लीगल ऑफिस आज ही शुरू करने के लिए चैनल प्रोफाइल देखें, या कमेंट में गेट एक्स्ट्रा लिखें।\"}}")
+          scripts = groups[os.environ["CHATBOX_VOICE_GROUP"]]
+          voice_id = "zT03pEAEi0VHKciJODfn"
+          model_id = "eleven_v4"
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, hdrs, newurl):
+                  return None
+          opener=urllib.request.build_opener(NoRedirect())
+          # Verify included commercial eligibility before any TTS; never log private account details.
+          try:
+              req=urllib.request.Request("https://api.elevenlabs.io/v1/user/subscription",headers={"xi-api-key":key})
+              with opener.open(req,timeout=30) as response:
+                  sub=json.loads(response.read(2*1024*1024))
+              tier=str(sub.get("tier","")).lower()
+              used=sub.get("character_count")
+              limit=sub.get("character_limit")
+              if tier not in ("starter","creator","pro","scale","business","enterprise"):
+                  print("Commercial-plan verification: not confirmed; no speech requested")
+                  raise SystemExit(1)
+              if not isinstance(used,int) or not isinstance(limit,int) or limit-used<6000:
+                  print("Included capacity not confirmed; no overage or speech requested")
+                  raise SystemExit(1)
+              print("Commercial-plan and included capacity verified")
+          except urllib.error.HTTPError as e:
+              print("Subscription verification HTTP",e.code,"No speech requested")
+              raise SystemExit(1)
+          output=pathlib.Path("voice-result");output.mkdir()
+          statuses=[]
+          for number,text in scripts.items():
+              payload={"text":text,"model_id":model_id,"language_code":"hi","voice_settings":{"stability":0.36,"similarity_boost":0.75}}
+              req=urllib.request.Request("https://api.elevenlabs.io/v1/text-to-speech/"+voice_id+"/with-timestamps?output_format=mp3_44100_128",data=json.dumps(payload,ensure_ascii=False).encode("utf-8"),headers={"xi-api-key":key,"Content-Type":"application/json"},method="POST")
+              try:
+                  with opener.open(req,timeout=90) as response:
+                      result=json.loads(response.read(8*1024*1024));request_id=response.headers.get("request-id","")
+                  audio=base64.b64decode(result["audio_base64"],validate=True)
+                  alignment=result.get("alignment");normalized=result.get("normalized_alignment")
+                  if len(audio)<1000 or not (alignment or normalized):raise ValueError("Incomplete response")
+                  folder=output/number;folder.mkdir()
+                  (folder/"voice.mp3").write_bytes(audio)
+                  (folder/"alignment.json").write_text(json.dumps({"alignment":alignment,"normalized_alignment":normalized,"text":text},ensure_ascii=False,indent=2),encoding="utf-8")
+                  receipt={"reel":number,"voice_id":voice_id,"model_id":model_id,"characters":len(text),"audio_sha256":hashlib.sha256(audio).hexdigest(),"request_id":request_id,"has_alignment":True}
+                  (folder/"receipt.json").write_text(json.dumps(receipt,indent=2),encoding="utf-8")
+                  statuses.append({"reel":number,"status":"success","characters":len(text)})
+                  print("Completed reel",number,"bytes",len(audio),flush=True)
+                  time.sleep(3)
+              except urllib.error.HTTPError as e:
+                  statuses.append({"reel":number,"status":"HTTP "+str(e.code)})
+                  print("Stopped at reel",number,"HTTP",e.code,"No retry.",flush=True);break
+              except (urllib.error.URLError,TimeoutError,ValueError,KeyError):
+                  statuses.append({"reel":number,"status":"unconfirmed or incomplete"})
+                  print("Stopped at reel",number,"No retry.",flush=True);break
+          (output/"batch-receipt.json").write_text(json.dumps(statuses,indent=2),encoding="utf-8")
+          PY
+      - name: Narration artifact (audio and timing only; no private product data)
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: advocate-v401-licensed-voice-${{ matrix.group }}
+          path: voice-result/
+          retention-days: 3
+          if-no-files-found: error
