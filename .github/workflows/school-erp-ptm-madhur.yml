@@ -23,7 +23,7 @@ jobs:
           root = pathlib.Path('ptm-audio')
           root.mkdir()
           async def main():
-              speech = edge_tts.Communicate(script,voice,rate='+5%',pitch='+0Hz',boundary='WordBoundary')
+              speech = edge_tts.Communicate(script,voice,rate='+0%',pitch='+0Hz',boundary='WordBoundary',max_retries=0)
               words = []
               path = root/'narration.mp3'
               with path.open('wb') as fp:
