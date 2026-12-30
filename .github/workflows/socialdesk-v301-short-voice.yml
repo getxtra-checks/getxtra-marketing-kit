@@ -1,0 +1,88 @@
+name: Social Desk Pro v3.0.1 licensed short narration
+on:
+  push:
+    branches: ['preview/socialdesk-v301-licensed-voice-20261230']
+    paths: ['.github/workflows/socialdesk-v301-short-voice.yml']
+permissions: {}
+jobs:
+  voice:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        group: [a, b, c, d]
+    steps:
+      - name: Generate each requested original short narration once
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          CHATBOX_VOICE_GROUP: ${{ matrix.group }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os, json, base64, hashlib, pathlib, urllib.request, urllib.error, re, time
+          key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+          if not key:
+              raise SystemExit("ELEVENLABS_API_KEY is not configured for this workflow.")
+          groups = json.loads("{\"a\":{\"r01\":\"अपनी मार्केटिंग सर्विसेज़ को अलग पहचान दीजिए। सोशल डेस्क प्रो में नया डेस्कलाइन स्टोरफ्रंट, साफ़ नेविगेशन और मोबाइल फ्रेंडली डिज़ाइन मिलता है। जानकारी के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r02\":\"हर क्लाइंट की भाषा एक जैसी नहीं होती। हिंदी और इंग्लिश के विकल्प से सर्विस कैटलॉग पढ़ना आसान बनाइए। जानकारी के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r03\":\"अपनी असली मार्केटिंग सर्विस खुद पूरी करते हैं? कैटेगरी, सर्विस का विवरण और ऑर्डर की शर्तें एक जगह सेट करें। जानकारी के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r04\":\"किस ऑर्डर पर काम बाकी है? एडमिन बोर्ड में स्टेटस, ऑर्डर की टाइमलाइन और ध्यान देने वाले काम देखें। जानकारी के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\"},\"b\":{\"r05\":\"हर वॉलेट एंट्री का हिसाब चाहिए? सोशल डेस्क प्रो में जमा, खर्च और रिफंड की हिस्ट्री एक जगह दिखती है। हर बदलाव के बाद बैलेंस भी दर्ज होता है। आज ही खरीदने के लिए बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\",\"r06\":\"पेमेंट सेटअप में अपनी पसंद का विकल्प चुनिए। सोशल डेस्क प्रो में कॉन्फ़िगर किए गए गेटवे या मैनुअल यूपीआई से फंड जोड़ने की व्यवस्था है। पुष्टि के बाद ही वॉलेट में राशि जुड़ती है। आज ही खरीदने के लिए बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\",\"r07\":\"बैलेंस में सुधार करना है? मालिक सदस्य की वॉलेट राशि कारण दर्ज करके बढ़ा या घटा सकता है। बदलाव हिस्ट्री में दिखता है और बैलेंस शून्य से नीचे नहीं जाता। आज ही खरीदने के लिए बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\",\"r08\":\"किसी सर्विस ऑर्डर का अपडेट चाहिए? स्टेटस, ऑर्डर आईडी और टाइमलाइन एक जगह देखकर अपना अगला कदम तय करें। ग्राहक की मदद के लिए सही रिकॉर्ड सामने है। आज ही खरीदने के लिए बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\"},\"c\":{\"r09\":\"असली सर्विस जोड़ने से पहले डेमो देखें। सोशल डेस्क प्रो का डेमो प्रोवाइडर बिना इंटरनेट के सैंपल स्टेटस दिखाता है। टेस्ट अलग रखें, लाइव काम अलग। जानकारी के लिए बायो देखें।\",\"r10\":\"सर्विस ढूँढने में अब उलझन नहीं। अपनी कैटेगरी को हिंदी और अंग्रेज़ी में नाम दें, फिर ज़रूरत के अनुसार सर्विस चालू या बंद करें। पूरा कैटलॉग एक जगह। बायो देखें।\",\"r11\":\"बिक्री हुई, मगर खर्च कितना? सोशल डेस्क प्रो के डैशबोर्ड में सेल्स, कॉस्ट और प्रॉफिट अलग अलग देखें। आज और पिछले सात दिन की रिपोर्ट समझें। जानकारी के लिए बायो देखें।\",\"r12\":\"अपनी सर्विस खुद पूरी करते हैं? मैनुअल सर्विस के लिए बाहरी प्रोवाइडर ज़रूरी नहीं। ऑर्डर देखें, काम पूरा करें और स्टेटस अपडेट करें। बायो देखें।\",\"s01\":\"नए सोशल डेस्क प्रो में डेस्कलाइन डिज़ाइन है। मोबाइल और डेस्कटॉप पर पैनल देखें। कैटलॉग, ऑर्डर और वॉलेट एक जगह। जानकारी के लिए बायो देखें।\"},\"d\":{\"r13\":\"मोबाइल पर भी अपना काम सँभालिए। सोशल डेस्क प्रो का रिस्पॉन्सिव पैनल और होम स्क्रीन पर ऐप जोड़ने का विकल्प देखिए। जानकारी के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r14\":\"अपनी एजेंसी को अपनी पहचान दीजिए। सेटिंग्स में वेबसाइट का नाम, लोगो और मुख्य भाषा बदल सकते हैं। जानकारी के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r15\":\"टीम की जिम्मेदारियाँ साफ़ रखें। अलग रोल तय करें और ज़रूरत होने पर सपोर्ट के लिए अपना व्हाट्सऐप नंबर जोड़ें। जानकारी के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r16\":\"रोज़ सिस्टम की स्थिति कैसे देखें? एडमिन के सिस्टम सेक्शन में शेड्यूलर की जानकारी और होस्टिंग सेटअप के निर्देश मिलते हैं। जानकारी के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"s02\":\"अपनी सर्विस एजेंसी का पूरा ऑपरेशन एक जगह देखिए। सोशल डेस्क प्रो में कैटलॉग, ऑर्डर, वॉलेट और एडमिन रिपोर्ट का अलग वर्कस्पेस मिलता है। जानकारी के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\"}}")
+          scripts = groups[os.environ["CHATBOX_VOICE_GROUP"]]
+          voice_id = "zT03pEAEi0VHKciJODfn"
+          model_id = "eleven_v4"
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, hdrs, newurl):
+                  return None
+          opener=urllib.request.build_opener(NoRedirect())
+          # Verify included commercial eligibility before any TTS; never log private account details.
+          try:
+              req=urllib.request.Request("https://api.elevenlabs.io/v1/user/subscription",headers={"xi-api-key":key})
+              with opener.open(req,timeout=30) as response:
+                  sub=json.loads(response.read(2*1024*1024))
+              tier=str(sub.get("tier","")).lower()
+              used=sub.get("character_count")
+              limit=sub.get("character_limit")
+              if tier not in ("starter","creator","pro","scale","business","enterprise"):
+                  print("Commercial-plan verification: not confirmed; no speech requested")
+                  raise SystemExit(1)
+              if not isinstance(used,int) or not isinstance(limit,int) or limit-used<max(2500, 3*sum(len(x) for x in scripts.values())):
+                  print("Included capacity not confirmed; no overage or speech requested")
+                  raise SystemExit(1)
+              print("Commercial-plan and included capacity verified")
+          except urllib.error.HTTPError as e:
+              print("Subscription verification HTTP",e.code,"No speech requested")
+              raise SystemExit(1)
+          output=pathlib.Path("voice-result");output.mkdir()
+          statuses=[]
+          for number,text in scripts.items():
+              payload={"text":text,"model_id":model_id,"language_code":"hi","voice_settings":{"stability":0.36,"similarity_boost":0.75}}
+              req=urllib.request.Request("https://api.elevenlabs.io/v1/text-to-speech/"+voice_id+"/with-timestamps?output_format=mp3_44100_128",data=json.dumps(payload,ensure_ascii=False).encode("utf-8"),headers={"xi-api-key":key,"Content-Type":"application/json"},method="POST")
+              try:
+                  with opener.open(req,timeout=90) as response:
+                      result=json.loads(response.read(8*1024*1024));request_id=response.headers.get("request-id","")
+                  audio=base64.b64decode(result["audio_base64"],validate=True)
+                  alignment=result.get("alignment");normalized=result.get("normalized_alignment")
+                  if len(audio)<1000 or not (alignment or normalized):raise ValueError("Incomplete response")
+                  folder=output/number;folder.mkdir()
+                  (folder/"voice.mp3").write_bytes(audio)
+                  (folder/"alignment.json").write_text(json.dumps({"alignment":alignment,"normalized_alignment":normalized,"text":text},ensure_ascii=False,indent=2),encoding="utf-8")
+                  receipt={"reel":number,"voice_id":voice_id,"model_id":model_id,"characters":len(text),"audio_sha256":hashlib.sha256(audio).hexdigest(),"request_id":request_id,"has_alignment":True}
+                  (folder/"receipt.json").write_text(json.dumps(receipt,indent=2),encoding="utf-8")
+                  statuses.append({"reel":number,"status":"success","characters":len(text)})
+                  print("Completed reel",number,"bytes",len(audio),flush=True)
+                  time.sleep(3)
+              except urllib.error.HTTPError as e:
+                  statuses.append({"reel":number,"status":"HTTP "+str(e.code)})
+                  print("Stopped at reel",number,"HTTP",e.code,"No retry.",flush=True);break
+              except (urllib.error.URLError,TimeoutError,ValueError,KeyError):
+                  statuses.append({"reel":number,"status":"unconfirmed or incomplete"})
+                  print("Stopped at reel",number,"No retry.",flush=True);break
+          (output/"batch-receipt.json").write_text(json.dumps(statuses,indent=2),encoding="utf-8")
+          PY
+      - name: Narration artifact (audio and timing only; no private product data)
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: socialdesk-v301-short-voice-${{ matrix.group }}
+          path: voice-result/
+          retention-days: 3
+          if-no-files-found: error
