@@ -1,0 +1,88 @@
+name: CardCraft Pro 2.0.0 licensed narration
+on:
+  push:
+    branches: ['preview/cardcraft-v200-licensed-voice-20261230']
+    paths: ['.github/workflows/cardcraft-v200-licensed-voice.yml']
+permissions: {}
+jobs:
+  voice:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        group: [short1, short2, short3, short4, install1, install2, feature1, feature2]
+    steps:
+      - name: Generate each requested original short narration once
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          CHATBOX_VOICE_GROUP: ${{ matrix.group }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os, json, base64, hashlib, pathlib, urllib.request, urllib.error, re, time
+          key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+          if not key:
+              raise SystemExit("ELEVENLABS_API_KEY is not configured for this workflow.")
+          groups = json.loads("{\"short1\":{\"r01\":\"कागज़ के कार्ड को डिजिटल बनाइए। एक लिंक पर आपकी फोटो, कंपनी और संपर्क की जानकारी दिखाई देती है। नया कार्डक्राफ्ट प्रो चाहिए? बायो चेक करें या कमेंट करें गेट एक्स्ट्रा।\",\"r02\":\"हर प्रोफेशन का अंदाज़ अलग है। चौबीस डिज़ाइन चार कलेक्शन में देखें। प्रोफेशनल, क्रिएटिव, बिज़नेस और प्रीमियम लेआउट का प्रीव्यू चुनें। जानकारी चाहिए? बायो देखें।\",\"r03\":\"अपना कार्ड बनाते समय अंदाज़ा लगाने की ज़रूरत नहीं। स्टूडियो में नाम, फोटो और रंग बदलें, साथ में लाइव प्रीव्यू देखें। जानकारी के लिए कमेंट में गेट एक्स्ट्रा लिखें।\",\"r04\":\"ब्रैंड की अपनी पहचान बनाइए। कार्ड में फोटो, कवर, लोगो और अपनी पसंद का रंग जोड़ें। अलग डिज़ाइन में अपना प्रोफेशन दिखाइए। खरीदने की जानकारी बायो में देखें।\",\"r05\":\"फोन पर कार्ड भेजना अब आसान है। शेयर किट से कार्ड लिंक और रंगीन क्यू आर कोड लें। पी एन जी या एस वी जी में डाउनलोड करें। बायो चेक करें।\"},\"short2\":{\"r06\":\"विज़िटर को नंबर टाइप करने की ज़रूरत नहीं। कार्ड का सेव कॉन्टैक्ट विकल्प नाम और नंबर वाली वी कार्ड फाइल देता है। उसे फोन के कॉन्टैक्ट में सेव करें। बायो देखें।\",\"r07\":\"एन एफ सी टैग पर डिजिटल कार्ड का लिंक रखना चाहते हैं? शेयर किट में लिंक और टैग के लिए निर्देश मिलते हैं। टैग अलग से चाहिए। जानकारी के लिए बायो देखें।\",\"r08\":\"प्रिंटेड कार्ड और डिजिटल प्रोफाइल साथ रखें। शेयर किट में कार्ड की प्रिंट शीट और पीछे के क्यू आर वाला लेआउट मिलता है। खुद प्रिंट करें। पूरी जानकारी बायो में देखें।\",\"r09\":\"कॉल, ईमेल और व्हाट्सऐप के लिए अलग जानकारी ढूँढने की ज़रूरत नहीं। लाइव कार्ड के संपर्क बटन से विज़िटर अपना तरीका चुन सकता है। जानकारी के लिए बायो देखें।\",\"r10\":\"सिर्फ़ नाम नहीं, अपना काम भी दिखाइए। कार्ड में सेवाएँ, गैलरी और अपना परिचय जोड़ सकते हैं। विज़िटर आपके काम को एक जगह देखेगा। खरीदने की जानकारी बायो में देखें।\"},\"short3\":{\"r11\":\"बिज़नेस के खुलने का समय साफ़ दिखाइए। कार्ड में दिन और समय सेट करें। समय के अनुसार खुला होने की जानकारी दिखाई देती है। ज़्यादा जानकारी के लिए बायो देखें।\",\"r12\":\"अपने कार्ड में यू पी आई आई डी जोड़ने का विकल्प है। सेटअप होने पर विज़िटर को क्यू आर और यू पी आई ऐप खोलने का बटन मिलता है। जानकारी बायो में देखें।\",\"r13\":\"कार्ड शेयर करने के बाद उसकी एक्टिविटी देखिए। व्यूज़, कॉन्टैक्ट सेव और अलग-अलग क्लिक का हिसाब स्टैट्स में मिलता है। जानकारी चाहिए तो कमेंट में गेट एक्स्ट्रा लिखें।\",\"r14\":\"कार्ड से आई इन्क्वायरी एक जगह देखिए। इनबॉक्स में स्थिति और नोट्स रखें, ज़रूरत हो तो सी एस वी एक्सपोर्ट लें। अपना डिजिटल कार्ड सिस्टम चाहिए? बायो देखें।\",\"r15\":\"कार्ड तैयार होने से पहले ड्राफ्ट रखें। जब सब सही हो तब लाइव करें और ज़रूरत पर छुपा दें। पब्लिशिंग का कंट्रोल स्टूडियो में है। बायो में पूरी जानकारी देखें।\"},\"short4\":{\"r16\":\"अपना डिजिटल कार्ड प्लेटफॉर्म चलाना है? एडमिन में कार्ड सूची, डिज़ाइन, रिपोर्ट और प्लान की सीमाएँ देखिए। अपने होस्टिंग पर इसे चलाएं। जानकारी के लिए कमेंट में गेट एक्स्ट्रा लिखें।\",\"s01\":\"एक डिजिटल कार्ड, साझा करने के तीन तरीके। लिंक भेजिए, क्यू आर दिखाइए या अपने एन एफ सी टैग में लिंक रखिए। कार्डक्राफ्ट प्रो की जानकारी बायो में देखें।\",\"s02\":\"डिज़ाइन चुनिए, अपना परिचय जोड़िए, कार्ड लाइव करिए। विज़िटर लिंक खोलकर संपर्क देख सकता है और कॉन्टैक्ट सेव कर सकता है। पूरी जानकारी के लिए बायो चेक करें।\"},\"install1\":{\"i01\":\"डिजिटल बिजनेस कार्ड वेबसाइट शुरू करनी है? कार्ड क्राफ्ट प्रो दो पॉइंट ज़ीरो पॉइंट ज़ीरो की खरीदी हुई ज़िप निकालिए। यह वास्तविक लोकल टेस्ट है।\",\"i02\":\"नया खाली माई एस क्यू एल या मारियाडीबी डेटाबेस बनाइए। अलग यूज़र को सिर्फ उस डेटाबेस की ज़रूरी अनुमतियाँ दीजिए।\",\"i03\":\"इंस्टॉलर खोलिए। पी एच पी आठ पॉइंट एक या नया, ज़रूरी एक्सटेंशन और फ़ोल्डर की अनुमतियाँ जाँचिए।\",\"i04\":\"होस्ट, पोर्ट, डेटाबेस का नाम, यूज़र और पासवर्ड भरिए। टेस्ट कनेक्शन दबाइए। कनेक्शन सफल होने पर आगे बढ़िए।\",\"i05\":\"वेबसाइट का नाम, सही पता और भाषा चुनिए। एडमिन का नाम, ईमेल और मज़बूत पासवर्ड भरिए।\",\"i06\":\"ईमेल के लिए अपना एस एम टी पी अकाउंट सेट कीजिए। इस टेस्ट में लॉग मोड है, कोई ईमेल बाहर नहीं जाएगा।\",\"i07\":\"असली डोमेन पर वैध खरीदा लाइसेंस ज़रूरी है। सिर्फ लोकल टेस्ट में इंस्टॉलर स्वयं बिना लाइसेंस आगे बढ़ने देता है।\"},\"install2\":{\"i08\":\"इंस्टॉलेशन पूरा हुआ। लाइव होस्टिंग में दिखाई गई क्रॉन लाइन सेट कीजिए और एच टी टी पी एस चालू रखिए।\",\"i09\":\"सुरक्षा के लिए डिलीट इंस्टॉलर और ओपन द एडमिन दबाइए। वास्तविक टेस्ट में इंस्टॉलर हट गया है।\",\"i10\":\"अब अपने एडमिन ईमेल और पासवर्ड से लॉग इन कीजिए। यह नई लोकल डिजिटल कार्ड वेबसाइट है।\",\"i11\":\"यह रहा असली एडमिन डैशबोर्ड। अभी कोई वास्तविक ग्राहक या कार्ड का रिकॉर्ड नहीं है।\",\"i12\":\"सेटिंग्स में अपना ब्रांड और भाषा चुनिए। सिस्टम में क्रॉन और बाकी स्वास्थ्य जाँचें पूरी कीजिए।\",\"i13\":\"अपनी डिजिटल बिजनेस कार्ड वेबसाइट आज ही शुरू करने के लिए चैनल प्रोफाइल देखिए, या कमेंट में गेट एक्स्ट्रा लिखिए।\"},\"feature1\":{\"c01\":\"कागज़ के कार्ड से आगे बढ़िए। कार्डक्राफ्ट प्रो में अपना डिजिटल बिज़नेस कार्ड बनाइए और एक लिंक से अपना प्रोफेशनल परिचय दीजिए।\",\"c02\":\"चार कलेक्शन में चौबीस अलग डिज़ाइन हैं। प्रोफेशनल, क्रिएटिव, बिज़नेस या प्रीमियम में से अपनी पसंद का लेआउट प्रीव्यू कीजिए।\",\"c03\":\"डेमो अकाउंट में लॉगिन करते ही कार्ड स्टूडियो खुलता है। यहाँ अपने कार्ड देखिए और नया कार्ड शुरू करने का विकल्प पाइए।\",\"c04\":\"प्रोफाइल में नाम, काम और कंपनी की जानकारी रखिए। फोटो, कवर, डिज़ाइन और रंग बदलते समय साथ में कार्ड का लाइव प्रीव्यू मिलता है।\",\"c05\":\"फोन, ईमेल और व्हाट्सऐप जैसी कॉन्टैक्ट जानकारी एक जगह रखें। सेवाएँ, गैलरी और खुलने का समय भी अपने कार्ड पर जोड़ सकते हैं।\",\"c06\":\"लाइव कार्ड किसी भी फोन के ब्राउज़र में खुलता है। विज़िटर एक टैप में कॉन्टैक्ट सेव कर सकता है और आपकी प्रोफाइल देख सकता है।\",\"c07\":\"शेयर किट में कार्ड का लिंक और रंगीन क्यू आर कोड मिलता है। पी एन जी या एस वी जी डाउनलोड करें, या एन एफ सी टैग के लिए लिंक लें।\"},\"feature2\":{\"c08\":\"प्रिंट शीट में कार्ड के सामने और क्यू आर वाले पीछे के हिस्से तैयार मिलते हैं। इन्हें प्रिंट करके डिजिटल कार्ड तक पहुँचना आसान बनाइए।\",\"c09\":\"स्टैट्स में रोज़ के व्यूज़, कॉन्टैक्ट सेव और क्लिक का हिसाब दिखता है। अलग-अलग गतिविधियों को समझकर अपने कार्ड की उपयोगिता देखें।\",\"c10\":\"इन्क्वायरी इनबॉक्स में आने वाले सवाल एक जगह दिखाई देते हैं। फॉलो अप की स्थिति और नोट्स संभालें, ज़रूरत पर सी एस वी एक्सपोर्ट करें।\",\"c11\":\"अब एडमिन अकाउंट में लॉगिन करके कार्ड डैशबोर्ड देखें। लाइव कार्ड, व्यूज़, डिज़ाइन और रिपोर्ट का सार यहाँ दिखता है।\",\"c12\":\"एडमिन कार्ड सूची, रिपोर्ट और डिज़ाइन मैनेजमेंट देख सकता है। अलग प्लान में कार्ड, गैलरी और प्रीमियम डिज़ाइन की सीमाएँ तय करने के विकल्प हैं।\",\"c13\":\"कार्डक्राफ्ट प्रो आपके अपने होस्टिंग पर चलने वाला डिजिटल कार्ड सिस्टम है। अधिक जानकारी या खरीदने के लिए बायो चेक करें, या कमेंट में लिखें गेट एक्स्ट्रा।\"}}")
+          scripts = groups[os.environ["CHATBOX_VOICE_GROUP"]]
+          voice_id = "zT03pEAEi0VHKciJODfn"
+          model_id = "eleven_v4"
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, hdrs, newurl):
+                  return None
+          opener=urllib.request.build_opener(NoRedirect())
+          # Verify included commercial eligibility before any TTS; never log private account details.
+          try:
+              req=urllib.request.Request("https://api.elevenlabs.io/v1/user/subscription",headers={"xi-api-key":key})
+              with opener.open(req,timeout=30) as response:
+                  sub=json.loads(response.read(2*1024*1024))
+              tier=str(sub.get("tier","")).lower()
+              used=sub.get("character_count")
+              limit=sub.get("character_limit")
+              if tier not in ("starter","creator","pro","scale","business","enterprise"):
+                  print("Commercial-plan verification: not confirmed; no speech requested")
+                  raise SystemExit(1)
+              if not isinstance(used,int) or not isinstance(limit,int) or limit-used<max(2500, 3*sum(len(x) for x in scripts.values())):
+                  print("Included capacity not confirmed; no overage or speech requested")
+                  raise SystemExit(1)
+              print("Commercial-plan and included capacity verified")
+          except urllib.error.HTTPError as e:
+              print("Subscription verification HTTP",e.code,"No speech requested")
+              raise SystemExit(1)
+          output=pathlib.Path("voice-result");output.mkdir()
+          statuses=[]
+          for number,text in scripts.items():
+              payload={"text":text,"model_id":model_id,"language_code":"hi","voice_settings":{"stability":0.36,"similarity_boost":0.75}}
+              req=urllib.request.Request("https://api.elevenlabs.io/v1/text-to-speech/"+voice_id+"/with-timestamps?output_format=mp3_44100_128",data=json.dumps(payload,ensure_ascii=False).encode("utf-8"),headers={"xi-api-key":key,"Content-Type":"application/json"},method="POST")
+              try:
+                  with opener.open(req,timeout=90) as response:
+                      result=json.loads(response.read(8*1024*1024));request_id=response.headers.get("request-id","")
+                  audio=base64.b64decode(result["audio_base64"],validate=True)
+                  alignment=result.get("alignment");normalized=result.get("normalized_alignment")
+                  if len(audio)<1000 or not (alignment or normalized):raise ValueError("Incomplete response")
+                  folder=output/number;folder.mkdir()
+                  (folder/"voice.mp3").write_bytes(audio)
+                  (folder/"alignment.json").write_text(json.dumps({"alignment":alignment,"normalized_alignment":normalized,"text":text},ensure_ascii=False,indent=2),encoding="utf-8")
+                  receipt={"reel":number,"voice_id":voice_id,"model_id":model_id,"characters":len(text),"audio_sha256":hashlib.sha256(audio).hexdigest(),"request_id":request_id,"has_alignment":True}
+                  (folder/"receipt.json").write_text(json.dumps(receipt,indent=2),encoding="utf-8")
+                  statuses.append({"reel":number,"status":"success","characters":len(text)})
+                  print("Completed reel",number,"bytes",len(audio),flush=True)
+                  time.sleep(3)
+              except urllib.error.HTTPError as e:
+                  statuses.append({"reel":number,"status":"HTTP "+str(e.code)})
+                  print("Stopped at reel",number,"HTTP",e.code,"No retry.",flush=True);break
+              except (urllib.error.URLError,TimeoutError,ValueError,KeyError):
+                  statuses.append({"reel":number,"status":"unconfirmed or incomplete"})
+                  print("Stopped at reel",number,"No retry.",flush=True);break
+          (output/"batch-receipt.json").write_text(json.dumps(statuses,indent=2),encoding="utf-8")
+          PY
+      - name: Narration artifact (audio and timing only; no private product data)
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: cardcraft-v200-voice-${{ matrix.group }}
+          path: voice-result/
+          retention-days: 3
+          if-no-files-found: error
