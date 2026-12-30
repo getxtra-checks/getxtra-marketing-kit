@@ -1,0 +1,57 @@
+name: School ERP monsoon diary - Madhur Hindi narration
+on:
+  push:
+    branches: [voice/school-erp-rain-diary-madhur-20261230]
+    paths: ['.github/workflows/school-erp-rain-diary-madhur.yml']
+permissions:
+  contents: read
+jobs:
+  narration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --quiet edge-tts
+      - name: Render one timed Hindi narration
+        run: |
+          python - <<'PY'
+          import asyncio, json, hashlib, pathlib, edge_tts
+          voice = 'hi-IN-MadhurNeural'
+          script = 'अरे! कॉपी भीग गई। तो क्या होमवर्क भी गया? ज़रा देखिए। स्कूल ई आर पी में टीचर ने चुना, पाँचवीं का गणित। लिखा, सवाल एक से पाँच। तारीख रखी इकतीस जुलाई। और कर दिया सेव। अब पैरेंट पोर्टल खोलिए। वही सवाल, वही तारीख! टीचर एक बार लिखें, पैरेंट्स जब चाहें देखें। अपने स्कूल के लिए कमेंट में लिखिए, गेट एक्स्ट्रा।'
+          root = pathlib.Path('diary-audio')
+          root.mkdir()
+          async def main():
+              speech = edge_tts.Communicate(script,voice,rate='+7%',pitch='+0Hz',boundary='WordBoundary',max_retries=0)
+              words = []
+              path = root/'narration.mp3'
+              with path.open('wb') as fp:
+                  async for item in speech.stream():
+                      if item['type'] == 'audio':
+                          fp.write(item['data'])
+                      if item['type'] == 'WordBoundary':
+                          words.append({k:item[k] for k in ('offset','duration','text')})
+              assert len(words) >= 36 and path.stat().st_size > 60000
+              meta = dict(voice=voice,script=script,words=words,sha256=hashlib.sha256(path.read_bytes()).hexdigest())
+              (root/'timings.json').write_text(json.dumps(meta,ensure_ascii=False))
+              print('Words:',len(words),'Last word (s):',words[-1]['offset']/1e7)
+          import time
+          from edge_tts.exceptions import ConnectionClosedBeforeAudio
+          for delay in (0,45,90):
+              if delay:
+                  time.sleep(delay)
+              try:
+                  asyncio.run(main())
+                  break
+              except ConnectionClosedBeforeAudio:
+                  if delay == 90:
+                      raise
+                  print("Narration unavailable; pausing before retry.", flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: school-erp-rain-diary-madhur
+          path: diary-audio/
+          retention-days: 1
+          if-no-files-found: error
