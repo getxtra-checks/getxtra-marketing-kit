@@ -1,0 +1,88 @@
+name: FoodXTRA v2.0.0 licensed short narration
+on:
+  push:
+    branches: ['preview/food-v200-licensed-voice-20261230']
+    paths: ['.github/workflows/food-v200-short-voice.yml']
+permissions: {}
+jobs:
+  voice:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        group: [a, b, c, d]
+    steps:
+      - name: Generate each requested original short narration once
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          CHATBOX_VOICE_GROUP: ${{ matrix.group }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os, json, base64, hashlib, pathlib, urllib.request, urllib.error, re, time
+          key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+          if not key:
+              raise SystemExit("ELEVENLABS_API_KEY is not configured for this workflow.")
+          groups = json.loads("{\"a\":{\"01\":\"[curious] अपने शहर में ऑनलाइन फूड डिलीवरी शुरू करना चाहते हैं? [calm] फूड एक्स्ट्रा के पोर्टल पर अलग अलग रेस्टोरेंट, मेन्यू और ऑफर हिंदी या अंग्रेजी में दिखाएं। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"02\":\"[curious] पसंद का खाना जल्दी कैसे ढूंढें? [calm] रेस्टोरेंट को क्यूज़ीन, खुले होने और वेज विकल्प से फिल्टर करें। लॉग इन करके पसंदीदा रेस्टोरेंट सेव करें। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"03\":\"[curious] हाफ या फुल प्लेट चाहिए? [calm] मेन्यू में उपलब्ध साइज़ और ऐड ऑन चुनें। रेस्टोरेंट डिश की कीमत और स्टॉक संभालता है। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"04\":\"[curious] डिलीवरी का खर्च कितना होगा? [calm] अपने पिन कोड और पते से सर्विस ज़ोन जांचें। कार्ट में डिलीवरी, पैकिंग और लागू टैक्स का हिसाब देखें। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\"},\"b\":{\"r05\":\"[curious] ऑफर देना है? [calm] फ्लैट या प्रतिशत कूपन बनाएं। कार्ट में फ्री डिलीवरी की तय सीमा तक बची राशि दिखती है। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r06\":\"[curious] ग्राहक कैसे भुगतान करे? [calm] तय सीमा में कैश ऑन डिलीवरी रखें। ऑनलाइन पेमेंट के लिए अपना गेटवे सेट करें, पुष्टि होने पर किचन को ऑर्डर दिखता है। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r07\":\"[curious] किचन में ऑर्डर आया? [calm] प्रेप टाइम देकर एक्सेप्ट करें। फिर प्रिपेयरिंग और रेडी स्टेटस बदलें। के ओ टी टिकट भी प्रिंट करें। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r08\":\"[curious] कोई डिश खत्म हो गई? [calm] किचन के मेन्यू में स्टॉक बंद करें। डिश की कीमत, साइज़ और ऐड ऑन रखें। रोज़ के खुलने के घंटे भी तय करें। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\"},\"c\":{\"r09\":\"खाना ऑर्डर किया, अब कहाँ पहुँचा? ट्रैकिंग पेज पर किचन से लेकर रास्ते में और डिलीवरी तक ऑर्डर का स्टेटस देखें। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r10\":\"राइडर ऐप में ऑनलाइन हों। योग्य राइडर को ऑफर में दूरी और कमाई दिखती है। समय रहते ऑफर लें या छोड़ें। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r11\":\"ऑर्डर उठाएँ, रास्ते में का स्टेटस अपडेट करें। ग्राहक के ट्रैकिंग पेज का चार अंकों वाला ओटीपी मिलाकर राइडर डिलीवरी पूरी करे। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r12\":\"कौन सा ऑर्डर देर से है? डिस्पैच बोर्ड पर किचन, तैयार ऑर्डर, रास्ते में डिलीवरी और ऑनलाइन राइडर देखें। जरूरत पर राइडर असाइन करें। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"s01\":\"ऑर्डर आया, किचन ने स्वीकार किया, खाना तैयार हुआ और राइडर ने पहुँचाया। हर स्टेप का स्टेटस एक सिस्टम में। खरीदने के लिए चैनल प्रोफाइल देखें या कमेंट में गेट एक्स्ट्रा लिखें।\"},\"d\":{\"13\":\"[curious] कई रेस्टोरेंट एक ही फूड पोर्टल पर जोड़ने हैं? [calm] हर रेस्टोरेंट का डिलीवरी ज़ोन, कमीशन और ऑनबोर्डिंग स्टेटस संभालें। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"14\":\"[curious] रेस्टोरेंट और राइडर का हिसाब कैसे रखें? [calm] डिलीवर्ड ऑर्डर से बनता बकाया देखें। राइडर की कमाई से जमा कैश घटता है। [confident] सेटलमेंट रेफरेंस दर्ज करें। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"15\":\"[curious] आज कितने ऑर्डर आए? [calm] रिपोर्ट में रोज़ के ऑर्डर, सेल्स और टॉप रेस्टोरेंट देखें। चुनी हुई अवधि की सी एस वी निकालें। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"16\":\"[curious] अपने शहर का फूड पोर्टल अपनी होस्टिंग पर चाहिए? [calm] पी एच पी और माय एस क्यू एल के साथ इंस्टॉल करें, एच टी टी पी एस और क्रॉन सेट करें। राइडर फोन के ब्राउज़र से काम करता है। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"S02\":\"[excited] किचन से डिलीवरी तक सब एक स्क्रीन पर? [calm] डिस्पैच बोर्ड पर रुके ऑर्डर और ऑनलाइन राइडर देखें। ज़रूरत पर राइडर असाइन करें। [happy] खरीदने के लिए प्रोफाइल देखें या कमेंट में गेट एक्स्ट्रा लिखें।\"}}")
+          scripts = groups[os.environ["CHATBOX_VOICE_GROUP"]]
+          voice_id = "zT03pEAEi0VHKciJODfn"
+          model_id = "eleven_v4"
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, hdrs, newurl):
+                  return None
+          opener=urllib.request.build_opener(NoRedirect())
+          # Verify included commercial eligibility before any TTS; never log private account details.
+          try:
+              req=urllib.request.Request("https://api.elevenlabs.io/v1/user/subscription",headers={"xi-api-key":key})
+              with opener.open(req,timeout=30) as response:
+                  sub=json.loads(response.read(2*1024*1024))
+              tier=str(sub.get("tier","")).lower()
+              used=sub.get("character_count")
+              limit=sub.get("character_limit")
+              if tier not in ("starter","creator","pro","scale","business","enterprise"):
+                  print("Commercial-plan verification: not confirmed; no speech requested")
+                  raise SystemExit(1)
+              if not isinstance(used,int) or not isinstance(limit,int) or limit-used<max(2500, 3*sum(len(x) for x in scripts.values())):
+                  print("Included capacity not confirmed; no overage or speech requested")
+                  raise SystemExit(1)
+              print("Commercial-plan and included capacity verified")
+          except urllib.error.HTTPError as e:
+              print("Subscription verification HTTP",e.code,"No speech requested")
+              raise SystemExit(1)
+          output=pathlib.Path("voice-result");output.mkdir()
+          statuses=[]
+          for number,text in scripts.items():
+              payload={"text":text,"model_id":model_id,"language_code":"hi","voice_settings":{"stability":0.36,"similarity_boost":0.75}}
+              req=urllib.request.Request("https://api.elevenlabs.io/v1/text-to-speech/"+voice_id+"/with-timestamps?output_format=mp3_44100_128",data=json.dumps(payload,ensure_ascii=False).encode("utf-8"),headers={"xi-api-key":key,"Content-Type":"application/json"},method="POST")
+              try:
+                  with opener.open(req,timeout=90) as response:
+                      result=json.loads(response.read(8*1024*1024));request_id=response.headers.get("request-id","")
+                  audio=base64.b64decode(result["audio_base64"],validate=True)
+                  alignment=result.get("alignment");normalized=result.get("normalized_alignment")
+                  if len(audio)<1000 or not (alignment or normalized):raise ValueError("Incomplete response")
+                  folder=output/number;folder.mkdir()
+                  (folder/"voice.mp3").write_bytes(audio)
+                  (folder/"alignment.json").write_text(json.dumps({"alignment":alignment,"normalized_alignment":normalized,"text":text},ensure_ascii=False,indent=2),encoding="utf-8")
+                  receipt={"reel":number,"voice_id":voice_id,"model_id":model_id,"characters":len(text),"audio_sha256":hashlib.sha256(audio).hexdigest(),"request_id":request_id,"has_alignment":True}
+                  (folder/"receipt.json").write_text(json.dumps(receipt,indent=2),encoding="utf-8")
+                  statuses.append({"reel":number,"status":"success","characters":len(text)})
+                  print("Completed reel",number,"bytes",len(audio),flush=True)
+                  time.sleep(3)
+              except urllib.error.HTTPError as e:
+                  statuses.append({"reel":number,"status":"HTTP "+str(e.code)})
+                  print("Stopped at reel",number,"HTTP",e.code,"No retry.",flush=True);break
+              except (urllib.error.URLError,TimeoutError,ValueError,KeyError):
+                  statuses.append({"reel":number,"status":"unconfirmed or incomplete"})
+                  print("Stopped at reel",number,"No retry.",flush=True);break
+          (output/"batch-receipt.json").write_text(json.dumps(statuses,indent=2),encoding="utf-8")
+          PY
+      - name: Narration artifact (audio and timing only; no private product data)
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: food-v200-short-voice-${{ matrix.group }}
+          path: voice-result/
+          retention-days: 3
+          if-no-files-found: error
