@@ -1,0 +1,88 @@
+name: ClassiMarket Pro v2.0.0 licensed narration
+on:
+  push:
+    branches: ['preview/classimarket-v200-licensed-voice-20261230']
+    paths: ['.github/workflows/classimarket-v200-short-voice.yml']
+permissions: {}
+jobs:
+  voice:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        group: [a, b, c, d, ia, ib, fa, fb]
+    steps:
+      - name: Generate each requested original short narration once
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          CHATBOX_VOICE_GROUP: ${{ matrix.group }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os, json, base64, hashlib, pathlib, urllib.request, urllib.error, re, time
+          key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+          if not key:
+              raise SystemExit("ELEVENLABS_API_KEY is not configured for this workflow.")
+          groups = json.loads("{\"a\":{\"r01\":\"[curious] क्या ढूंढ रहे हैं? सामान का नाम लिखिए। अपना शहर चुनिए। आसपास के विज्ञापन देखिए। [excited] जानकारी के लिए कमेंट करें गेट एक्स्ट्रा।\",\"r02\":\"[happy] हर विज्ञापन एक जैसा नहीं। पहले कैटेगरी चुनिए। कीमत और ज़रूरी फ़िल्टर लगाइए। नतीजों को क्रम से देखिए। [excited] डेमो के लिए लिखें गेट एक्स्ट्रा।\",\"r03\":\"[calm] फोटो देखकर फैसला मत कीजिए। विज्ञापन की गैलरी खोलिए। सामान की जानकारी पढ़िए। खरीदने से पहले जांच ज़रूर करें। [excited] बायो देखें या लिखें गेट एक्स्ट्रा।\",\"r04\":\"[curious] अच्छा सामान दिखा? विज्ञापन खोलिए। पसंदीदा में जोड़ दीजिए। बाद में अपनी सूची से देखिए। [excited] डेमो के लिए लिखें गेट एक्स्ट्रा।\"},\"b\":{\"r05\":\"[happy] बार बार वही खोज? शहर और फ़िल्टर लगाइए। अपनी खोज सुरक्षित कीजिए। नई सूचना मिलने पर देखिए। [excited] जानकारी के लिए लिखें गेट एक्स्ट्रा।\",\"r06\":\"[calm] सवाल है? विज्ञापन से चैट खोलिए। विक्रेता को सवाल भेजिए। बातचीत वेबसाइट के अंदर देखिए। [excited] बायो देखें या लिखें गेट एक्स्ट्रा।\",\"r07\":\"[curious] कीमत पर बात करनी है? चैट में ऑफ़र दीजिए। विक्रेता उसे देख सकता है। समझौता होने से पहले जांच करें। [excited] डेमो के लिए लिखें गेट एक्स्ट्रा।\",\"r08\":\"[happy] बेचना चाहते हैं? कैटेगरी और जानकारी भरिए। फोटो और जगह जोड़िए। भेजने से पहले प्रीव्यू देखिए। [excited] जानकारी के लिए लिखें गेट एक्स्ट्रा।\"},\"c\":{\"r09\":\"[calm] अभी पूरा समय नहीं? विज्ञापन की जानकारी भरिए। अधूरा ड्राफ्ट सुरक्षित रखिए। बाद में वापस आकर पूरा करें। [excited] डेमो के लिए लिखें गेट एक्स्ट्रा।\",\"r10\":\"[curious] अपने विज्ञापन संभालिए। माय ऐड्स में स्टेटस देखिए। व्यू और चैट गिनती जांचिए। ज़रूरत हो तो जानकारी बदलें। [excited] बायो देखें या लिखें गेट एक्स्ट्रा।\",\"r11\":\"[happy] सामान बिक गया? अपना विज्ञापन खोलिए। उसे सोल्ड मार्क करिए। अपनी लिस्टिंग का सही स्टेटस रखिए। [excited] डेमो के लिए लिखें गेट एक्स्ट्रा।\",\"r12\":\"[calm] विज्ञापन को ऊपर दिखाना है? बूस्ट के विकल्प देखिए। प्लान के क्रेडिट जांचिए। नियमों के अनुसार फीचर्ड चुनिए। [excited] जानकारी के लिए लिखें गेट एक्स्ट्रा।\",\"s01\":\"[happy] खरीदने से पहले रुकिए। पूरी लिस्टिंग पढ़िए। चैट में सवाल पूछिए। सामान खुद जांचें, फिर निर्णय लें। [excited] डेमो के लिए लिखें गेट एक्स्ट्रा।\"},\"d\":{\"r13\":\"[curious] एक दुकान कई विज्ञापन। डीलर प्लान में शॉप पेज देखिए। सामान की लिस्टिंग साथ दिखती हैं। हर विज्ञापन की जानकारी खोलिए। [excited] बायो देखें या लिखें गेट एक्स्ट्रा।\",\"r14\":\"[happy] मार्केटप्लेस पर क्या दिखेगा? लंबित विज्ञापन खोलिए। जानकारी और श्रेणी जांचिए। एडमिन से मंजूर या अस्वीकार करें। [excited] डेमो के लिए लिखें गेट एक्स्ट्रा।\",\"r15\":\"[calm] गलत विज्ञापन दिखा? रिपोर्ट का विकल्प चुनिए। एडमिन रिपोर्ट की समीक्षा करे। ज़रूरत पर विक्रेता को ब्लॉक करें। [excited] जानकारी के लिए लिखें गेट एक्स्ट्रा।\",\"r16\":\"[curious] हर शहर का बाज़ार अलग। एडमिन से कैटेगरी बनाइए। ज़रूरी फ़ील्ड तय कीजिए। शहर और लोकैलिटी व्यवस्थित रखें। [excited] बायो देखें या लिखें गेट एक्स्ट्रा।\",\"s02\":\"[calm] एक शहर का डिजिटल बाज़ार। खरीदार सामान खोजता है। विक्रेता विज्ञापन तैयार करता है। एडमिन लिस्टिंग संभालता है। [excited] पूरा डेमो देखें गेट एक्स्ट्रा।\"},\"ia\":{\"i01\":\"अपना क्लासिफाइड मार्केटप्लेस शुरू करना है? क्लासी मार्केट प्रो दो पॉइंट ज़ीरो पॉइंट ज़ीरो की खरीदी ज़िप निकालिए। यह वास्तविक लोकल इंस्टॉलेशन है।\",\"i02\":\"एक नया खाली माई एस क्यू एल डेटाबेस बनाइए। अलग यूज़र को सिर्फ उस डेटाबेस की ज़रूरी अनुमति दें।\",\"i03\":\"इंस्टॉलर पर पी एच पी आठ पॉइंट एक या नया वर्ज़न, एक्सटेंशन और फोल्डर की अनुमतियाँ जाँचिए।\",\"i04\":\"डेटाबेस होस्ट, पोर्ट, नाम, यूज़र और पासवर्ड भरें। टेस्ट कनेक्शन एंड कंटिन्यू से कनेक्शन जाँचें।\",\"i05\":\"मार्केटप्लेस का नाम, वेबसाइट पता और भाषा चुनिए। फिर एडमिन का नाम, ईमेल और मज़बूत पासवर्ड भरिए।\",\"i06\":\"ईमेल भेजने के लिए अपना एस एम टी पी खाता जोड़ें। लोकल टेस्ट में लॉग मोड चुनेंगे, ताकि ईमेल बाहर न जाए।\",\"i07\":\"असली डोमेन पर वैध लाइसेंस लगाना ज़रूरी है। बिना लाइसेंस वाला विकल्प सिर्फ इसी लोकल टेस्ट के लिए है।\"},\"ib\":{\"i08\":\"इंस्टॉलेशन सफल हुआ। लाइव वेबसाइट के लिए क्रॉन शेड्यूल लगाएँ और एच टी टी पी एस चालू रखें।\",\"i09\":\"सुरक्षा के लिए डिलीट इंस्टॉलर एंड ओपन द एडमिन दबाएँ। हमारे टेस्ट में इंस्टॉलर वास्तव में हट गया।\",\"i10\":\"अब अपने एडमिन ईमेल और पासवर्ड से साइन इन कीजिए। नया लोकल डैशबोर्ड खुलता है।\",\"i11\":\"यह नया एडमिन पैनल है। यहाँ अभी किसी असली सदस्य की लिस्टिंग या चैट नहीं है।\",\"i12\":\"सेटिंग्स में अपनी ब्रांड पहचान और भाषा चुनें। सिस्टम पेज पर ज़रूरी जाँचें पूरी करें।\",\"i13\":\"अपना क्लासी मार्केट प्रो शुरू करने के लिए चैनल प्रोफाइल देखें, या कमेंट में गेट एक्स्ट्रा लिखें।\"},\"fa\":{\"c01\":\"[curious] अपने शहर में क्लासिफाइड मार्केटप्लेस कैसे बनाएं? [confident] क्लासी मार्केट प्रो का मार्केट डिस्ट्रिक्ट होम पेज खोज और कैटेगरी से शुरुआत करता है।\",\"c02\":\"[calm] शहर और कैटेगरी के हिसाब से लिस्टिंग खोजिए। [happy] कीमत, कंडीशन और संबंधित फिल्टर से पसंद की वस्तु तक पहुंचें।\",\"c03\":\"[curious] डिटेल पेज पर फोटो, वस्तु की जानकारी और सेलर प्रोफाइल देखिए। [confident] यहीं सुरक्षा सुझाव, पसंदीदा और रिपोर्ट के विकल्प मिलते हैं।\",\"c04\":\"[calm] मेंबर अकाउंट में लॉग इन कीजिए। [happy] माय ऐड्स में ड्राफ्ट, पेंडिंग और प्रकाशित विज्ञापनों की स्थिति अलग अलग दिखाई देती है।\",\"c05\":\"[curious] नया विज्ञापन बनाने के लिए कैटेगरी चुनें। [confident] छह चरणों वाले पोस्ट विजार्ड में अपनी वस्तु की जानकारी और फोटो व्यवस्थित करें।\",\"c06\":\"[calm] कीमत, स्थान और प्रीव्यू के चरण आगे दिखाई देते हैं। [happy] इस स्थानीय डेमो में कोई विज्ञापन लाइव प्रकाशित नहीं कर रहे हैं।\",\"c07\":\"[curious] चैट इनबॉक्स में खरीदार और विक्रेता के संवाद अलग देखिए। [confident] ऑफर और उसके स्टेटस एक ही थ्रेड में व्यवस्थित रहते हैं।\"},\"fb\":{\"c08\":\"[calm] पसंदीदा विज्ञापन और सेव्ड सर्च को दोबारा खोल सकते हैं। [happy] इससे अपनी रुचि की लिस्टिंग पर वापस जाना आसान है।\",\"c09\":\"[curious] डीलर अपने शॉप पेज पर लिस्टिंग दिखा सकते हैं। [confident] मेंबर क्षेत्र में बूस्ट विकल्प भी मौजूद हैं, जो प्लान पर निर्भर हैं।\",\"c10\":\"[calm] ओनर एडमिन में लॉग इन करें। [confident] क्लासिफाइड डैशबोर्ड में विज्ञापन की स्थिति, रिपोर्ट और मॉडरेशन की जरूरत देखिए।\",\"c11\":\"[curious] मॉडरेशन क्यू में विज्ञापन की समीक्षा कर सकते हैं। [confident] रिपोर्ट और ऐड मैनेजर से जरूरी फैसलों के विकल्प मिलते हैं।\",\"c12\":\"[calm] कैटेगरी और उनके फील्ड्स के साथ शहर और लोकैलिटी मैनेज करें। [happy] प्लान लिमिट्स और सेटिंग्स से नियम निर्धारित कर सकते हैं।\",\"c13\":\"[happy] क्लासी मार्केट प्रो का नया मार्केट डिस्ट्रिक्ट डिजाइन खरीददार, विक्रेता और ओनर को एक जगह जोड़ता है। [excited] इस प्रोडक्ट की जानकारी के लिए बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\"}}")
+          scripts = groups[os.environ["CHATBOX_VOICE_GROUP"]]
+          voice_id = "zT03pEAEi0VHKciJODfn"
+          model_id = "eleven_v4"
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, hdrs, newurl):
+                  return None
+          opener=urllib.request.build_opener(NoRedirect())
+          # Verify included commercial eligibility before any TTS; never log private account details.
+          try:
+              req=urllib.request.Request("https://api.elevenlabs.io/v1/user/subscription",headers={"xi-api-key":key})
+              with opener.open(req,timeout=30) as response:
+                  sub=json.loads(response.read(2*1024*1024))
+              tier=str(sub.get("tier","")).lower()
+              used=sub.get("character_count")
+              limit=sub.get("character_limit")
+              if tier not in ("starter","creator","pro","scale","business","enterprise"):
+                  print("Commercial-plan verification: not confirmed; no speech requested")
+                  raise SystemExit(1)
+              if not isinstance(used,int) or not isinstance(limit,int) or limit-used<max(2500, 3*sum(len(x) for x in scripts.values())):
+                  print("Included capacity not confirmed; no overage or speech requested")
+                  raise SystemExit(1)
+              print("Commercial-plan and included capacity verified")
+          except urllib.error.HTTPError as e:
+              print("Subscription verification HTTP",e.code,"No speech requested")
+              raise SystemExit(1)
+          output=pathlib.Path("voice-result");output.mkdir()
+          statuses=[]
+          for number,text in scripts.items():
+              payload={"text":text,"model_id":model_id,"language_code":"hi","voice_settings":{"stability":0.36,"similarity_boost":0.75}}
+              req=urllib.request.Request("https://api.elevenlabs.io/v1/text-to-speech/"+voice_id+"/with-timestamps?output_format=mp3_44100_128",data=json.dumps(payload,ensure_ascii=False).encode("utf-8"),headers={"xi-api-key":key,"Content-Type":"application/json"},method="POST")
+              try:
+                  with opener.open(req,timeout=90) as response:
+                      result=json.loads(response.read(8*1024*1024));request_id=response.headers.get("request-id","")
+                  audio=base64.b64decode(result["audio_base64"],validate=True)
+                  alignment=result.get("alignment");normalized=result.get("normalized_alignment")
+                  if len(audio)<1000 or not (alignment or normalized):raise ValueError("Incomplete response")
+                  folder=output/number;folder.mkdir()
+                  (folder/"voice.mp3").write_bytes(audio)
+                  (folder/"alignment.json").write_text(json.dumps({"alignment":alignment,"normalized_alignment":normalized,"text":text},ensure_ascii=False,indent=2),encoding="utf-8")
+                  receipt={"reel":number,"voice_id":voice_id,"model_id":model_id,"characters":len(text),"audio_sha256":hashlib.sha256(audio).hexdigest(),"request_id":request_id,"has_alignment":True}
+                  (folder/"receipt.json").write_text(json.dumps(receipt,indent=2),encoding="utf-8")
+                  statuses.append({"reel":number,"status":"success","characters":len(text)})
+                  print("Completed reel",number,"bytes",len(audio),flush=True)
+                  time.sleep(3)
+              except urllib.error.HTTPError as e:
+                  statuses.append({"reel":number,"status":"HTTP "+str(e.code)})
+                  print("Stopped at reel",number,"HTTP",e.code,"No retry.",flush=True);break
+              except (urllib.error.URLError,TimeoutError,ValueError,KeyError):
+                  statuses.append({"reel":number,"status":"unconfirmed or incomplete"})
+                  print("Stopped at reel",number,"No retry.",flush=True);break
+          (output/"batch-receipt.json").write_text(json.dumps(statuses,indent=2),encoding="utf-8")
+          PY
+      - name: Narration artifact (audio and timing only; no private product data)
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: classimarket-v200-short-voice-${{ matrix.group }}
+          path: voice-result/
+          retention-days: 3
+          if-no-files-found: error
