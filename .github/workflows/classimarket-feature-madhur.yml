@@ -17,10 +17,10 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install edge-tts
-      - run: python classimarket-feature-voice.py
+      - run: python classimarket-feature-voice-single.py
       - uses: actions/upload-artifact@v4
         with:
-          name: classimarket-feature-madhur-v200
+          name: classimarket-feature-madhur-v200-single
           path: classimarket-feature-voice
           if-no-files-found: error
           retention-days: 7
