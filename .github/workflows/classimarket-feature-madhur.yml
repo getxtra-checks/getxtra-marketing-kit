@@ -1,0 +1,26 @@
+name: ClassiMarket 2.0.0 features MadhurNeural
+on:
+  push:
+    branches:
+      - voice/classimarket-feature-madhur-v200
+    paths:
+      - .github/workflows/classimarket-feature-madhur.yml
+permissions:
+  contents: read
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install edge-tts
+      - run: python classimarket-feature-voice.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: classimarket-feature-madhur-v200
+          path: classimarket-feature-voice
+          if-no-files-found: error
+          retention-days: 7
