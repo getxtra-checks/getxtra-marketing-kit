@@ -1,0 +1,88 @@
+name: HR Pro v1.6.1 licensed short narration
+on:
+  push:
+    branches: ['preview/hr-v161-licensed-voice-20261230']
+    paths: ['.github/workflows/hr-v161-short-voice.yml']
+permissions: {}
+jobs:
+  voice:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        group: [a, b, c, d]
+    steps:
+      - name: Generate each requested original short narration once
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          CHATBOX_VOICE_GROUP: ${{ matrix.group }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os, json, base64, hashlib, pathlib, urllib.request, urllib.error, re, time
+          key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+          if not key:
+              raise SystemExit("ELEVENLABS_API_KEY is not configured for this workflow.")
+          groups = json.loads("{\"a\":{\"01\":\"[curious] पूरी टीम का हाल एक जगह देखना है? [calm] एच आर प्रो के पीपल डैशबोर्ड पर टीम और काम की जानकारी देखें। नया मोबाइल लेआउट, लाइट डार्क मोड और प्रोफाइल फोटो डेमो भी देखें। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"02\":\"[curious] किस कर्मचारी की कौन सी टीम है? [calm] कंपनी, ब्रांच, डिपार्टमेंट और पद सेट करें। बदलाव की तारीख और कारण के साथ पुराना रिकॉर्ड भी संभालें। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"03\":\"[curious] जॉइनिंग से एग्जिट तक रिकॉर्ड कैसे रखें? [calm] कर्मचारी की प्रोफाइल, जॉब हिस्ट्री और स्थिति देखें। दस्तावेज़ सिर्फ अनुमति वाले लोग खोल सकते हैं, और खोलने का लॉग रहता है। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"04\":\"[curious] कर्मचारी जल्दी ढूंढने हैं? [calm] मौजूदा लिस्ट पेज पर हिंदी या अंग्रेजी में खोजें। इम्पोर्ट में सी एस वी या एक्सेल की ड्राई रन जाँच करें, फिर रिकॉर्ड सेव करें। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\"},\"b\":{\"r05\":\"[curious] हाज़िरी की फाइल आ गई? [calm] डिवाइस फाइल का फॉर्मेट सेट करें। इंपोर्ट से पहले पंच रिकॉर्ड का प्रीव्यू देखें। वही फाइल दोबारा डालने से नए रिकॉर्ड नहीं जुड़ते। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r06\":\"[curious] अगले हफ्ते किसकी कौन सी शिफ्ट है? [calm] रोस्टर में दिन के हिसाब से शिफ्ट या वीकली ऑफ तय करें। पब्लिश होने पर कर्मचारी अपनी शिफ्ट देख सकते हैं। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r07\":\"[curious] कर्मचारी का पंच छूट गया? [calm] रेगुलराइज़ेशन रिक्वेस्ट भेजें। अधिकृत एच आर कारण के साथ समीक्षा करता है। अपने अनुरोध को खुद मंज़ूर नहीं कर सकते। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r08\":\"[curious] छुट्टी का बैलेंस कैसे समझें? [calm] लीव पॉलिसी में छुट्टी के प्रकार तय करें। लेजर में क्रेडिट और ली गई छुट्टियां देखें। रिक्वेस्ट की मंज़ूरी अलग से होती है। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\"},\"c\":{\"r09\":\"सैलरी की रचना साफ रखें। बेसिक, भत्ते और कटौती के कंपोनेंट चुनें। नई सैलरी रिवीजन को लागू करने से पहले उसका हिसाब प्रीव्यू करें। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r10\":\"पेरोल लॉक करने से पहले अटेंडेंस और महीने की इनपुट जांचें। हिसाब बनाने वाला खुद मंजूरी नहीं दे सकता। मंजूरी के बाद लॉक करें और बैंक फाइल निकालें। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r11\":\"हर कर्मचारी के लिए अलग पे स्लिप। लॉक हुए पेरोल से पे स्लिप पब्लिश करें। लिंक्ड अकाउंट में कर्मचारी अपनी पे स्लिप देख और प्रिंट कर सकता है। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r12\":\"पी एफ, ई एस आई और टी डी एस की तैयारी एक जगह करें। स्टैच्यूटरी पैक की दरें और तारीखें अपने सलाहकार से जांचें। फाइलिंग खुद करनी होगी। खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"s01\":\"पेरोल में गलती दिखी? रिव्यू में फ्लैग जांचें। गलत रिजल्ट ठीक करें या होल्ड करें, फिर दूसरे अधिकृत व्यक्ति से मंजूरी लें। खरीदने के लिए चैनल प्रोफाइल देखें या कमेंट में गेट एक्स्ट्रा लिखें।\"},\"d\":{\"13\":\"[curious] नई जॉइनिंग का काम कैसे संभालें? [calm] भर्ती की मंजूरी से इंटरव्यू और ऑफर तक रिकॉर्ड रखें। जॉइनिंग पर ऑनबोर्डिंग चेकलिस्ट में जिम्मेदारी और ड्यू डेट तय करें। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"14\":\"[curious] कर्मचारी की ट्रेनिंग कैसे संभालें? [calm] ट्रेनिंग सेशन, सीट और तारीख तय करें। एनरोलमेंट के बाद उपस्थिति दर्ज करें और पूरी हुई ट्रेनिंग का सर्टिफिकेट देखें। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"15\":\"[curious] एच आर लेटर का ड्राफ्ट चाहिए? [calm] अपना ए आई सेटअप चालू होने पर अपॉइंटमेंट, एक्सपीरियंस या रिलीविंग लेटर का टेम्पलेट चुनें। ड्राफ्ट की समीक्षा करके ही आगे बढ़ें। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"16\":\"[curious] अपनी कंपनी का एच आर सिस्टम अपनी होस्टिंग पर चाहिए? [calm] पी एच पी और माय एस क्यू एल पर इंस्टॉल करें। अनुमति और कंपनी स्कोप तय करें। अपडेट से पहले डेटाबेस और फाइल बैकअप जांचें। [happy] खरीदने के लिए बायो देखें या कमेंट में गेट एक्स्ट्रा लिखें।\",\"S02\":\"[excited] एच आर से मदद चाहिए? [calm] कर्मचारी हेल्पडेस्क में टिकट बनाए। टीम जवाब और स्टेटस संभाले। हल होने पर कर्मचारी फीडबैक दे सकता है। [happy] खरीदने के लिए प्रोफाइल देखें या कमेंट में गेट एक्स्ट्रा लिखें।\"}}")
+          scripts = groups[os.environ["CHATBOX_VOICE_GROUP"]]
+          voice_id = "zT03pEAEi0VHKciJODfn"
+          model_id = "eleven_v4"
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, hdrs, newurl):
+                  return None
+          opener=urllib.request.build_opener(NoRedirect())
+          # Verify included commercial eligibility before any TTS; never log private account details.
+          try:
+              req=urllib.request.Request("https://api.elevenlabs.io/v1/user/subscription",headers={"xi-api-key":key})
+              with opener.open(req,timeout=30) as response:
+                  sub=json.loads(response.read(2*1024*1024))
+              tier=str(sub.get("tier","")).lower()
+              used=sub.get("character_count")
+              limit=sub.get("character_limit")
+              if tier not in ("starter","creator","pro","scale","business","enterprise"):
+                  print("Commercial-plan verification: not confirmed; no speech requested")
+                  raise SystemExit(1)
+              if not isinstance(used,int) or not isinstance(limit,int) or limit-used<max(2500, 3*sum(len(x) for x in scripts.values())):
+                  print("Included capacity not confirmed; no overage or speech requested")
+                  raise SystemExit(1)
+              print("Commercial-plan and included capacity verified")
+          except urllib.error.HTTPError as e:
+              print("Subscription verification HTTP",e.code,"No speech requested")
+              raise SystemExit(1)
+          output=pathlib.Path("voice-result");output.mkdir()
+          statuses=[]
+          for number,text in scripts.items():
+              payload={"text":text,"model_id":model_id,"language_code":"hi","voice_settings":{"stability":0.36,"similarity_boost":0.75}}
+              req=urllib.request.Request("https://api.elevenlabs.io/v1/text-to-speech/"+voice_id+"/with-timestamps?output_format=mp3_44100_128",data=json.dumps(payload,ensure_ascii=False).encode("utf-8"),headers={"xi-api-key":key,"Content-Type":"application/json"},method="POST")
+              try:
+                  with opener.open(req,timeout=90) as response:
+                      result=json.loads(response.read(8*1024*1024));request_id=response.headers.get("request-id","")
+                  audio=base64.b64decode(result["audio_base64"],validate=True)
+                  alignment=result.get("alignment");normalized=result.get("normalized_alignment")
+                  if len(audio)<1000 or not (alignment or normalized):raise ValueError("Incomplete response")
+                  folder=output/number;folder.mkdir()
+                  (folder/"voice.mp3").write_bytes(audio)
+                  (folder/"alignment.json").write_text(json.dumps({"alignment":alignment,"normalized_alignment":normalized,"text":text},ensure_ascii=False,indent=2),encoding="utf-8")
+                  receipt={"reel":number,"voice_id":voice_id,"model_id":model_id,"characters":len(text),"audio_sha256":hashlib.sha256(audio).hexdigest(),"request_id":request_id,"has_alignment":True}
+                  (folder/"receipt.json").write_text(json.dumps(receipt,indent=2),encoding="utf-8")
+                  statuses.append({"reel":number,"status":"success","characters":len(text)})
+                  print("Completed reel",number,"bytes",len(audio),flush=True)
+                  time.sleep(3)
+              except urllib.error.HTTPError as e:
+                  statuses.append({"reel":number,"status":"HTTP "+str(e.code)})
+                  print("Stopped at reel",number,"HTTP",e.code,"No retry.",flush=True);break
+              except (urllib.error.URLError,TimeoutError,ValueError,KeyError):
+                  statuses.append({"reel":number,"status":"unconfirmed or incomplete"})
+                  print("Stopped at reel",number,"No retry.",flush=True);break
+          (output/"batch-receipt.json").write_text(json.dumps(statuses,indent=2),encoding="utf-8")
+          PY
+      - name: Narration artifact (audio and timing only; no private product data)
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: hr-v161-short-voice-${{ matrix.group }}
+          path: voice-result/
+          retention-days: 3
+          if-no-files-found: error
