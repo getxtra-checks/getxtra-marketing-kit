@@ -8,7 +8,7 @@ permissions:
 jobs:
   narration:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 7
     steps:
       - uses: actions/setup-python@v5
         with:
@@ -23,7 +23,7 @@ jobs:
           root = pathlib.Path('ptm-audio')
           root.mkdir()
           async def main():
-              speech = edge_tts.Communicate(script,voice,rate='+0%',pitch='+0Hz',boundary='WordBoundary',max_retries=0)
+              speech = edge_tts.Communicate(script,voice,rate='+5%',pitch='+0Hz',boundary='WordBoundary',max_retries=0)
               words = []
               path = root/'narration.mp3'
               with path.open('wb') as fp:
@@ -36,7 +36,18 @@ jobs:
               meta = dict(voice=voice,script=script,words=words,sha256=hashlib.sha256(path.read_bytes()).hexdigest())
               (root/'timings.json').write_text(json.dumps(meta,ensure_ascii=False))
               print('Words:',len(words),'Last word (s):',words[-1]['offset']/1e7)
-          asyncio.run(main())
+          import time
+          from edge_tts.exceptions import ConnectionClosedBeforeAudio
+          for delay in (0,45,90):
+              if delay:
+                  time.sleep(delay)
+              try:
+                  asyncio.run(main())
+                  break
+              except ConnectionClosedBeforeAudio:
+                  if delay == 90:
+                      raise
+                  print("Narration unavailable; pausing before retry.", flush=True)
           PY
       - uses: actions/upload-artifact@v4
         with:
