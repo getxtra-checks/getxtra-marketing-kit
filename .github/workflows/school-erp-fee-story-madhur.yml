@@ -1,0 +1,46 @@
+name: School ERP Fee story narration - Madhur Hindi narration
+on:
+  push:
+    branches: [voice/school-erp-fee-story-madhur-20261230]
+    paths: ['.github/workflows/school-erp-fee-story-madhur.yml']
+permissions:
+  contents: read
+jobs:
+  narration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --quiet edge-tts
+      - name: Render one timed Hindi narration
+        run: |
+          python - <<'PY'
+          import asyncio, json, hashlib, pathlib, edge_tts
+          voice = 'hi-IN-MadhurNeural'
+          script = "स्कूल ई आर पी क्यों खरीदें? ताकि फीस का हिसाब रखने के लिए बार बार रजिस्टर न पलटना पड़े। सोचिए, एक पैरेंट पूछता है, मेरे बच्चे की कितनी फीस बाकी है? बस बच्चे का नाम खोजिए, बकाया देखिए, भुगतान दर्ज कीजिए और रसीद प्रिंट कीजिए। पैरेंट्स भी अपना रिकॉर्ड ऑनलाइन देख सकते हैं। आज ही खरीदने के लिए बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।"
+          root = pathlib.Path('fee-story-audio')
+          root.mkdir()
+          async def main():
+              speech = edge_tts.Communicate(script,voice,rate='+10%',pitch='+0Hz',boundary='WordBoundary',max_retries=0)
+              words = []
+              path = root/'narration.mp3'
+              with path.open('wb') as fp:
+                  async for item in speech.stream():
+                      if item['type'] == 'audio':
+                          fp.write(item['data'])
+                      if item['type'] == 'WordBoundary':
+                          words.append({k:item[k] for k in ('offset','duration','text')})
+              assert len(words) >= 36 and path.stat().st_size > 60000
+              meta = dict(voice=voice,script=script,words=words,sha256=hashlib.sha256(path.read_bytes()).hexdigest())
+              (root/'timings.json').write_text(json.dumps(meta,ensure_ascii=False))
+              print('Words:',len(words),'Last word (s):',words[-1]['offset']/1e7)
+          asyncio.run(main())
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: school-erp-fee-story-madhur
+          path: fee-story-audio/
+          retention-days: 1
+          if-no-files-found: error
