@@ -1,0 +1,88 @@
+name: MenuPilot Pro v2.0.0 licensed narration
+on:
+  push:
+    branches: ['preview/menupilot-v200-licensed-voice-20261230']
+    paths: ['.github/workflows/menupilot-v200-short-voice.yml']
+permissions: {}
+jobs:
+  voice:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        group: [a, b, c, d, ia, ib, fa, fb]
+    steps:
+      - name: Generate each requested original short narration once
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          CHATBOX_VOICE_GROUP: ${{ matrix.group }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os, json, base64, hashlib, pathlib, urllib.request, urllib.error, re, time
+          key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+          if not key:
+              raise SystemExit("ELEVENLABS_API_KEY is not configured for this workflow.")
+          groups = json.loads("{\"a\":{\"r01\":\"[happy] क्यूआर स्कैन कीजिए। टेबल का मेन्यू फोन पर खोलिए। डिश चुनिए, बिना ऐप डाउनलोड किए। अपने रेस्टोरेंट के लिए बायो देखें। [excited] या कमेंट में गेट एक्स्ट्रा लिखें।\",\"r02\":\"[calm] डिश चुनिए। साइज और ऐड ऑन लगाइए। किचन के लिए नोट लिखिए। ऑर्डर इसी टेबल से भेजिए। [excited] जानकारी के लिए कमेंट करें गेट एक्स्ट्रा।\",\"r03\":\"[curious] किचन में ऑर्डर आया। पुरानी टिकट पहले दिखती है। डिश टिक करें और पकाना शुरू करें। तैयार हो तो रेडी दबाइए। [excited] डेमो के लिए लिखें गेट एक्स्ट्रा।\",\"r04\":\"[happy] वेटर चाहिए? फोन से पानी मांगिए। वेटर या बिल के लिए अनुरोध भेजिए। स्टाफ को टेबल दिखती है। [excited] जानकारी हेतु कमेंट करें गेट एक्स्ट्रा।\"},\"b\":{\"r05\":\"[calm] ऑर्डर कहां पहुंचा? गेस्ट के फोन पर टिकट दिखती है। किचन में पक रहा है या तैयार है। अगला स्टेटस वहीं देखें। [excited] डेमो के लिए लिखें गेट एक्स्ट्रा।\",\"r06\":\"[curious] एक डिश खत्म हो गई। मेन्यू बोर्ड से सोल्ड आउट करें। गेस्ट को उपलब्धता साफ दिखेगी। अपनी सर्विस व्यवस्थित रखें। [excited] बायो देखें या लिखें गेट एक्स्ट्रा।\",\"r07\":\"[happy] हर गेस्ट की पसंद अलग। वेज फिल्टर और साइज चुनें। मेन्यू में ऐड ऑन और तीखापन देखें। अपनी पसंद से डिश चुनें। [excited] जानकारी हेतु लिखें गेट एक्स्ट्रा।\",\"r08\":\"[calm] टेबल का बिल खोलिए। डिश का हिसाब सामने है। लागू जीएसटी और कुल राशि देखें। सेट हो तो यूपीआई विकल्प भी। [excited] बायो देखें या लिखें गेट एक्स्ट्रा।\"},\"c\":{\"r09\":\"[curious] शिफ्ट का हिसाब रखें। स्टाफ टेबल का बिल खोलता है। कैश यूपीआई या कार्ड से सेटलमेंट दर्ज करें। बिल की स्थिति देखें। [excited] कमेंट करें गेट एक्स्ट्रा।\",\"r10\":\"[happy] मेन्यू अपडेट करना है? डिश का नाम और फोटो बदलें। कीमत और उपलब्धता सेट करें। गेस्ट को नया मेन्यू दिखेगा। [excited] डेमो के लिए लिखें गेट एक्स्ट्रा।\",\"r11\":\"[calm] हर टेबल का अलग क्यूआर। टेबल बनाएं और कोड डाउनलोड करें। टेबल टेंट प्रिंट कीजिए। गेस्ट वहीं से मेन्यू खोलेंगे। [excited] कमेंट करें गेट एक्स्ट्रा।\",\"r12\":\"[curious] कौन सी टेबल को मदद चाहिए? फ्लोर पर टेबल की स्थिति देखें। वेटर अनुरोध और तैयार ऑर्डर देखें। अगला काम तय करें। [excited] जानकारी हेतु लिखें गेट एक्स्ट्रा।\",\"s01\":\"[happy] एक टेबल तीन स्क्रीन। फोन पर गेस्ट का मेन्यू। किचन में ऑर्डर टिकट। वेटर के फोन पर काम की सूची। [excited] पूरा डेमो देखें गेट एक्स्ट्रा।\"},\"d\":{\"r13\":\"[happy] आज का हिसाब जानिए। रेस्टोरेंट पैनल में बिक्री और बिल देखें। ऑर्डर और टेबल का सार पढ़ें। सात दिन का चार्ट देखें। [excited] बायो देखें या लिखें गेट एक्स्ट्रा।\",\"r14\":\"[calm] मेन्यू हिंदी या अंग्रेजी में। डिश के दोनों नाम लिखिए। गेस्ट अपनी भाषा चुन सकते हैं। अपने कैफे में मेन्यू समझाइए। [excited] जानकारी हेतु लिखें गेट एक्स्ट्रा।\",\"r15\":\"[curious] रेस्टोरेंट मेन्यू सेवा चलानी है? एडमिन में अलग वेन्यू देखें। प्लान और उनकी लिमिट मैनेज करें। सभी वेन्यू का सार पढ़ें। [excited] डेमो के लिए लिखें गेट एक्स्ट्रा।\",\"r16\":\"[happy] एक टेबल की कहानी। गेस्ट क्यूआर से ऑर्डर भेजता है। किचन टिकट पर खाना बनाता है। वेटर स्टेटस देखकर सर्व करता है। [excited] डेमो के लिए लिखें गेट एक्स्ट्रा।\",\"s02\":\"[calm] क्यूआर स्कैन से बिल तक। फोन में डिश चुनें। किचन और वेटर स्टेटस संभालते हैं। टेबल का बिल सामने आता है। [excited] डेमो के लिए लिखें गेट एक्स्ट्रा।\"},\"ia\":{\"i01\":\"रेस्टोरेंट की वेबसाइट सेट करनी है? मेनू पायलट प्रो दो पॉइंट ज़ीरो पॉइंट ज़ीरो की खरीदी हुई ज़िप निकालिए। यह वास्तविक लोकल टेस्ट है।\",\"i02\":\"पहले नया खाली माई एस क्यू एल डेटाबेस बनाइए। अलग यूज़र को केवल उस डेटाबेस की ज़रूरी अनुमति दें।\",\"i03\":\"इंस्टॉलर में पी एच पी आठ पॉइंट एक या नया, ज़रूरी एक्सटेंशन और फोल्डर की अनुमतियाँ जाँचिए।\",\"i04\":\"होस्ट, पोर्ट, डेटाबेस का नाम, यूज़र और पासवर्ड भरें। टेस्ट कनेक्शन एंड कंटिन्यू दबाएँ।\",\"i05\":\"रेस्टोरेंट वेबसाइट का नाम, सही वेबसाइट पता और भाषा चुनिए। एडमिन का नाम, ईमेल और मज़बूत पासवर्ड भरिए।\",\"i06\":\"ईमेल के लिए अपना एस एम टी पी अकाउंट सेट करें। अभी लॉग मोड चुन रहे हैं, ताकि कोई ईमेल बाहर नहीं जाए।\",\"i07\":\"असली डोमेन पर वैध लाइसेंस ज़रूरी है। केवल लोकल टेस्ट में इंस्टॉलर बिना लाइसेंस आगे बढ़ने देता है।\"},\"ib\":{\"i08\":\"इंस्टॉलेशन पूरा हो गया। लाइव होस्टिंग पर हर मिनट चलने वाली क्रॉन लाइन लगाएँ और एच टी टी पी एस चालू रखें।\",\"i09\":\"सुरक्षा के लिए डिलीट इंस्टॉलर एंड ओपन द एडमिन दबाएँ। हमारी वास्तविक जाँच में इंस्टॉलर हट गया है।\",\"i10\":\"अब अपने एडमिन ईमेल और पासवर्ड से लॉग इन कीजिए। यह बिल्कुल नई लोकल वेबसाइट है।\",\"i11\":\"यह रहा असली एडमिन डैशबोर्ड। नई वेबसाइट में अभी कोई असली रेस्टोरेंट या ऑर्डर रिकॉर्ड नहीं है।\",\"i12\":\"सेटिंग्स में अपना ब्रांड और भाषा चुनिए। सिस्टम में क्रॉन और बाकी ज़रूरी जाँचें पूरी करें।\",\"i13\":\"अपनी रेस्टोरेंट वेबसाइट शुरू करने के लिए चैनल प्रोफाइल देखिए, या कमेंट में गेट एक्स्ट्रा लिखिए।\"},\"fa\":{\"c01\":\"[curious] रेस्टोरेंट की टेबल से किचन तक ऑर्डर कैसे पहुंचे? [confident] मेनू पायलट प्रो का सर्विस आटेलियर होम पेज पूरा डाइन इन वर्कफ्लो दिखाता है।\",\"c02\":\"[calm] हर टेबल का अपना क्यू आर होता है। [happy] गेस्ट फोन में डिश की तस्वीर, कीमत, साइज और ऐड ऑन देख सकते हैं।\",\"c03\":\"[curious] वेज फिल्टर से पसंद की डिश चुनिए। [confident] टेबल का कार्ट, ऑर्डर स्टेटस और किचन के लिए नोट इसी इंटरफेस में मिलते हैं।\",\"c04\":\"[calm] गेस्ट पानी, वेटर या बिल के लिए अनुरोध कर सकते हैं। [confident] टेबल के बिल में टैक्स और कुल रकम दिखती है।\",\"c05\":\"[curious] किचन स्क्रीन पर अलग अलग ऑर्डर टिकट और समय दिखाई देते हैं। [happy] कुकिंग और रेडी स्टेटस से तैयारी की स्थिति समझिए।\",\"c06\":\"[calm] वेटर स्क्रीन पर टेबल की जरूरत और पेंडिंग कॉल देखिए। [confident] तैयार डिश, ऑर्डर की पुष्टि और बिल का स्टेटस संभाल सकते हैं।\",\"c07\":\"[calm] रेस्टोरेंट अकाउंट में लॉग इन करने के बाद अपना वेन्यू खोलिए। [happy] फ्लोर डैशबोर्ड पर आज की सेल्स, बिल और टेबल की स्थिति दिखती है।\"},\"fb\":{\"c08\":\"[curious] मेनू बोर्ड में कैटेगरी, डिश और उपलब्धता व्यवस्थित कीजिए। [confident] डिश एडिटर में नाम, कीमत, तस्वीर और साइज की जानकारी मिलती है।\",\"c09\":\"[calm] टेबल मैनेजर में टेबल के क्यू आर उपलब्ध हैं। [happy] प्रिंट शीट से अपने रेस्टोरेंट के लिए टेबल टेंट तैयार कर सकते हैं।\",\"c10\":\"[calm] बिल हिस्ट्री में तारीख, भुगतान का तरीका और रकम देखें। [confident] रेस्टोरेंट सेटिंग्स से टैक्स, सर्विस चार्ज और ऑर्डर के विकल्प मैनेज होते हैं।\",\"c11\":\"[calm] सुपर एडमिन अकाउंट में लॉग इन करें। [confident] मेनू बोर्ड पर अलग अलग वेन्यू, ऑर्डर और बिक्री की रिपोर्ट देख सकते हैं।\",\"c12\":\"[curious] वेन्यू लिस्ट में रेस्टोरेंट और प्लान की स्थिति की समीक्षा करें। [calm] प्लान लिमिट्स में टेबल, डिश और स्क्रीन की अनुमति तय होती है।\",\"c13\":\"[happy] मेनू पायलट प्रो के नए सर्विस आटेलियर डिजाइन में पूरी डाइन इन सर्विस व्यवस्थित है। [excited] इस प्रोडक्ट को आज ही खरीदने के लिए बायो चेक करें या कमेंट में लिखें गेट एक्स्ट्रा।\"}}")
+          scripts = groups[os.environ["CHATBOX_VOICE_GROUP"]]
+          voice_id = "zT03pEAEi0VHKciJODfn"
+          model_id = "eleven_v4"
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, hdrs, newurl):
+                  return None
+          opener=urllib.request.build_opener(NoRedirect())
+          # Verify included commercial eligibility before any TTS; never log private account details.
+          try:
+              req=urllib.request.Request("https://api.elevenlabs.io/v1/user/subscription",headers={"xi-api-key":key})
+              with opener.open(req,timeout=30) as response:
+                  sub=json.loads(response.read(2*1024*1024))
+              tier=str(sub.get("tier","")).lower()
+              used=sub.get("character_count")
+              limit=sub.get("character_limit")
+              if tier not in ("starter","creator","pro","scale","business","enterprise"):
+                  print("Commercial-plan verification: not confirmed; no speech requested")
+                  raise SystemExit(1)
+              if not isinstance(used,int) or not isinstance(limit,int) or limit-used<max(2500, 3*sum(len(x) for x in scripts.values())):
+                  print("Included capacity not confirmed; no overage or speech requested")
+                  raise SystemExit(1)
+              print("Commercial-plan and included capacity verified")
+          except urllib.error.HTTPError as e:
+              print("Subscription verification HTTP",e.code,"No speech requested")
+              raise SystemExit(1)
+          output=pathlib.Path("voice-result");output.mkdir()
+          statuses=[]
+          for number,text in scripts.items():
+              payload={"text":text,"model_id":model_id,"language_code":"hi","voice_settings":{"stability":0.36,"similarity_boost":0.75}}
+              req=urllib.request.Request("https://api.elevenlabs.io/v1/text-to-speech/"+voice_id+"/with-timestamps?output_format=mp3_44100_128",data=json.dumps(payload,ensure_ascii=False).encode("utf-8"),headers={"xi-api-key":key,"Content-Type":"application/json"},method="POST")
+              try:
+                  with opener.open(req,timeout=90) as response:
+                      result=json.loads(response.read(8*1024*1024));request_id=response.headers.get("request-id","")
+                  audio=base64.b64decode(result["audio_base64"],validate=True)
+                  alignment=result.get("alignment");normalized=result.get("normalized_alignment")
+                  if len(audio)<1000 or not (alignment or normalized):raise ValueError("Incomplete response")
+                  folder=output/number;folder.mkdir()
+                  (folder/"voice.mp3").write_bytes(audio)
+                  (folder/"alignment.json").write_text(json.dumps({"alignment":alignment,"normalized_alignment":normalized,"text":text},ensure_ascii=False,indent=2),encoding="utf-8")
+                  receipt={"reel":number,"voice_id":voice_id,"model_id":model_id,"characters":len(text),"audio_sha256":hashlib.sha256(audio).hexdigest(),"request_id":request_id,"has_alignment":True}
+                  (folder/"receipt.json").write_text(json.dumps(receipt,indent=2),encoding="utf-8")
+                  statuses.append({"reel":number,"status":"success","characters":len(text)})
+                  print("Completed reel",number,"bytes",len(audio),flush=True)
+                  time.sleep(3)
+              except urllib.error.HTTPError as e:
+                  statuses.append({"reel":number,"status":"HTTP "+str(e.code)})
+                  print("Stopped at reel",number,"HTTP",e.code,"No retry.",flush=True);break
+              except (urllib.error.URLError,TimeoutError,ValueError,KeyError):
+                  statuses.append({"reel":number,"status":"unconfirmed or incomplete"})
+                  print("Stopped at reel",number,"No retry.",flush=True);break
+          (output/"batch-receipt.json").write_text(json.dumps(statuses,indent=2),encoding="utf-8")
+          PY
+      - name: Narration artifact (audio and timing only; no private product data)
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: menupilot-v200-short-voice-${{ matrix.group }}
+          path: voice-result/
+          retention-days: 3
+          if-no-files-found: error
