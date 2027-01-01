@@ -87,42 +87,71 @@ def device(im,shot,box,ang=0,phone=False):
     im.paste(frame,(px,py),frame)
 def style_variant(style):
     return (STYLES.index(style) if style in STYLES else sum(map(ord,style)))%6
+def browser_panel(im,shot,box,crop=None,angle=0,label=None):
+    src=screen(shot);x,y,w,h=map(int,box)
+    if crop:src=src.crop(tuple(int(v*dim) for v,dim in zip(crop,[src.width,src.height,src.width,src.height])))
+    bx=Image.new('RGBA',(w,h));d=ImageDraw.Draw(bx)
+    rr(d,(0,0,w-1,h-1),28,(14,29,28),(101,175,148),3)
+    rr(d,(9,9,w-10,48),13,(26,60,52))
+    for i,col in enumerate([(245,166,94),(110,216,171),(188,215,207)]):d.ellipse((23+i*21,23,35+i*21,35),fill=col)
+    d.text((88,29),label or 'ACTUAL PRODUCT UI',font=fittext(d,label or 'ACTUAL PRODUCT UI',w-112,23,minsize=15),fill=MUTE,anchor='lm')
+    avail=(w-20,h-65);src.thumbnail(avail,Image.Resampling.LANCZOS)
+    px=(w-src.width)//2;py=54+(h-65-src.height)//2;bx.paste(src,(px,py))
+    if angle:bx=bx.rotate(angle,Image.Resampling.BICUBIC,expand=True)
+    im.paste(bx,(x+(w-bx.width)//2,y+(h-bx.height)//2),bx)
 def art(item,idx,scenes,headline,sub,shot,cover=False,platform=''):
     w,h=1080,1920;style=item['style'];a=accent(item['key'],style);im=bg(w,h,item['key']+style+str(idx),a);d=ImageDraw.Draw(im);brand(d,w)
-    rr(d,(65,255,1015,258),2,(61,128,103))
-    rr(d,(65,255,65+int(950*(idx+1)/max(1,scenes)),260),2,a)
-    label=item['feature'].upper()
-    rr(d,(65,296,980,350),18,(13,49,42),(61,109,84),1);d.text((85,323),label,font=fittext(d,label,870,24,minsize=17),fill=a,anchor='lm')
+    rr(d,(65,255,1015,258),2,(61,128,103));rr(d,(65,255,65+int(950*(idx+1)/max(1,scenes)),260),2,a)
+    label=item['feature'].upper();rr(d,(65,296,980,350),18,(13,49,42),(61,109,84),1);d.text((85,323),label,font=fittext(d,label,870,24,minsize=17),fill=a,anchor='lm')
     variant=style_variant(style)
-    # Six genuine layout families. Individual styles vary pattern, emphasis, crop and hook copy.
-    if variant in (0,2,4):
-        y=391
-        y=block(d,68,y,headline,910,86 if cover or idx==0 else 74,WHITE,maxlines=3)
-        y=block(d,71,y+21,sub,900,33,a,b=False,maxlines=3)
-        d.rounded_rectangle((70,y+18,380,y+25),3,fill=a)
-        if variant==0:
-            device(im,shot,(45,max(675,y+42),985,720),ang=-4)
-            if shot=='public-home':device(im,'mobile-public',(692,1110,308,590),ang=-6,phone=True)
-        elif variant==2:
-            device(im,shot,(89,max(705,y+42),905,675),ang=4)
-            d=ImageDraw.Draw(im);rr(d,(70,1385,1010,1474),26,(19,65,53),(80,167,134),2)
-            block(d,91,1405,'ACTUAL PRODUCT WORKSPACE',875,37,MINT,maxlines=1)
-        else:
-            device(im,shot,(40,max(690,y+35),1000,690),ang=-2)
-            d=ImageDraw.Draw(im);rr(d,(90,1392,991,1482),20,(17,46,37),(89,133,101),2);d.text((112,1436),f'{idx+1:02d}  FEATURE WALKTHROUGH',font=font(28),fill=a,anchor='lm')
-    else:
-        d.text((69,400),f'{idx+1:02d}',font=font(108),fill=a)
-        y=block(d,245,415,headline,750,67,WHITE,maxlines=3)
-        sub_y=max(660,y+20)
-        if variant==1:
-            device(im,shot,(45,sub_y+10,990,690),ang=-1)
-            d=ImageDraw.Draw(im);block(d,68,1430,sub,900,40,MUTE,maxlines=2)
-        elif variant==3:
-            device(im,shot,(90,sub_y+20,900,680),ang=3)
-            d=ImageDraw.Draw(im);rr(d,(70,1385,1010,1510),25,(13,49,42),(74,127,108),2);block(d,98,1400,sub,880,34,MINT,maxlines=2)
-        else:
-            device(im,shot,(45,sub_y+5,990,680),ang=-4)
-            d=ImageDraw.Draw(im);block(d,69,1430,sub,915,39,a,maxlines=2)
+    if variant==0: # Cinematic product theatre.
+        y=block(d,68,386,headline,930,86 if cover or idx==0 else 74,WHITE,maxlines=3)
+        y=block(d,71,y+18,sub,915,33,a,b=False,maxlines=3);d.rounded_rectangle((70,y+18,380,y+25),3,fill=a)
+        device(im,shot,(45,max(675,y+42),985,720),ang=-4)
+        if shot=='public-home':device(im,'mobile-public',(692,1110,308,590),ang=-6,phone=True)
+    elif variant==1: # Technical blueprint with full browser canvas, not a device mockup.
+        d.text((70,377),'TECH / 0'+str(idx+1),font=font(27),fill=a)
+        y=block(d,70,433,headline,934,79,WHITE,maxlines=3)
+        d.line((70,y+25,995,y+25),fill=a,width=3)
+        top=max(690,y+55);browser_panel(im,shot,(55,top,970,630),label='NATIVE BROWSER SCREEN')
+        d=ImageDraw.Draw(im)
+        for j,tx in enumerate(['ACTUAL UI','LOCAL DEMO','V10.0.0']):
+            x=65+j*320;rr(d,(x,1401,x+295,1470),14,(18,53,46),(97,163,135),2);d.text((x+16,1435),tx,font=fittext(d,tx,260,26),fill=a,anchor='lm')
+        block(d,70,1490,sub,915,29,MUTE,maxlines=2)
+    elif variant==2: # Editorial story with a vertical chapter spine and a second native detail.
+        d.line((85,400,85,1450),fill=a,width=3)
+        d.ellipse((68,395,102,429),fill=a);d.text((123,396),f'CHAPTER 0{idx+1}',font=font(27),fill=a)
+        y=block(d,125,455,headline,865,76,WHITE,maxlines=3)
+        y=block(d,127,y+17,sub,865,32,MUTE,b=False,maxlines=2)
+        top=max(685,y+38);browser_panel(im,shot,(126,top,865,535),label='WORKSPACE VIEW')
+        d=ImageDraw.Draw(im);d.ellipse((69,1248,101,1280),fill=a);rr(d,(125,1245,985,1475),26,(15,45,37),(83,141,111),2)
+        d.text((155,1280),'REAL EXPERIENCE',font=font(29),fill=a)
+        block(d,155,1332,sub,802,42,WHITE,maxlines=2)
+    elif variant==3: # Question / answer stage with large typography and direct UI evidence.
+        d.rounded_rectangle((66,389,1013,686),radius=30,fill=(38,28,19),outline=GOLD,width=2)
+        d.text((93,419),'QUESTION',font=font(30),fill=GOLD)
+        block(d,93,474,headline,884,65,WHITE,maxlines=2)
+        browser_panel(im,shot,(70,716,940,617),label='ACTUAL SOFTWARE SCREEN')
+        d=ImageDraw.Draw(im);d.rounded_rectangle((66,1358,1013,1497),radius=29,fill=(12,58,42),outline=MINT,width=2)
+        d.text((90,1376),'THE PRACTICAL ANSWER',font=font(26),fill=MINT)
+        block(d,90,1421,sub,872,34,WHITE,maxlines=2)
+    elif variant==4: # Modular mosaic; a wide actual panel and a second distinct UI preview.
+        y=block(d,68,384,headline,920,78,WHITE,maxlines=3)
+        block(d,70,y+14,sub,900,30,a,b=False,maxlines=2)
+        top=max(710,y+103);browser_panel(im,shot,(49,top,930,575),angle=-2,label='FEATURE 0'+str(idx+1))
+        other=item['shots'][(idx+1)%len(item['shots'])]
+        if (INPUT/'screens'/f'{other}.png').is_file():
+            if screen(other).height>screen(other).width:device(im,other,(650,1120,346,450),ang=-5,phone=True)
+            else:browser_panel(im,other,(426,1110,584,388),angle=5,label='NEXT MODULE')
+        d=ImageDraw.Draw(im);rr(d,(66,1347,396,1508),22,(18,61,47),(81,157,120),2);block(d,87,1376,'ACTUAL UI\nMODULE 0'+str(idx+1),290,30,a,maxlines=3)
+    else: # Precision detail magnification of the actual software capture.
+        d.text((68,385),'FOCUS / 0'+str(idx+1),font=font(29),fill=a)
+        y=block(d,68,444,headline,931,78,WHITE,maxlines=3)
+        browser_panel(im,shot,(55,max(685,y+48),970,525),label='REAL SCREEN')
+        d=ImageDraw.Draw(im);d.line((550,1210,550,1250),fill=a,width=3)
+        browser_panel(im,shot,(175,1135,835,310),crop=(.16,.17,.94,.76),label='MAGNIFIED REAL DETAIL')
+        d=ImageDraw.Draw(im);rr(d,(67,1190,174,1285),17,(12,54,42),a,2);d.text((120,1236),'+',font=font(46),fill=a,anchor='mm')
+        block(d,68,1470,sub,950,29,MUTE,maxlines=2)
     d=ImageDraw.Draw(im);d.line((67,1565,1013,1565),fill=(52,106,85),width=2)
     d.text((68,1595),'ChatBox Pro  •  WhatsApp CRM',font=font(32),fill=WHITE)
     if platform:d.text((68,1647),platform.upper(),font=font(23),fill=a)
