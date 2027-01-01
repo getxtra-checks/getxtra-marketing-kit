@@ -1,0 +1,1741 @@
+{
+  "brand": "EduNova ERP",
+  "by": "GetXTRA",
+  "version": "10.1.0",
+  "folder": "school-erp",
+  "palette": {
+    "dark": "#103832",
+    "surface": "#1C4C43",
+    "mint": "#A6DF9A",
+    "accent": "#F5B64E",
+    "white": "#F4F5E9"
+  },
+  "voice": "hi-IN-MadhurNeural",
+  "source": {
+    "version": "10.1.0",
+    "source_package_sha256": "39f4d76ca8707d558b46f5289ec7c11a384b5ce9ce1eeaad005e0d200f681e8e",
+    "source_run": 53149781390,
+    "local_runtime": "PHP 8.4.29 MariaDB 11.8.9",
+    "synthetic_demo": true
+  },
+  "disclosure": {
+    "visible": "AI-ASSISTED / REAL PRODUCT UI",
+    "caption": "AI-generated narration and AI-assisted editing. Actual product UI with fictional demo records. Android review screenshots show evaluation builds. Use official AI disclosure at upload."
+  },
+  "reels": [
+    {
+      "key": "reel-01",
+      "style": "cinematic-urgency",
+      "hook": "School chal raha hai… ya registers?",
+      "feature": "Campus command center",
+      "shots": [
+        "dashboard",
+        "students",
+        "fees",
+        "attendance"
+      ],
+      "points": [
+        "See school figures and quick actions",
+        "Open the student directory",
+        "Review fee collection",
+        "Check attendance by class"
+      ],
+      "voice": [
+        "स्कूल चल रहा है, या रजिस्टर चला रहे हैं? एक ही डैशबोर्ड पर आज का काम देखें।",
+        "विद्यार्थियों की सूची और प्रवेश रिकॉर्ड एक जगह।",
+        "शुल्क वसूली और उपस्थिति के विकल्प देखिए।"
+      ],
+      "keywords": [
+        "campus command center",
+        "school ERP",
+        "EduNova ERP",
+        "school management software",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-02",
+      "style": "day-in-the-life",
+      "hook": "Admission season, without the chaos",
+      "feature": "Student admissions & records",
+      "shots": [
+        "admissions",
+        "students",
+        "student-import",
+        "parents"
+      ],
+      "points": [
+        "Admission form and class details",
+        "Student directory",
+        "Excel or CSV import review",
+        "Linked parent accounts"
+      ],
+      "voice": [
+        "एडमिशन सीज़न में फाइलें ढूँढने में समय क्यों जाए? नया प्रवेश फॉर्म देखिए।",
+        "विद्यार्थी रिकॉर्ड और एक्सेल इंपोर्ट की जाँच एक ही सिस्टम में।",
+        "पैरेंट अकाउंट भी छात्र रिकॉर्ड से जुड़े रहते हैं।"
+      ],
+      "keywords": [
+        "student admissions & records",
+        "school ERP",
+        "EduNova ERP",
+        "school management software",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-03",
+      "style": "analytics-lens",
+      "hook": "Absent today? Know before the last bell",
+      "feature": "Class attendance",
+      "shots": [
+        "attendance",
+        "attendance-register",
+        "dashboard"
+      ],
+      "points": [
+        "Mark by class and section",
+        "Review the monthly register",
+        "See attendance overview"
+      ],
+      "voice": [
+        "बच्चा आज स्कूल नहीं आया? क्लास और सेक्शन की उपस्थिति यहाँ दिखती है।",
+        "मंथली रजिस्टर से पूरे महीने की समीक्षा करें।",
+        "अभिभावक अलर्ट के लिए अपना मैसेजिंग प्रोवाइडर सेट करें।"
+      ],
+      "keywords": [
+        "class attendance",
+        "school ERP",
+        "EduNova ERP",
+        "school management software",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-04",
+      "style": "precision-zoom",
+      "hook": "Fees mili… receipt kahan hai?",
+      "feature": "Fee collection and receipts",
+      "shots": [
+        "fee-report",
+        "fees",
+        "fee-receipts",
+        "fee-dues"
+      ],
+      "points": [
+        "Review collection totals",
+        "Find student fee records",
+        "View numbered receipts",
+        "Review outstanding dues"
+      ],
+      "voice": [
+        "फीस मिली, लेकिन रसीद कहाँ है? एडुनोवा की कलेक्शन रिपोर्ट में पूरा हिसाब देखिए।",
+        "छात्र चुनकर शुल्क का रिकॉर्ड देखें।",
+        "रसीदों की सूची और बकाया का हिसाब अलग से उपलब्ध है।"
+      ],
+      "keywords": [
+        "fee collection and receipts",
+        "school ERP",
+        "EduNova ERP",
+        "school management software",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-05",
+      "style": "myth-reveal",
+      "hook": "Report card day should not be panic day",
+      "feature": "Exams and report cards",
+      "shots": [
+        "exam",
+        "results",
+        "academic"
+      ],
+      "points": [
+        "Exam setup and components",
+        "Result review",
+        "Class and subject structure"
+      ],
+      "voice": [
+        "रिज़ल्ट वाले दिन घबराहट नहीं, पहले से तैयारी। परीक्षा सेटअप और अंक के विकल्प देखें।",
+        "सीबीएसई या स्टेट बोर्ड का रिज़ल्ट सिस्टम स्कूल की सेटिंग से चुनें।",
+        "प्रकाशित परिणाम अभिभावक पोर्टल में देखे जा सकते हैं।"
+      ],
+      "keywords": [
+        "exams and report cards",
+        "school ERP",
+        "EduNova ERP",
+        "school management software",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-06",
+      "style": "technical-blueprint",
+      "hook": "Every class. One timetable.",
+      "feature": "Academics and timetable",
+      "shots": [
+        "academic",
+        "timetable",
+        "homework"
+      ],
+      "points": [
+        "Class and sections",
+        "Weekly timetable",
+        "Homework with attachments"
+      ],
+      "voice": [
+        "कौन सी क्लास किस पीरियड में? टाइमटेबल एक जगह देखिए।",
+        "क्लास, सेक्शन और विषय स्कूल की संरचना के अनुसार सेट करें।",
+        "होमवर्क और अटैचमेंट्स भी यहीं व्यवस्थित होते हैं।"
+      ],
+      "keywords": [
+        "academics and timetable",
+        "school ERP",
+        "EduNova ERP",
+        "school management software",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-07",
+      "style": "people-first",
+      "hook": "Parents need answers, not another phone call",
+      "feature": "Connected parent experience",
+      "shots": [
+        "parents",
+        "android-attendance",
+        "android-student",
+        "android-ptm"
+      ],
+      "points": [
+        "Linked parent accounts",
+        "Role-scoped companion attendance",
+        "Student homework and results",
+        "Eligible PTM booking"
+      ],
+      "voice": [
+        "पैरेंट को हर जानकारी के लिए स्कूल फोन क्यों करना पड़े? लिंक्ड पैरेंट अकाउंट देखिए।",
+        "एंड्रॉइड कम्पैनियन में बच्चे की उपस्थिति, होमवर्क और परिणाम उपलब्ध हैं।",
+        "योग्य पी टी एम स्लॉट बुक या कैंसल किए जा सकते हैं।"
+      ],
+      "keywords": [
+        "connected parent experience",
+        "school ERP",
+        "EduNova ERP",
+        "school management software",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-08",
+      "style": "brand-reveal",
+      "hook": "The school app is native, not a WebView",
+      "feature": "Android companion source kit",
+      "shots": [
+        "android-admin",
+        "android-homework",
+        "android-student",
+        "android-hindi"
+      ],
+      "points": [
+        "Native Flutter source and evaluation APK",
+        "Teacher and administrator role scopes",
+        "Student and parent experience",
+        "Hindi and dark-mode review screens"
+      ],
+      "voice": [
+        "ये सिर्फ वेबसाइट का वेबव्यू नहीं है। एडुनोवा एंड्रॉइड कम्पैनियन का नेटिव फ्लटर सोर्स साथ मिलता है।",
+        "स्टूडेंट, पैरेंट, टीचर और एडमिन की अलग अनुमतियाँ हैं।",
+        "दिया गया ए पी के टेस्ट साइन है, प्रोडक्शन साइनिंग अलग करनी होगी।"
+      ],
+      "keywords": [
+        "android companion source kit",
+        "school ERP",
+        "EduNova ERP",
+        "school management software",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-09",
+      "style": "before-after",
+      "hook": "Payroll day, minus the spreadsheet chase",
+      "feature": "Staff and payroll",
+      "shots": [
+        "staff",
+        "payroll",
+        "staff",
+        "dashboard"
+      ],
+      "points": [
+        "Staff directory",
+        "Payroll review",
+        "Role-linked staff records",
+        "Dashboard quick actions"
+      ],
+      "voice": [
+        "सैलरी वाले दिन स्प्रेडशीट ढूँढनी पड़ती है? स्टाफ डायरेक्टरी देखिए।",
+        "पेरोल सेटअप और महीने के रिकॉर्ड स्कूल के सिस्टम में हैं।",
+        "स्टाफ की भूमिका के अनुसार उसका एक्सेस अलग रहता है।"
+      ],
+      "keywords": [
+        "staff and payroll",
+        "school ERP",
+        "EduNova ERP",
+        "school management software",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-10",
+      "style": "screen-tour",
+      "hook": "Books, returns, fines: track the library",
+      "feature": "Library management",
+      "shots": [
+        "library",
+        "students",
+        "reports"
+      ],
+      "points": [
+        "Book catalog and copies",
+        "Student records for borrowing",
+        "Review reports"
+      ],
+      "voice": [
+        "लाइब्रेरी की किताब कहाँ है? बुक कैटलॉग, इश्यू और रिटर्न के रिकॉर्ड देखिए।",
+        "लाइब्रेरी के ड्यू डेट और फाइन के विकल्प हैं।",
+        "स्कूल की रिपोर्ट से रिकॉर्ड की समीक्षा करें।"
+      ],
+      "keywords": [
+        "library management",
+        "school ERP",
+        "EduNova ERP",
+        "school management software",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-11",
+      "style": "decision-matrix",
+      "hook": "Route, stop, fee — one school system",
+      "feature": "School transport",
+      "shots": [
+        "transport",
+        "students",
+        "fee-dues"
+      ],
+      "points": [
+        "Vehicle, route and stop records",
+        "Student transport assignment",
+        "Transport-related fee dues"
+      ],
+      "voice": [
+        "कौन सा बच्चा किस रूट से आता है? वाहन, रूट और स्टॉप की जानकारी देखिए।",
+        "विद्यार्थी को उसके ट्रांसपोर्ट स्टॉप से जोड़ें।",
+        "शुल्क के रिकॉर्ड में ट्रांसपोर्ट का हिसाब रखा जा सकता है।"
+      ],
+      "keywords": [
+        "school transport",
+        "school ERP",
+        "EduNova ERP",
+        "school management software",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-12",
+      "style": "modular-mosaic",
+      "hook": "Beds and stock should not be guesswork",
+      "feature": "Hostel and inventory",
+      "shots": [
+        "hostel",
+        "inventory",
+        "reports"
+      ],
+      "points": [
+        "Hostel rooms and allocation",
+        "Inventory stock entries",
+        "School reports"
+      ],
+      "voice": [
+        "हॉस्टल में कितने बेड उपलब्ध हैं? कमरे और आवंटन का रिकॉर्ड देखिए।",
+        "इन्वेंट्री में स्टॉक और जारी वस्तुओं का प्रबंधन करें।",
+        "ज़रूरी रिपोर्ट स्कूल की अपनी टीम देख सकती है।"
+      ],
+      "keywords": [
+        "hostel and inventory",
+        "school ERP",
+        "EduNova ERP",
+        "school management software",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-13",
+      "style": "fast-kinetic",
+      "hook": "One notice. The right school audience.",
+      "feature": "Notice board and calendar",
+      "shots": [
+        "notices",
+        "calendar",
+        "android-student"
+      ],
+      "points": [
+        "Notice board",
+        "School events and holidays",
+        "Role-scoped mobile notices"
+      ],
+      "voice": [
+        "एक नोटिस सही लोगों तक पहुँचे। स्कूल का नोटिस बोर्ड और कैलेंडर देखिए।",
+        "इवेंट और छुट्टियों की जानकारी व्यवस्थित करें।",
+        "एंड्रॉइड कम्पैनियन में नोटिस इनबॉक्स भी है।"
+      ],
+      "keywords": [
+        "notice board and calendar",
+        "school ERP",
+        "EduNova ERP",
+        "school management software",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-14",
+      "style": "sales-journey",
+      "hook": "Your own school website, inside the ERP",
+      "feature": "Website and online admissions",
+      "shots": [
+        "website",
+        "admission-form",
+        "admissions"
+      ],
+      "points": [
+        "School website",
+        "Online admission application",
+        "Staff admission workflow"
+      ],
+      "voice": [
+        "स्कूल की वेबसाइट और एडमिशन फॉर्म अलग-अलग सिस्टम में क्यों? असली डेमो देखिए।",
+        "परिवार ऑनलाइन आवेदन कर सकता है।",
+        "स्कूल टीम अपने प्रवेश रिकॉर्ड की समीक्षा कर सकती है।"
+      ],
+      "keywords": [
+        "website and online admissions",
+        "school ERP",
+        "EduNova ERP",
+        "school management software",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-15",
+      "style": "developer-inspect",
+      "hook": "Who sees which school data?",
+      "feature": "Roles and management reports",
+      "shots": [
+        "roles",
+        "reports",
+        "dashboard"
+      ],
+      "points": [
+        "Role permission configuration",
+        "School report groups",
+        "Administrator dashboard"
+      ],
+      "voice": [
+        "हर स्टाफ को हर डेटा दिखाने की ज़रूरत नहीं। रोल और परमिशन स्क्रीन देखिए।",
+        "रिपोर्ट्स में स्कूल के रिकॉर्ड की समीक्षा करें।",
+        "एडमिन और अन्य भूमिकाओं का एक्सेस अलग रहता है।"
+      ],
+      "keywords": [
+        "roles and management reports",
+        "school ERP",
+        "EduNova ERP",
+        "school management software",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-16",
+      "style": "buyer-question",
+      "hook": "Make the school yours, not someone else’s",
+      "feature": "Self-hosted installer and ownership",
+      "shots": [
+        "install-requirements",
+        "install-database",
+        "install-license",
+        "install-first-dashboard"
+      ],
+      "points": [
+        "PHP and database requirements",
+        "Connect an empty database",
+        "Activate your purchased licence",
+        "Open installed school dashboard"
+      ],
+      "voice": [
+        "अपना स्कूल, अपना सर्वर, अपना डेटा। एडुनोवा का असली इंस्टॉलर देखिए।",
+        "पी एच पी और डेटाबेस रिक्वायरमेंट्स चेक करके सेटअप करें।",
+        "लाइव साइट के लिए खरीद की लाइसेंस की ज़रूरत है।"
+      ],
+      "keywords": [
+        "self-hosted installer and ownership",
+        "school ERP",
+        "EduNova ERP",
+        "school management software",
+        "GetXTRA"
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "key": "short-01",
+      "style": "fast-kinetic",
+      "hook": "School ERP in 30 seconds",
+      "feature": "A complete school-day tour",
+      "shots": [
+        "dashboard",
+        "students",
+        "attendance",
+        "fees"
+      ],
+      "points": [
+        "Admissions and student directory",
+        "Class attendance",
+        "Fee collection and dues"
+      ],
+      "voice": [
+        "एडुनोवा ई आर पी में स्कूल के दिन की शुरुआत डैशबोर्ड से करें।",
+        "एडमिशन, उपस्थिति और फीस का रिकॉर्ड अलग-अलग मॉड्यूल में देखें।",
+        "अपने स्कूल के लिए असली डेमो देखें।"
+      ],
+      "keywords": [
+        "school ERP demo",
+        "school management PHP",
+        "EduNova ERP"
+      ]
+    },
+    {
+      "key": "short-02",
+      "style": "precision-zoom",
+      "hook": "School admin to parent app",
+      "feature": "Native Android companion",
+      "shots": [
+        "android-admin",
+        "android-hindi",
+        "android-ptm"
+      ],
+      "points": [
+        "Native Flutter source kit",
+        "Hindi and dark UI",
+        "Role-based PTM workflows"
+      ],
+      "voice": [
+        "स्कूल एडमिन से पैरेंट तक, अलग रोल के लिए अलग अनुभव।",
+        "एंड्रॉइड कम्पैनियन का सोर्स और टेस्ट बिल्ड शामिल है।",
+        "प्रोडक्शन ऐप के लिए स्कूल की साइनिंग और कॉन्फ़िगरेशन ज़रूरी है।"
+      ],
+      "keywords": [
+        "school ERP Android app",
+        "Flutter ERP companion",
+        "EduNova ERP"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "key": "post-01",
+      "style": "editorial",
+      "hook": "School chal raha hai… ya registers?",
+      "feature": "Campus command center field guide",
+      "points": [
+        "Start with today at school",
+        "Find student records",
+        "Open fee collection",
+        "Check attendance by section",
+        "Review school reports"
+      ],
+      "shots": [
+        "dashboard",
+        "students",
+        "fees",
+        "attendance",
+        "reports"
+      ],
+      "keywords": [
+        "campus command center",
+        "school ERP",
+        "EduNova ERP",
+        "school management software",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "dashboard",
+        "dashboard",
+        "students",
+        "fees",
+        "attendance",
+        "reports",
+        "reports"
+      ],
+      "slide_notes": [
+        "Dashboard highlights the current session, attendance and collections.",
+        "Search and filter by admission details and class.",
+        "Select a student before reviewing and collecting fees.",
+        "Class and section controls are explicit.",
+        "Use module-specific reports instead of separate registers."
+      ]
+    },
+    {
+      "key": "post-02",
+      "style": "timeline",
+      "hook": "Admission season, without the chaos",
+      "feature": "Student admissions & records field guide",
+      "points": [
+        "Capture a new admission",
+        "Organize the student directory",
+        "Check imports before fitting them",
+        "Connect parent accounts",
+        "Keep class structure organized"
+      ],
+      "shots": [
+        "admissions",
+        "students",
+        "student-import",
+        "parents",
+        "academic"
+      ],
+      "keywords": [
+        "student admissions & records",
+        "school ERP",
+        "EduNova ERP",
+        "school management software",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "admissions",
+        "admissions",
+        "students",
+        "student-import",
+        "parents",
+        "academic",
+        "academic"
+      ],
+      "slide_notes": [
+        "Enter the admission and academic details in the dedicated form.",
+        "Filter by class, status and other admission fields.",
+        "Review Excel or CSV columns and duplicates before committing data.",
+        "Linked parent logins support their children’s portal.",
+        "Classes and sections support consistent student placement."
+      ]
+    },
+    {
+      "key": "post-03",
+      "style": "data",
+      "hook": "Absent today? Know before the last bell",
+      "feature": "Class attendance field guide",
+      "points": [
+        "Select the class and date",
+        "Review mark options",
+        "Inspect the month",
+        "Check overview",
+        "Review staff attendance separately"
+      ],
+      "shots": [
+        "attendance",
+        "attendance-register",
+        "dashboard",
+        "staff"
+      ],
+      "keywords": [
+        "class attendance",
+        "school ERP",
+        "EduNova ERP",
+        "school management software",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "attendance",
+        "attendance",
+        "attendance",
+        "attendance-register",
+        "dashboard",
+        "staff",
+        "staff"
+      ],
+      "slide_notes": [
+        "The calendar informs attendance; holidays are identified.",
+        "Present, absent, late, half day and leave are distinct.",
+        "The monthly register gives a day-by-day view.",
+        "The current day’s attendance summary belongs on the dashboard.",
+        "Staff records are separate from student records."
+      ]
+    },
+    {
+      "key": "post-04",
+      "style": "technical",
+      "hook": "Fee register se receipt tak",
+      "feature": "Fee collection and receipts field guide",
+      "points": [
+        "Choose the student",
+        "Review remaining fee dues",
+        "Find the issued receipt",
+        "Review collections",
+        "Keep parent access scoped"
+      ],
+      "shots": [
+        "fees",
+        "fee-dues",
+        "fee-receipts",
+        "fee-report",
+        "parents"
+      ],
+      "keywords": [
+        "fee collection and receipts",
+        "school ERP",
+        "EduNova ERP",
+        "school management software",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "fees",
+        "fees",
+        "fee-dues",
+        "fee-receipts",
+        "fee-report",
+        "parents",
+        "parents"
+      ],
+      "slide_notes": [
+        "The collection page starts from a student search.",
+        "The dues view supports class and date filters.",
+        "Receipt numbers and collection entries are listed.",
+        "Reports show totals, filters and payment breakdowns.",
+        "Parent accounts tie to their linked children."
+      ]
+    },
+    {
+      "key": "post-05",
+      "style": "myth",
+      "hook": "Report card day should not be panic day",
+      "feature": "Exams and report cards field guide",
+      "points": [
+        "Plan the exam",
+        "Configure academic structure",
+        "Review the result table",
+        "Review school certificates",
+        "See term schedule context"
+      ],
+      "shots": [
+        "exam",
+        "academic",
+        "results",
+        "certificates",
+        "calendar"
+      ],
+      "keywords": [
+        "exams and report cards",
+        "school ERP",
+        "EduNova ERP",
+        "school management software",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "exam",
+        "exam",
+        "academic",
+        "results",
+        "certificates",
+        "calendar",
+        "calendar"
+      ],
+      "slide_notes": [
+        "Exam records show the examination name and result workflow.",
+        "Class/section and subject assignment support exam setup.",
+        "Published results show marks and overall figures.",
+        "Certificates and TC use a separate workflow.",
+        "Events and holidays can be checked beside the academic plan."
+      ]
+    },
+    {
+      "key": "post-06",
+      "style": "blueprint",
+      "hook": "Every class. One timetable.",
+      "feature": "Academics and timetable field guide",
+      "points": [
+        "Start with classes",
+        "Check the weekly timetable",
+        "Manage assigned work",
+        "Track dates",
+        "Review classroom attendance"
+      ],
+      "shots": [
+        "academic",
+        "timetable",
+        "homework",
+        "calendar",
+        "attendance"
+      ],
+      "keywords": [
+        "academics and timetable",
+        "school ERP",
+        "EduNova ERP",
+        "school management software",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "academic",
+        "academic",
+        "timetable",
+        "homework",
+        "calendar",
+        "attendance",
+        "attendance"
+      ],
+      "slide_notes": [
+        "Create the academic structure in classes and sections.",
+        "Review subject and period assignments.",
+        "Homework has its own class and subject records.",
+        "Calendar provides the school schedule.",
+        "Attendance is recorded by the selected class and section."
+      ]
+    },
+    {
+      "key": "post-07",
+      "style": "people",
+      "hook": "Parents need answers, not another phone call",
+      "feature": "Connected parent experience field guide",
+      "points": [
+        "Connect the parent account",
+        "See the student view",
+        "Review mobile interface in Hindi",
+        "Plan an eligible PTM",
+        "Review classroom attendance"
+      ],
+      "shots": [
+        "parents",
+        "android-student",
+        "android-hindi",
+        "android-ptm",
+        "android-attendance"
+      ],
+      "keywords": [
+        "connected parent experience",
+        "school ERP",
+        "EduNova ERP",
+        "school management software",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "parents",
+        "parents",
+        "android-student",
+        "android-hindi",
+        "android-ptm",
+        "android-attendance",
+        "android-attendance"
+      ],
+      "slide_notes": [
+        "A parent login is linked to the permitted student records.",
+        "Actual Android evaluation screen; fictional demo records.",
+        "The native app offers Hindi and a dark presentation.",
+        "The review screen shows available meeting slots and cancellation.",
+        "Teacher-facing attendance works within class permission scope."
+      ]
+    },
+    {
+      "key": "post-08",
+      "style": "showcase",
+      "hook": "The school app is native, not a WebView",
+      "feature": "Android companion source kit field guide",
+      "points": [
+        "Native Flutter source comes with ERP",
+        "Class attendance for permitted roles",
+        "Publish assigned homework",
+        "Review Hindi and dark UI",
+        "Evaluation vs production"
+      ],
+      "shots": [
+        "android-admin",
+        "android-attendance",
+        "android-homework",
+        "android-hindi",
+        "android-ptm"
+      ],
+      "keywords": [
+        "android companion source kit",
+        "school ERP",
+        "EduNova ERP",
+        "school management software",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "android-admin",
+        "android-admin",
+        "android-attendance",
+        "android-homework",
+        "android-hindi",
+        "android-ptm",
+        "android-ptm"
+      ],
+      "slide_notes": [
+        "The admin review screen is native, not a webview.",
+        "Student records shown here are explicitly fictional review data.",
+        "Teacher workflows are scoped by assigned class and subject.",
+        "Core navigation includes Hindi and dark mode.",
+        "APK/AAB are test-signed; school production signing and Firebase setup are separate."
+      ]
+    },
+    {
+      "key": "post-09",
+      "style": "campaign",
+      "hook": "Payroll day, minus the spreadsheet chase",
+      "feature": "Staff and payroll field guide",
+      "points": [
+        "Browse the staff directory",
+        "Review monthly payroll",
+        "Use permission roles",
+        "Check the dashboard",
+        "Review payroll and reports"
+      ],
+      "shots": [
+        "staff",
+        "payroll",
+        "roles",
+        "dashboard",
+        "reports"
+      ],
+      "keywords": [
+        "staff and payroll",
+        "school ERP",
+        "EduNova ERP",
+        "school management software",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "staff",
+        "staff",
+        "payroll",
+        "roles",
+        "dashboard",
+        "reports",
+        "reports"
+      ],
+      "slide_notes": [
+        "Staff entries include department and designation records.",
+        "Payroll lists month status and salary totals.",
+        "Staff access must follow assigned responsibilities.",
+        "The dashboard provides quick links for school operations.",
+        "School reports complement the payroll module."
+      ]
+    },
+    {
+      "key": "post-10",
+      "style": "tour",
+      "hook": "Books, returns, fines: track the library",
+      "feature": "Library management field guide",
+      "points": [
+        "Browse the book catalog",
+        "Review issue/return workflow",
+        "Identify the student",
+        "Review relevant notices",
+        "Inspect reports"
+      ],
+      "shots": [
+        "library",
+        "students",
+        "notices",
+        "reports"
+      ],
+      "keywords": [
+        "library management",
+        "school ERP",
+        "EduNova ERP",
+        "school management software",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "library",
+        "library",
+        "library",
+        "students",
+        "notices",
+        "reports",
+        "reports"
+      ],
+      "slide_notes": [
+        "The library screen includes catalog and stock counts.",
+        "Issue and return records have their own controls.",
+        "Find the correct student instead of mixing borrowed-book records.",
+        "School notices are managed separately.",
+        "Use reports alongside the library’s own history."
+      ]
+    },
+    {
+      "key": "post-11",
+      "style": "decision",
+      "hook": "Route, stop, fee — one school system",
+      "feature": "School transport field guide",
+      "points": [
+        "Review vehicles and routes",
+        "Check student assignments",
+        "Review transport-related dues",
+        "Use route lists",
+        "Check the school calendar"
+      ],
+      "shots": [
+        "transport",
+        "students",
+        "fee-dues",
+        "reports",
+        "calendar"
+      ],
+      "keywords": [
+        "school transport",
+        "school ERP",
+        "EduNova ERP",
+        "school management software",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "transport",
+        "transport",
+        "students",
+        "fee-dues",
+        "reports",
+        "calendar",
+        "calendar"
+      ],
+      "slide_notes": [
+        "The route/stop interface keeps vehicle information organized.",
+        "Student records support transport details.",
+        "Dues can include configured transport charges.",
+        "School reports include the transport list.",
+        "Trips follow the school’s schedule and holidays."
+      ]
+    },
+    {
+      "key": "post-12",
+      "style": "tips",
+      "hook": "Beds and stock should not be guesswork",
+      "feature": "Hostel and inventory field guide",
+      "points": [
+        "View hostel room records",
+        "Review room fees",
+        "Inspect stock position",
+        "Review issue records",
+        "Use administrative reports"
+      ],
+      "shots": [
+        "hostel",
+        "inventory",
+        "reports"
+      ],
+      "keywords": [
+        "hostel and inventory",
+        "school ERP",
+        "EduNova ERP",
+        "school management software",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "hostel",
+        "hostel",
+        "hostel",
+        "inventory",
+        "inventory",
+        "reports",
+        "reports"
+      ],
+      "slide_notes": [
+        "Allocation and room status are visible in the hostel module.",
+        "Use configured room rates in the school workflow.",
+        "The inventory screen shows stock and units.",
+        "Item movements are separated from student data.",
+        "Use the school’s reports for routine review."
+      ]
+    },
+    {
+      "key": "post-13",
+      "style": "calm",
+      "hook": "One notice. The right school audience.",
+      "feature": "Notice board and calendar field guide",
+      "points": [
+        "Publish school notices",
+        "Review school calendar",
+        "Review actual mobile notice inbox",
+        "School public website",
+        "Check your role"
+      ],
+      "shots": [
+        "notices",
+        "calendar",
+        "android-student",
+        "website",
+        "roles"
+      ],
+      "keywords": [
+        "notice board and calendar",
+        "school ERP",
+        "EduNova ERP",
+        "school management software",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "notices",
+        "notices",
+        "calendar",
+        "android-student",
+        "website",
+        "roles",
+        "roles"
+      ],
+      "slide_notes": [
+        "The notice board lists audience and date.",
+        "Events and holidays have dedicated calendar entries.",
+        "The student review dashboard includes notice counts.",
+        "Public notices can be shown on the configured website.",
+        "Notice management depends on school permissions."
+      ]
+    },
+    {
+      "key": "post-14",
+      "style": "brand",
+      "hook": "Your own school website, inside the ERP",
+      "feature": "Website and online admissions field guide",
+      "points": [
+        "Start from the school website",
+        "Open online admission",
+        "Review staff admission workflow",
+        "Find the student directory",
+        "Review dashboard"
+      ],
+      "shots": [
+        "website",
+        "admission-form",
+        "admissions",
+        "students",
+        "dashboard"
+      ],
+      "keywords": [
+        "website and online admissions",
+        "school ERP",
+        "EduNova ERP",
+        "school management software",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "website",
+        "website",
+        "admission-form",
+        "admissions",
+        "students",
+        "dashboard",
+        "dashboard"
+      ],
+      "slide_notes": [
+        "Real public school website from the isolated demo.",
+        "Families see the actual admission application form.",
+        "Staff use the ERP’s internal admission form.",
+        "Records can be searched after admission.",
+        "The school team can manage operational records in the ERP."
+      ]
+    },
+    {
+      "key": "post-15",
+      "style": "checklist",
+      "hook": "Who sees which school data?",
+      "feature": "Roles and management reports field guide",
+      "points": [
+        "Review role permission matrix",
+        "Check administrative records",
+        "Review school figures",
+        "Inspect student records carefully",
+        "Separate the parent view"
+      ],
+      "shots": [
+        "roles",
+        "reports",
+        "dashboard",
+        "students",
+        "parents"
+      ],
+      "keywords": [
+        "roles and management reports",
+        "school ERP",
+        "EduNova ERP",
+        "school management software",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "roles",
+        "roles",
+        "reports",
+        "dashboard",
+        "students",
+        "parents",
+        "parents"
+      ],
+      "slide_notes": [
+        "The matrix distinguishes access by role.",
+        "Report access should match the staff role.",
+        "The administration dashboard aggregates school information.",
+        "Access to student records must be limited to authorized staff.",
+        "Parent accounts are tied to their children."
+      ]
+    },
+    {
+      "key": "post-16",
+      "style": "faq",
+      "hook": "Make the school yours, not someone else’s",
+      "feature": "Self-hosted installer and ownership field guide",
+      "points": [
+        "Check PHP requirements",
+        "Connect an empty database",
+        "Set up the school",
+        "Activate purchased licence",
+        "Open the installed dashboard"
+      ],
+      "shots": [
+        "install-requirements",
+        "install-database",
+        "install-school",
+        "install-license",
+        "install-first-dashboard"
+      ],
+      "keywords": [
+        "self-hosted installer and ownership",
+        "school ERP",
+        "EduNova ERP",
+        "school management software",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "install-requirements",
+        "install-requirements",
+        "install-database",
+        "install-school",
+        "install-license",
+        "install-first-dashboard",
+        "install-first-dashboard"
+      ],
+      "slide_notes": [
+        "Actual installer checks PHP and database extensions.",
+        "Use the credentials created in your own hosting control panel.",
+        "Specify school details, academic session and admin.",
+        "Local-only skip is for testing; live deployment requires the purchased licence.",
+        "Finish setup and log in; configure your own school."
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "key": "story-01",
+      "style": "urgent-story",
+      "hook": "Know today’s school status",
+      "feature": "Campus dashboard",
+      "shots": [
+        "dashboard",
+        "attendance"
+      ],
+      "points": [
+        "Today at school",
+        "Open the attendance module"
+      ],
+      "voice": [
+        "स्कूल के आज के काम डैशबोर्ड पर देखें।",
+        "एडुनोवा का डेमो खोलिए।"
+      ],
+      "keywords": [
+        "school dashboard",
+        "EduNova ERP"
+      ]
+    },
+    {
+      "key": "story-02",
+      "style": "technical-story",
+      "hook": "Your school, mobile-ready",
+      "feature": "Android evaluation kit",
+      "shots": [
+        "android-student",
+        "android-ptm"
+      ],
+      "points": [
+        "Native student experience",
+        "Explore role-scoped PTM"
+      ],
+      "voice": [
+        "स्टूडेंट और पैरेंट के लिए नेटिव एंड्रॉइड अनुभव देखिए।",
+        "टेस्ट बिल्ड और फ्लटर सोर्स उपलब्ध हैं।"
+      ],
+      "keywords": [
+        "school Android app",
+        "EduNova ERP"
+      ]
+    }
+  ],
+  "long": [
+    {
+      "key": "video",
+      "title": "EduNova ERP v10.1.0 Full School ERP Demo | Admissions, Fees, Attendance & Exams",
+      "description": "Complete native browser walkthrough of the released EduNova ERP v10.1.0 in an isolated school demo: admissions, student records, attendance, fees, exams, operations, roles, website. The included Android Flutter companion is a separate evaluation kit; production signing and background push setup are school-specific. No live providers or real pupil records are used.",
+      "keywords": [
+        "EduNova ERP",
+        "school ERP PHP",
+        "school management software",
+        "school attendance fees exam software",
+        "GetXTRA"
+      ],
+      "chapters": [
+        [
+          "dashboard",
+          "Today at school",
+          "एडुनोवा ई आर पी दस दशमलव एक दशमलव शून्य का असली लोकल डेमो। यहाँ डैशबोर्ड पर स्कूल के आज के काम और आंकड़े देखिए।"
+        ],
+        [
+          "students",
+          "Student directory",
+          "विद्यार्थियों की सूची, कक्षा और रिकॉर्ड खोजने के विकल्प यहाँ हैं।"
+        ],
+        [
+          "admissions",
+          "New admission",
+          "नए प्रवेश में व्यक्तिगत, शैक्षणिक और परिवार की जानकारी दर्ज करने के विकल्प हैं।"
+        ],
+        [
+          "student-import",
+          "Import review",
+          "एक्सेल या सी एस वी से रिकॉर्ड आयात करने से पहले फाइल की जाँच करें।"
+        ],
+        [
+          "parents",
+          "Parent accounts",
+          "पैरेंट खाते छात्र रिकॉर्ड के साथ जुड़े रहते हैं।"
+        ],
+        [
+          "academic",
+          "Classes and sections",
+          "क्लास, सेक्शन और स्कूल की शैक्षणिक संरचना यहाँ सेट की जाती है।"
+        ],
+        [
+          "attendance",
+          "Mark attendance",
+          "कक्षा और सेक्शन की उपस्थिति मार्क करने का वास्तविक पृष्ठ देखिए।"
+        ],
+        [
+          "attendance-register",
+          "Attendance register",
+          "मंथली रजिस्टर से पिछले दिनों की उपस्थिति की समीक्षा करें।"
+        ],
+        [
+          "fees",
+          "Fee collection",
+          "छात्र चुनकर शुल्क और रसीद की प्रक्रिया शुरू करें।"
+        ],
+        [
+          "fee-dues",
+          "Outstanding dues",
+          "बाकी शुल्क की सूची और फ़िल्टर देखकर फॉलो अप की योजना बनाएं।"
+        ],
+        [
+          "fee-receipts",
+          "Fee receipts",
+          "कलेक्शन के बाद रसीदें यहाँ व्यवस्थित रहती हैं।"
+        ],
+        [
+          "fee-report",
+          "Fee reports",
+          "समय अवधि और श्रेणी के हिसाब से शुल्क कलेक्शन की रिपोर्ट देखें।"
+        ],
+        [
+          "timetable",
+          "Weekly timetable",
+          "कक्षा का सप्ताहिक टाइमटेबल और पीरियड की जानकारी।"
+        ],
+        [
+          "homework",
+          "Homework",
+          "क्लास और विषय के हिसाब से होमवर्क के रिकॉर्ड देखें।"
+        ],
+        [
+          "exam",
+          "Exam configuration",
+          "परीक्षा और अंक के घटक स्कूल के रिज़ल्ट सिस्टम के हिसाब से सेट होते हैं।"
+        ],
+        [
+          "results",
+          "Results and report cards",
+          "प्रकाशित परिणाम और रिपोर्ट कार्ड के विकल्प देखिए।"
+        ],
+        [
+          "idcards",
+          "Student ID cards",
+          "विद्यार्थी आई डी कार्ड के प्रिंट लेआउट का मॉड्यूल।"
+        ],
+        [
+          "certificates",
+          "School certificates",
+          "स्कूल सर्टिफिकेट और ट्रांसफर सर्टिफिकेट का रिकॉर्ड।"
+        ],
+        [
+          "staff",
+          "Staff directory",
+          "स्टाफ की जानकारी और भूमिका के साथ डायरेक्टरी तैयार होती है।"
+        ],
+        [
+          "payroll",
+          "Payroll",
+          "सैलरी सेटअप और महीने के पेरोल रिकॉर्ड की समीक्षा करें।"
+        ],
+        [
+          "library",
+          "Library",
+          "किताब, कॉपी, इश्यू और रिटर्न के विकल्प।"
+        ],
+        [
+          "transport",
+          "Transport",
+          "वाहन, रूट, स्टॉप और ट्रांसपोर्ट रिकॉर्ड।"
+        ],
+        [
+          "hostel",
+          "Hostel",
+          "कमरे, बेड और आवंटन का मॉड्यूल।"
+        ],
+        [
+          "inventory",
+          "Inventory",
+          "स्कूल के स्टॉक और जारी वस्तुओं की जानकारी।"
+        ],
+        [
+          "notices",
+          "School notices",
+          "स्कूल नोटिस बोर्ड और चुने हुए दर्शकों के लिए रिकॉर्ड।"
+        ],
+        [
+          "calendar",
+          "School calendar",
+          "स्कूल इवेंट और छुट्टियों का कैलेंडर।"
+        ],
+        [
+          "reports",
+          "School reports",
+          "अलग-अलग प्रशासनिक रिपोर्ट्स एक जगह मिलती हैं।"
+        ],
+        [
+          "roles",
+          "Roles and permissions",
+          "रोल के अनुसार परमिशन सेट करें। हर उपयोगकर्ता का डेटा एक्सेस उसकी भूमिका से तय होता है।"
+        ],
+        [
+          "website",
+          "School website",
+          "ये स्कूल की वास्तविक डेमो वेबसाइट है। नाम और सामग्री स्कूल की सेटिंग से आती है।"
+        ],
+        [
+          "admission-form",
+          "Online admissions",
+          "ऑनलाइन एडमिशन आवेदन का वास्तविक फॉर्म।"
+        ]
+      ]
+    },
+    {
+      "key": "video-02",
+      "title": "EduNova ERP v10.1.0 Installation Tutorial | Real PHP + MariaDB Setup & First Login",
+      "description": "Actual fresh local installation of the released EduNova ERP v10.1.0 buyer package, PHP 8.4 and MariaDB 11.8.9. Requirements, database, school, licence and first login. Production uses your purchased licence and hosting configuration. Local test skip demonstrated; no activation request sent.",
+      "keywords": [
+        "EduNova ERP installation",
+        "school ERP PHP install",
+        "cPanel school management",
+        "MariaDB school ERP",
+        "GetXTRA"
+      ],
+      "chapters": [
+        [
+          "install-requirements",
+          "PHP and requirements",
+          "डाउनलोड में शामिल असली ई आर पी ज़िप को अपने होस्टिंग फोल्डर में निकालें। इंस्टॉलर पी एच पी और एक्सटेंशन जाँचता है।"
+        ],
+        [
+          "install-database",
+          "Database connection",
+          "सी पैनल में एक खाली माय एस क्यू एल या मारिया डी बी डेटाबेस और यूज़र बनाएं। लोकल टेस्ट के कनेक्शन का असली फॉर्म यहाँ है।"
+        ],
+        [
+          "install-school",
+          "School and admin",
+          "स्कूल का नाम, शैक्षणिक सत्र, बोर्ड, क्लास सेक्शन और एडमिन की जानकारी भरें। टेस्ट के लिए डेमो डेटा चुन सकते हैं।"
+        ],
+        [
+          "install-license",
+          "Licence activation",
+          "खरीद के समय मिली लाइसेंस की को लाइव डोमेन पर एक्टिवेट करें। केवल लोकल टेस्ट कॉपी में स्किप का विकल्प होता है।"
+        ],
+        [
+          "install-done",
+          "Installation complete",
+          "इंस्टॉलेशन पूरा हुआ। लाइव होस्टिंग पर इंस्टॉलर हटाएं और गाइड के मुताबिक क्रॉन जॉब सेट करें।"
+        ],
+        [
+          "install-login",
+          "First login",
+          "अपने बनाए हुए एडमिन लॉगिन से साइन इन करें। डेमो के रिकॉर्ड और लॉगिन सिर्फ टेस्ट के लिए हैं।"
+        ],
+        [
+          "install-first-dashboard",
+          "First dashboard",
+          "अब डैशबोर्ड खुल गया है। स्कूल प्रोफाइल, लोगो और बाकी सेटिंग्स अपनी संस्था के अनुसार भरें।"
+        ]
+      ]
+    }
+  ],
+  "pack": {
+    "version": 1,
+    "folder": "school-erp",
+    "items": [
+      {
+        "no": 1,
+        "key": "video",
+        "kind": "video",
+        "feature": "Actual native feature recording"
+      },
+      {
+        "no": 2,
+        "key": "short-01",
+        "kind": "short",
+        "feature": "A complete school-day tour"
+      },
+      {
+        "no": 3,
+        "key": "short-02",
+        "kind": "short",
+        "feature": "Native Android companion"
+      },
+      {
+        "no": 4,
+        "key": "reel-01",
+        "kind": "reel",
+        "feature": "Campus command center"
+      },
+      {
+        "no": 5,
+        "key": "reel-02",
+        "kind": "reel",
+        "feature": "Student admissions & records"
+      },
+      {
+        "no": 6,
+        "key": "reel-03",
+        "kind": "reel",
+        "feature": "Class attendance"
+      },
+      {
+        "no": 7,
+        "key": "reel-04",
+        "kind": "reel",
+        "feature": "Fee collection and receipts"
+      },
+      {
+        "no": 8,
+        "key": "reel-05",
+        "kind": "reel",
+        "feature": "Exams and report cards"
+      },
+      {
+        "no": 9,
+        "key": "reel-06",
+        "kind": "reel",
+        "feature": "Academics and timetable"
+      },
+      {
+        "no": 10,
+        "key": "reel-07",
+        "kind": "reel",
+        "feature": "Connected parent experience"
+      },
+      {
+        "no": 11,
+        "key": "reel-08",
+        "kind": "reel",
+        "feature": "Android companion source kit"
+      },
+      {
+        "no": 12,
+        "key": "post-01",
+        "kind": "post",
+        "feature": "Campus command center field guide"
+      },
+      {
+        "no": 13,
+        "key": "post-02",
+        "kind": "post",
+        "feature": "Student admissions & records field guide"
+      },
+      {
+        "no": 14,
+        "key": "post-03",
+        "kind": "post",
+        "feature": "Class attendance field guide"
+      },
+      {
+        "no": 15,
+        "key": "post-04",
+        "kind": "post",
+        "feature": "Fee collection and receipts field guide"
+      },
+      {
+        "no": 16,
+        "key": "post-05",
+        "kind": "post",
+        "feature": "Exams and report cards field guide"
+      },
+      {
+        "no": 17,
+        "key": "post-06",
+        "kind": "post",
+        "feature": "Academics and timetable field guide"
+      },
+      {
+        "no": 18,
+        "key": "post-07",
+        "kind": "post",
+        "feature": "Connected parent experience field guide"
+      },
+      {
+        "no": 19,
+        "key": "post-08",
+        "kind": "post",
+        "feature": "Android companion source kit field guide"
+      },
+      {
+        "no": 20,
+        "key": "video-02",
+        "kind": "video",
+        "feature": "Fresh actual installation recording"
+      },
+      {
+        "no": 21,
+        "key": "reel-09",
+        "kind": "reel",
+        "feature": "Staff and payroll"
+      },
+      {
+        "no": 22,
+        "key": "reel-10",
+        "kind": "reel",
+        "feature": "Library management"
+      },
+      {
+        "no": 23,
+        "key": "reel-11",
+        "kind": "reel",
+        "feature": "School transport"
+      },
+      {
+        "no": 24,
+        "key": "reel-12",
+        "kind": "reel",
+        "feature": "Hostel and inventory"
+      },
+      {
+        "no": 25,
+        "key": "reel-13",
+        "kind": "reel",
+        "feature": "Notice board and calendar"
+      },
+      {
+        "no": 26,
+        "key": "reel-14",
+        "kind": "reel",
+        "feature": "Website and online admissions"
+      },
+      {
+        "no": 27,
+        "key": "reel-15",
+        "kind": "reel",
+        "feature": "Roles and management reports"
+      },
+      {
+        "no": 28,
+        "key": "reel-16",
+        "kind": "reel",
+        "feature": "Self-hosted installer and ownership"
+      },
+      {
+        "no": 29,
+        "key": "post-09",
+        "kind": "post",
+        "feature": "Staff and payroll field guide"
+      },
+      {
+        "no": 30,
+        "key": "post-10",
+        "kind": "post",
+        "feature": "Library management field guide"
+      },
+      {
+        "no": 31,
+        "key": "post-11",
+        "kind": "post",
+        "feature": "School transport field guide"
+      },
+      {
+        "no": 32,
+        "key": "post-12",
+        "kind": "post",
+        "feature": "Hostel and inventory field guide"
+      },
+      {
+        "no": 33,
+        "key": "post-13",
+        "kind": "post",
+        "feature": "Notice board and calendar field guide"
+      },
+      {
+        "no": 34,
+        "key": "post-14",
+        "kind": "post",
+        "feature": "Website and online admissions field guide"
+      },
+      {
+        "no": 35,
+        "key": "post-15",
+        "kind": "post",
+        "feature": "Roles and management reports field guide"
+      },
+      {
+        "no": 36,
+        "key": "post-16",
+        "kind": "post",
+        "feature": "Self-hosted installer and ownership field guide"
+      },
+      {
+        "no": 37,
+        "key": "story-01",
+        "kind": "story",
+        "feature": "Campus dashboard"
+      },
+      {
+        "no": 38,
+        "key": "story-02",
+        "kind": "story",
+        "feature": "Android evaluation kit"
+      }
+    ]
+  }
+}
