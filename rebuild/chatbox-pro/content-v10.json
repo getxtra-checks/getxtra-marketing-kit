@@ -1,0 +1,1386 @@
+{
+  "brand": "ChatBox Pro",
+  "by": "GetXTRA",
+  "version": "10.0.0",
+  "folder": "chatbox",
+  "palette": {
+    "dark": "#071c19",
+    "surface": "#10352b",
+    "mint": "#5ff2bf",
+    "accent": "#f6b84f",
+    "white": "#f3f8f4"
+  },
+  "voice": "hi-IN-MadhurNeural",
+  "source": {
+    "repo": "Newfresh0001/0001",
+    "artifact_id": 18343286729,
+    "buyer_sha256": "ea5164996afa5082c08181cf8ed3afe7defeee2b6138440f260177033554699e",
+    "source_sha256": "b03c1cd9de0b9c11ded5cb1a7ab775fe1b10337dd3e59fc00ca4aa80c380f7d0"
+  },
+  "disclosure": {
+    "visible": "AI-ASSISTED / REAL PRODUCT UI",
+    "caption": "AI-generated narration and AI-assisted editing; actual software screenshots and illustrative demo data.",
+    "official_required": true,
+    "auto_publishing_requires_verified_supported_fields": true
+  },
+  "reels": [
+    {
+      "key": "reel-01",
+      "style": "cinematic-urgency",
+      "hook": "Customer aapka tha… order kisi aur ko?",
+      "feature": "Customer aapka tha, lekin late reply?",
+      "shots": [
+        "inbox",
+        "contacts",
+        "workspace-dashboard",
+        "mobile-public"
+      ],
+      "points": [
+        "Inbox mein customer conversations dekhein.",
+        "Contacts ek jagah organise karein.",
+        "Dashboard aur mobile experience dekhein."
+      ],
+      "voice": [
+        "कस्टमर आपका था, लेकिन लेट रिप्लाई की वजह से ऑर्डर किसी और को मिल गया। कब तक?",
+        "अब हर कन्वर्सेशन, एक पावरफुल इनबॉक्स में।",
+        "सारे कॉन्टैक्ट्स, एक ही जगह मैनेज करें।",
+        "डैशबोर्ड और मोबाइल पर अपना वर्कस्पेस देखें।"
+      ],
+      "keywords": [
+        "whatsapp crm",
+        "shared inbox",
+        "chatbox pro"
+      ],
+      "notes": "Approved V3 reference asset; use exact approved reel before replacing."
+    },
+    {
+      "key": "reel-02",
+      "style": "technical-blueprint",
+      "hook": "Hosting par WhatsApp SaaS?",
+      "feature": "Developers: install se workspace tak",
+      "shots": [
+        "install-requirements",
+        "node-setup",
+        "cron-setup",
+        "cpanel-setup"
+      ],
+      "points": [
+        "PHP 8.1+, MySQL 8, Node 22/24 LTS",
+        "Check requirements and configure Node",
+        "Cron or PM2 — never both"
+      ],
+      "voice": [
+        "डेवलपर हैं? होस्टिंग पर व्हाट्सऐप सी आर एम लगाना चाहते हैं?",
+        "रिक्वायरमेंट्स में पी एच पी, माय एस क्यू एल आठ और नोड जे एस जाँचिए।",
+        "नोड सेटअप और क्रॉन गाइड देखें। सी पैनल में एक क्रॉन लाइन या वी पी एस पर पी एम टू।"
+      ],
+      "keywords": [
+        "php whatsapp crm",
+        "mysql 8",
+        "node js saas"
+      ],
+      "notes": "AI-assisted; genuine product UI; synthetic demo data; no external actions."
+    },
+    {
+      "key": "reel-03",
+      "style": "day-in-the-life",
+      "hook": "Dukaan khuli, inbox already busy?",
+      "feature": "Ek shop team ka morning routine",
+      "shots": [
+        "workspace-dashboard",
+        "inbox",
+        "pipeline"
+      ],
+      "points": [
+        "Start with your dashboard",
+        "Review assigned conversations",
+        "Track leads in the pipeline"
+      ],
+      "voice": [
+        "सुबह दुकान खुली और इनबॉक्स में नए सवाल। पहले डैशबोर्ड देखिए।",
+        "टीम अपने कन्वर्सेशन इनबॉक्स में सँभाल सकती है।",
+        "लीड पाइपलाइन में स्टेज देखकर अगला कदम तय कीजिए।"
+      ],
+      "keywords": [
+        "whatsapp business inbox",
+        "team workflow",
+        "lead management"
+      ],
+      "notes": "AI-assisted; genuine product UI; synthetic demo data; no external actions."
+    },
+    {
+      "key": "reel-04",
+      "style": "myth-reveal",
+      "hook": "Bot matlab human reply band?",
+      "feature": "Automation aur human handover",
+      "shots": [
+        "welcome",
+        "keywords",
+        "inbox"
+      ],
+      "points": [
+        "Welcome and keyword rules",
+        "Preview the reply configuration",
+        "Use shared inbox for human follow-up"
+      ],
+      "voice": [
+        "क्या बॉट लगाने से इंसान का जवाब बंद हो जाता है? नहीं।",
+        "वेलकम और कीवर्ड रिप्लाई अपनी ज़रूरत के हिसाब से सेट करें।",
+        "जहाँ इंसान की ज़रूरत हो, टीम इनबॉक्स से बातचीत सँभाले।"
+      ],
+      "keywords": [
+        "whatsapp automation",
+        "keyword replies",
+        "human handover"
+      ],
+      "notes": "AI-assisted; genuine product UI; synthetic demo data; no external actions."
+    },
+    {
+      "key": "reel-05",
+      "style": "modular-mosaic",
+      "hook": "WhatsApp CRM mein kya-kya?",
+      "feature": "Three business modules",
+      "shots": [
+        "catalog",
+        "orders",
+        "appointments"
+      ],
+      "points": [
+        "Product catalogue",
+        "Orders workspace",
+        "Appointment calendar"
+      ],
+      "voice": [
+        "सिर्फ चैट नहीं। अपना प्रोडक्ट कैटलॉग, ऑर्डर और अपॉइंटमेंट भी देखिए।",
+        "यह वास्तविक कैटलॉग स्क्रीन है।",
+        "ऑर्डर और अपॉइंटमेंट एक वर्कस्पेस में देखने के लिए मॉड्यूल खोलिए।"
+      ],
+      "keywords": [
+        "product catalogue",
+        "order crm",
+        "appointment booking"
+      ],
+      "notes": "AI-assisted; genuine product UI; synthetic demo data; no external actions."
+    },
+    {
+      "key": "reel-06",
+      "style": "brand-reveal",
+      "hook": "ChatBox Pro v10.0.0",
+      "feature": "A refreshed brand, actual UI",
+      "shots": [
+        "public-home",
+        "workspace-dashboard",
+        "mobile-public"
+      ],
+      "points": [
+        "ChatBox Pro, By GetXTRA",
+        "Canonical product identity and familiar UI",
+        "System light/dark preference"
+      ],
+      "voice": [
+        "अब पहचान है चैटबॉक्स प्रो, बाय गेट एक्स्ट्रा।",
+        "दस दशमलव शून्य दशमलव शून्य की असली प्रोडक्ट स्क्रीन देखें।",
+        "डेस्कटॉप और मोबाइल, दोनों पर वर्कस्पेस का अनुभव देखिए।"
+      ],
+      "keywords": [
+        "chatbox pro v10",
+        "getxtra",
+        "whatsapp crm"
+      ],
+      "notes": "AI-assisted; genuine product UI; synthetic demo data; no external actions."
+    },
+    {
+      "key": "reel-07",
+      "style": "analytics-lens",
+      "hook": "Business ka haal guess mat karo",
+      "feature": "Dashboard data explained",
+      "shots": [
+        "workspace-dashboard",
+        "analytics",
+        "contacts"
+      ],
+      "points": [
+        "14-day activity chart",
+        "Inspect analytics modules",
+        "Review contact data"
+      ],
+      "voice": [
+        "बिज़नेस का हाल अंदाज़े से तय न करें। डैशबोर्ड में चौदह दिन की एक्टिविटी देखें।",
+        "एनालिटिक्स में अपने वर्कस्पेस का डेटा देखिए।",
+        "कॉन्टैक्ट रिकॉर्ड से बातचीत को व्यवस्थित रखिए।"
+      ],
+      "keywords": [
+        "crm analytics",
+        "whatsapp dashboard",
+        "contact insights"
+      ],
+      "notes": "AI-assisted; genuine product UI; synthetic demo data; no external actions."
+    },
+    {
+      "key": "reel-08",
+      "style": "people-first",
+      "hook": "Customer ko wait mat karvao",
+      "feature": "Human support and teamwork",
+      "shots": [
+        "inbox",
+        "team",
+        "guide"
+      ],
+      "points": [
+        "Shared conversations",
+        "Team roles and access",
+        "Step-by-step guide"
+      ],
+      "voice": [
+        "हर ग्राहक को इंसान जैसा अनुभव चाहिए।",
+        "चैटबॉक्स प्रो में साझा इनबॉक्स और टीम रोल हैं।",
+        "गाइड में अपने वर्कस्पेस की सुविधाएँ समझिए, फिर अपनी टीम के हिसाब से सेट करें।"
+      ],
+      "keywords": [
+        "customer support crm",
+        "team inbox",
+        "customer experience"
+      ],
+      "notes": "AI-assisted; genuine product UI; synthetic demo data; no external actions."
+    },
+    {
+      "key": "reel-09",
+      "style": "before-after",
+      "hook": "Festival campaign, contact list ready?",
+      "feature": "Audience selection before broadcast",
+      "shots": [
+        "contacts",
+        "segments",
+        "broadcast"
+      ],
+      "points": [
+        "Group and review contacts",
+        "Build a relevant saved segment",
+        "Prepare broadcast with audience preview"
+      ],
+      "voice": [
+        "फेस्टिवल कैंपेन से पहले हर कॉन्टैक्ट को एक जैसा मैसेज मत भेजिए।",
+        "सेगमेंट में सही समूह चुनिए।",
+        "ब्रॉडकास्ट में ऑडियंस प्रीव्यू देखिए। केवल अनुमति वाले कॉन्टैक्ट्स को भेजें।"
+      ],
+      "keywords": [
+        "whatsapp broadcast",
+        "audience segmentation",
+        "permission marketing"
+      ],
+      "notes": "AI-assisted; genuine product UI; synthetic demo data; no external actions."
+    },
+    {
+      "key": "reel-10",
+      "style": "developer-inspect",
+      "hook": "Integration chahiye? Pehle API dekho",
+      "feature": "API and integration settings",
+      "shots": [
+        "integrations",
+        "settings",
+        "guide"
+      ],
+      "points": [
+        "Integration configuration",
+        "API and webhook options",
+        "Follow product guide"
+      ],
+      "voice": [
+        "डेवलपर, अपना इंटीग्रेशन शुरू करने से पहले कॉन्फ़िगरेशन समझिए।",
+        "इंटीग्रेशन सेटिंग्स में उपलब्ध मॉड्यूल देखें।",
+        "गाइड और API की सेटिंग्स से सही तरीके से जुड़िए। लाइव क्रेडेंशियल यहाँ इस्तेमाल नहीं हुए।"
+      ],
+      "keywords": [
+        "whatsapp api integration",
+        "webhook crm",
+        "developer setup"
+      ],
+      "notes": "AI-assisted; genuine product UI; synthetic demo data; no external actions."
+    },
+    {
+      "key": "reel-11",
+      "style": "checklist-motion",
+      "hook": "Opening se pehle 3 checks",
+      "feature": "A practical morning checklist",
+      "shots": [
+        "numbers",
+        "workspace-dashboard",
+        "inbox"
+      ],
+      "points": [
+        "Number health and connection",
+        "Workspace activity",
+        "Unassigned conversations"
+      ],
+      "voice": [
+        "दुकान खोलने से पहले तीन चेक। नंबर की स्थिति, डैशबोर्ड और इनबॉक्स।",
+        "वर्कस्पेस की एक्टिविटी देखिए।",
+        "जिन बातचीतों पर ध्यान चाहिए, उन्हें इनबॉक्स में देखिए।"
+      ],
+      "keywords": [
+        "business checklist",
+        "whatsapp number",
+        "inbox management"
+      ],
+      "notes": "AI-assisted; genuine product UI; synthetic demo data; no external actions."
+    },
+    {
+      "key": "reel-12",
+      "style": "buyer-question",
+      "hook": "Multiple numbers? Pehle ye samjho",
+      "feature": "Buyer question: connection methods",
+      "shots": [
+        "numbers",
+        "team",
+        "guide"
+      ],
+      "points": [
+        "Review number management",
+        "Check team access",
+        "Read QR and Cloud API requirements"
+      ],
+      "voice": [
+        "एक से ज़्यादा व्हाट्सऐप नंबर चलाने हैं?",
+        "नंबर मैनेजमेंट में अपना सेटअप देखिए।",
+        "टीम का एक्सेस और गाइड जाँचिए। क्यू आर या क्लाउड ए पी आई के लिए अलग कॉन्फ़िगरेशन चाहिए।"
+      ],
+      "keywords": [
+        "multi number whatsapp crm",
+        "qr whatsapp",
+        "cloud api"
+      ],
+      "notes": "AI-assisted; genuine product UI; synthetic demo data; no external actions."
+    },
+    {
+      "key": "reel-13",
+      "style": "screen-tour",
+      "hook": "One panel, teen screens",
+      "feature": "A quick workspace screen tour",
+      "shots": [
+        "workspace-dashboard",
+        "inbox",
+        "contacts"
+      ],
+      "points": [
+        "Dashboard overview",
+        "Conversation inbox",
+        "Contact records"
+      ],
+      "voice": [
+        "एक वर्कस्पेस, तीन ज़रूरी स्क्रीन।",
+        "डैशबोर्ड पर एक्टिविटी। इनबॉक्स पर बातचीत।",
+        "कॉन्टैक्ट्स में अपना ग्राहक रिकॉर्ड। यह असली डेमो स्क्रीन है।"
+      ],
+      "keywords": [
+        "whatsapp crm panel",
+        "inbox tour",
+        "contact management"
+      ],
+      "notes": "AI-assisted; genuine product UI; synthetic demo data; no external actions."
+    },
+    {
+      "key": "reel-14",
+      "style": "precision-zoom",
+      "hook": "Saved segments ka use karte ho?",
+      "feature": "Organize customer groups",
+      "shots": [
+        "contacts",
+        "segments",
+        "broadcast"
+      ],
+      "points": [
+        "Find filtered contact groups",
+        "Save a segment",
+        "Use it when preparing a campaign"
+      ],
+      "voice": [
+        "हर बार वही कॉन्टैक्ट खोजते हैं? सेव्ड सेगमेंट समझिए।",
+        "कॉन्टैक्ट्स से ज़रूरत के हिसाब से समूह बनाइए।",
+        "कैंपेन तैयार करते वक़्त संबंधित समूह देखिए। लाइव संदेश नहीं भेजा गया।"
+      ],
+      "keywords": [
+        "saved segments",
+        "crm filters",
+        "campaign preparation"
+      ],
+      "notes": "AI-assisted; genuine product UI; synthetic demo data; no external actions."
+    },
+    {
+      "key": "reel-15",
+      "style": "decision-matrix",
+      "hook": "CRM lene se pehle ye 3 dekho",
+      "feature": "Buyer checklist before choosing CRM",
+      "shots": [
+        "inbox",
+        "team",
+        "guide"
+      ],
+      "points": [
+        "Shared inbox workflow",
+        "Team roles and permissions",
+        "Actual guide and requirements"
+      ],
+      "voice": [
+        "व्हाट्सऐप सी आर एम लेने से पहले तीन चीजें ज़रूर देखिए।",
+        "टीम का साझा इनबॉक्स, रोल और एक्सेस।",
+        "असली डेमो और इंस्टॉलेशन गाइड देखिए, फिर फैसला कीजिए।"
+      ],
+      "keywords": [
+        "whatsapp crm buyer guide",
+        "software demo",
+        "team permissions"
+      ],
+      "notes": "AI-assisted; genuine product UI; synthetic demo data; no external actions."
+    },
+    {
+      "key": "reel-16",
+      "style": "calm-editorial",
+      "hook": "AI replies? Setup pehle, claims baad mein",
+      "feature": "AI settings and knowledge base",
+      "shots": [
+        "ai",
+        "knowledge",
+        "inbox"
+      ],
+      "points": [
+        "AI reply settings",
+        "Knowledge base configuration",
+        "Human inbox follow-up"
+      ],
+      "voice": [
+        "ए आई रिप्लाई चाहिए? पहले प्रोवाइडर और नॉलेज बेस का सेटअप देखिए।",
+        "अपनी ज़रूरत के अनुसार नॉलेज बेस कॉन्फ़िगर करें।",
+        "जहाँ ज़रूरत हो, टीम इनबॉक्स से बातचीत सँभाले। कोई लाइव ए आई कॉल नहीं हुई।"
+      ],
+      "keywords": [
+        "ai whatsapp crm",
+        "knowledge base",
+        "ai replies"
+      ],
+      "notes": "AI-assisted; genuine product UI; synthetic demo data; no external actions."
+    }
+  ],
+  "shorts": [
+    {
+      "key": "short-01",
+      "style": "fast-kinetic",
+      "hook": "Same question, phir wahi reply?",
+      "feature": "Welcome and keyword reply settings",
+      "shots": [
+        "welcome",
+        "keywords",
+        "inbox"
+      ],
+      "points": [
+        "Welcome settings",
+        "Keyword rules and matching",
+        "Human inbox"
+      ],
+      "voice": [
+        "रोज वही सवाल? वेलकम और कीवर्ड रिप्लाई सेटिंग देखिए।",
+        "टीम इनबॉक्स से ज़रूरी बातचीत सँभाल सकती है।",
+        "चैटबॉक्स प्रो, बाय गेट एक्स्ट्रा।"
+      ],
+      "keywords": [
+        "whatsapp keyword reply",
+        "welcome message",
+        "chatbox pro"
+      ]
+    },
+    {
+      "key": "short-02",
+      "style": "sales-journey",
+      "hook": "Chat se order workflow tak",
+      "feature": "Catalogue and orders with demo records",
+      "shots": [
+        "catalog",
+        "orders",
+        "pipeline"
+      ],
+      "points": [
+        "Browse catalogue",
+        "Review orders",
+        "Track lead stages"
+      ],
+      "voice": [
+        "चैट से आगे क्या? कैटलॉग और ऑर्डर वर्कस्पेस देखिए।",
+        "लीड पाइपलाइन में स्टेज की जानकारी मिलती है।",
+        "चैटबॉक्स प्रो का असली डेमो देखिए।"
+      ],
+      "keywords": [
+        "whatsapp order crm",
+        "catalogue",
+        "lead pipeline"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "key": "post-01",
+      "style": "editorial",
+      "hook": "Stop losing useful enquiries",
+      "feature": "Shared inbox guide",
+      "points": [
+        "Inbox review",
+        "Assign to teammates",
+        "Use canned replies",
+        "Check follow-up",
+        "Open real demo"
+      ],
+      "shots": [
+        "inbox",
+        "team",
+        "contacts"
+      ],
+      "keywords": [
+        "whatsapp shared inbox",
+        "chatbox pro",
+        "getxtra"
+      ],
+      "slide_count": 7
+    },
+    {
+      "key": "post-02",
+      "style": "blueprint",
+      "hook": "What powers ChatBox Pro?",
+      "feature": "Developer install overview",
+      "points": [
+        "PHP 8.1+ requirements",
+        "MySQL 8 database",
+        "Node 22 or 24 LTS",
+        "Cron or PM2",
+        "Read the install guide"
+      ],
+      "shots": [
+        "install-requirements",
+        "node-setup",
+        "cron-setup"
+      ],
+      "keywords": [
+        "php node mysql",
+        "chatbox pro",
+        "getxtra"
+      ],
+      "slide_count": 7
+    },
+    {
+      "key": "post-03",
+      "style": "timeline",
+      "hook": "A more organised shop morning",
+      "feature": "Illustrative workflow",
+      "points": [
+        "Open dashboard",
+        "Review conversations",
+        "Find contact records",
+        "Check orders",
+        "Use relevant follow-up"
+      ],
+      "shots": [
+        "workspace-dashboard",
+        "inbox",
+        "orders"
+      ],
+      "keywords": [
+        "business routine",
+        "chatbox pro",
+        "getxtra"
+      ],
+      "slide_count": 7
+    },
+    {
+      "key": "post-04",
+      "style": "myth",
+      "hook": "Automation ≠ no human support",
+      "feature": "Human plus automation",
+      "points": [
+        "Welcome rules",
+        "Keyword reply setup",
+        "Flow configuration",
+        "Shared inbox",
+        "Team permissions"
+      ],
+      "shots": [
+        "welcome",
+        "keywords",
+        "inbox",
+        "team"
+      ],
+      "keywords": [
+        "whatsapp bot",
+        "chatbox pro",
+        "getxtra"
+      ],
+      "slide_count": 7
+    },
+    {
+      "key": "post-05",
+      "style": "showcase",
+      "hook": "Your selling workspace",
+      "feature": "Catalogue, orders and appointments",
+      "points": [
+        "Catalogue listing",
+        "View order records",
+        "Lead pipeline",
+        "Appointment calendar",
+        "Analytics"
+      ],
+      "shots": [
+        "catalog",
+        "orders",
+        "pipeline",
+        "appointments"
+      ],
+      "keywords": [
+        "whatsapp crm selling",
+        "chatbox pro",
+        "getxtra"
+      ],
+      "slide_count": 7
+    },
+    {
+      "key": "post-06",
+      "style": "brand",
+      "hook": "Meet ChatBox Pro v10",
+      "feature": "Current product identity",
+      "points": [
+        "ChatBox Pro by GetXTRA",
+        "Actual public page",
+        "Workspace view",
+        "Super admin",
+        "Official installation guide"
+      ],
+      "shots": [
+        "public-home",
+        "workspace-dashboard",
+        "superadmin"
+      ],
+      "keywords": [
+        "chatbox pro v10",
+        "chatbox pro",
+        "getxtra"
+      ],
+      "slide_count": 7
+    },
+    {
+      "key": "post-07",
+      "style": "data",
+      "hook": "What can your dashboard show?",
+      "feature": "Activity and insights",
+      "points": [
+        "14-day chart",
+        "Contact records",
+        "Message activity",
+        "Analytics page",
+        "Review number status"
+      ],
+      "shots": [
+        "workspace-dashboard",
+        "analytics",
+        "numbers"
+      ],
+      "keywords": [
+        "crm analytics",
+        "chatbox pro",
+        "getxtra"
+      ],
+      "slide_count": 7
+    },
+    {
+      "key": "post-08",
+      "style": "calm",
+      "hook": "People behind every conversation",
+      "feature": "Team experience",
+      "points": [
+        "Shared inbox",
+        "Team roles",
+        "Contact organisation",
+        "Guided help",
+        "Careful follow-up"
+      ],
+      "shots": [
+        "inbox",
+        "team",
+        "guide"
+      ],
+      "keywords": [
+        "customer service",
+        "chatbox pro",
+        "getxtra"
+      ],
+      "slide_count": 7
+    },
+    {
+      "key": "post-09",
+      "style": "campaign",
+      "hook": "Before your next broadcast",
+      "feature": "Campaign readiness",
+      "points": [
+        "Review consent",
+        "Filter contacts",
+        "Choose a segment",
+        "Preview the audience",
+        "Send only with permission"
+      ],
+      "shots": [
+        "contacts",
+        "segments",
+        "broadcast"
+      ],
+      "keywords": [
+        "whatsapp campaigns",
+        "chatbox pro",
+        "getxtra"
+      ],
+      "slide_count": 7
+    },
+    {
+      "key": "post-10",
+      "style": "technical",
+      "hook": "Inside your developer settings",
+      "feature": "Integration overview",
+      "points": [
+        "Check integration options",
+        "API credentials",
+        "Webhook configuration",
+        "Guide and examples",
+        "Test before going live"
+      ],
+      "shots": [
+        "integrations",
+        "settings",
+        "guide"
+      ],
+      "keywords": [
+        "api webhooks",
+        "chatbox pro",
+        "getxtra"
+      ],
+      "slide_count": 7
+    },
+    {
+      "key": "post-11",
+      "style": "checklist",
+      "hook": "Five opening-time checks",
+      "feature": "Workflow management",
+      "points": [
+        "Number connectivity",
+        "Dashboard activity",
+        "New conversations",
+        "Contact list",
+        "Team availability"
+      ],
+      "shots": [
+        "numbers",
+        "workspace-dashboard",
+        "inbox",
+        "team"
+      ],
+      "keywords": [
+        "business checklist",
+        "chatbox pro",
+        "getxtra"
+      ],
+      "slide_count": 7
+    },
+    {
+      "key": "post-12",
+      "style": "faq",
+      "hook": "Connecting WhatsApp numbers",
+      "feature": "Buyer readiness",
+      "points": [
+        "Choose number type",
+        "QR or Cloud API",
+        "Check plan access",
+        "Configure provider",
+        "Review documentation"
+      ],
+      "shots": [
+        "numbers",
+        "guide",
+        "settings"
+      ],
+      "keywords": [
+        "whatsapp numbers",
+        "chatbox pro",
+        "getxtra"
+      ],
+      "slide_count": 7
+    },
+    {
+      "key": "post-13",
+      "style": "tour",
+      "hook": "Super admin in five stops",
+      "feature": "Platform controls",
+      "points": [
+        "Overview",
+        "Tenants",
+        "Plans",
+        "Updates",
+        "Hosting setup"
+      ],
+      "shots": [
+        "superadmin",
+        "tenants",
+        "plans",
+        "updates",
+        "cpanel-setup"
+      ],
+      "keywords": [
+        "saas admin",
+        "chatbox pro",
+        "getxtra"
+      ],
+      "slide_count": 7
+    },
+    {
+      "key": "post-14",
+      "style": "tips",
+      "hook": "Settings worth reviewing",
+      "feature": "Workspace configuration",
+      "points": [
+        "Team access",
+        "Integrations",
+        "AI setup",
+        "Number settings",
+        "Guide"
+      ],
+      "shots": [
+        "team",
+        "integrations",
+        "ai",
+        "numbers"
+      ],
+      "keywords": [
+        "crm configuration",
+        "chatbox pro",
+        "getxtra"
+      ],
+      "slide_count": 7
+    },
+    {
+      "key": "post-15",
+      "style": "decision",
+      "hook": "Choose CRM with a checklist",
+      "feature": "Buyer evaluation",
+      "points": [
+        "Actual feature demo",
+        "Clean installation guide",
+        "Required hosting",
+        "Team workflow",
+        "Data handling"
+      ],
+      "shots": [
+        "public-home",
+        "install-requirements",
+        "inbox",
+        "team"
+      ],
+      "keywords": [
+        "software buyer guide",
+        "chatbox pro",
+        "getxtra"
+      ],
+      "slide_count": 7
+    },
+    {
+      "key": "post-16",
+      "style": "people",
+      "hook": "AI can help; people decide",
+      "feature": "Human-centered AI setup",
+      "points": [
+        "Review AI settings",
+        "Build knowledge base",
+        "Configure provider",
+        "Human handover",
+        "Respect customer permissions"
+      ],
+      "shots": [
+        "ai",
+        "knowledge",
+        "inbox"
+      ],
+      "keywords": [
+        "ai business crm",
+        "chatbox pro",
+        "getxtra"
+      ],
+      "slide_count": 7
+    }
+  ],
+  "stories": [
+    {
+      "key": "story-01",
+      "style": "urgent-story",
+      "hook": "Late reply? Inbox check karo.",
+      "feature": "Shared inbox quick tour",
+      "shots": [
+        "inbox",
+        "workspace-dashboard"
+      ],
+      "points": [
+        "Review your conversations",
+        "Explore ChatBox Pro"
+      ],
+      "voice": [
+        "इनबॉक्स में नए कन्वर्सेशन देखिए।",
+        "चैटबॉक्स प्रो का लाइव डेमो देखें।"
+      ],
+      "keywords": [
+        "whatsapp inbox"
+      ]
+    },
+    {
+      "key": "story-02",
+      "style": "technical-story",
+      "hook": "Install ka pehla step?",
+      "feature": "Installation requirements preview",
+      "shots": [
+        "install-requirements",
+        "node-setup"
+      ],
+      "points": [
+        "Check MySQL 8 and PHP",
+        "Follow the actual installer guide"
+      ],
+      "voice": [
+        "इंस्टॉलेशन से पहले सर्वर रिक्वायरमेंट्स जाँचिए।",
+        "चैटबॉक्स प्रो का इंस्टॉलेशन गाइड देखें।"
+      ],
+      "keywords": [
+        "chatbox installation"
+      ]
+    }
+  ],
+  "long": [
+    {
+      "key": "video",
+      "title": "ChatBox Pro v10.0.0 Full Demo | WhatsApp CRM, Inbox, Automation & SaaS Admin",
+      "description": "Native walkthrough of ChatBox Pro v10.0.0 workspace and super admin with fictional local demo data. Covers actual screens and configurable modules. No live external WhatsApp, AI provider or payment is connected in this demo.",
+      "keywords": [
+        "ChatBox Pro",
+        "WhatsApp CRM",
+        "WhatsApp marketing SaaS",
+        "WhatsApp inbox",
+        "PHP SaaS",
+        "GetXTRA"
+      ],
+      "chapters": [
+        [
+          "public-home",
+          "Public website",
+          "चैटबॉक्स प्रो दस दशमलव शून्य दशमलव शून्य का वास्तविक लोकल डेमो। पहले पब्लिक वेबसाइट देखिए।"
+        ],
+        [
+          "workspace-dashboard",
+          "Workspace dashboard",
+          "यह वर्कस्पेस डैशबोर्ड है। एक्टिविटी, कॉन्टैक्ट और मैसेज चार्ट एक जगह देख सकते हैं।"
+        ],
+        [
+          "inbox",
+          "Shared inbox",
+          "साझा इनबॉक्स में कन्वर्सेशन देखिए। टीम के लिए अलग एक्सेस और बातचीत सँभालने के विकल्प हैं।"
+        ],
+        [
+          "contacts",
+          "Contacts CRM",
+          "कॉन्टैक्ट रिकॉर्ड यहाँ व्यवस्थित होते हैं। खोज और फ़िल्टर से ज़रूरी रिकॉर्ड तक पहुँचे।"
+        ],
+        [
+          "segments",
+          "Saved segments",
+          "सेव्ड सेगमेंट में कॉन्टैक्ट्स को प्रासंगिक समूहों में व्यवस्थित करें।"
+        ],
+        [
+          "welcome",
+          "Welcome settings",
+          "वेलकम मैसेज सेटिंग अपनी ज़रूरत के अनुसार कॉन्फ़िगर की जाती है।"
+        ],
+        [
+          "keywords",
+          "Keyword replies",
+          "कीवर्ड रिप्लाई के लिए नियम, मिलान और मैसेज सेटिंग्स उपलब्ध हैं।"
+        ],
+        [
+          "flows",
+          "Chat flows",
+          "फ़्लो की स्क्रीन पर बातचीत के स्टेप्स कॉन्फ़िगर कर सकते हैं।"
+        ],
+        [
+          "broadcast",
+          "Broadcast campaigns",
+          "ब्रॉडकास्ट तैयार करने से पहले संबंधित ऑडियंस और अनुमति जाँचें। कोई लाइव संदेश नहीं भेजा गया।"
+        ],
+        [
+          "catalog",
+          "Product catalogue",
+          "यह प्रोडक्ट कैटलॉग है। कैटलॉग से संबंधित रिकॉर्ड और उपलब्ध सेटिंग्स दिखती हैं।"
+        ],
+        [
+          "orders",
+          "Order workspace",
+          "ऑर्डर रिकॉर्ड की स्थिति देखें। भुगतान का वास्तविक परीक्षण इस रिकॉर्डिंग में नहीं हुआ।"
+        ],
+        [
+          "pipeline",
+          "Lead pipeline",
+          "लीड पाइपलाइन में स्टेज के आधार पर प्रगति व्यवस्थित देखिए।"
+        ],
+        [
+          "appointments",
+          "Appointments",
+          "अपॉइंटमेंट वर्कस्पेस की तारीख और बुकिंग विकल्प देखें।"
+        ],
+        [
+          "automations",
+          "Automation",
+          "ऑटोमेशन में नियम और सीक्वेंस कॉन्फ़िगर करने के विकल्प हैं।"
+        ],
+        [
+          "ai",
+          "AI reply configuration",
+          "ए आई रिप्लाई सेटिंग्स के लिए अधिकृत प्रोवाइडर कॉन्फ़िगरेशन चाहिए। इस डेमो में लाइव कॉल नहीं हुई।"
+        ],
+        [
+          "knowledge",
+          "Knowledge base",
+          "नॉलेज बेस में व्यवसाय से संबंधित जानकारी कॉन्फ़िगर की जा सकती है।"
+        ],
+        [
+          "numbers",
+          "Number management",
+          "क्यू आर और क्लाउड ए पी आई नंबर के कॉन्फ़िगरेशन के विकल्प नंबर मैनेजमेंट में हैं।"
+        ],
+        [
+          "analytics",
+          "Analytics",
+          "एनालिटिक्स वर्कस्पेस की गतिविधि समझने में मदद करता है।"
+        ],
+        [
+          "team",
+          "Team and permissions",
+          "टीम सदस्यों और रोल के अनुसार एक्सेस तय करें।"
+        ],
+        [
+          "settings",
+          "Workspace settings",
+          "वर्कस्पेस की सेटिंग और उपलब्ध विकल्प गाइड के साथ देखें।"
+        ],
+        [
+          "superadmin",
+          "Super admin",
+          "अब प्लेटफ़ॉर्म का सुपर एडमिन ओवरव्यू। टेनेंट और प्लान से जुड़ी सेटिंग अलग हैं।"
+        ],
+        [
+          "tenants",
+          "Tenants",
+          "सुपर एडमिन टेनेंट की सूची और संबंधित रिकॉर्ड देख सकता है।"
+        ],
+        [
+          "plans",
+          "Plans and pricing",
+          "प्लान और मॉड्यूल एक्सेस की सेटिंग्स यहाँ हैं।"
+        ],
+        [
+          "updates",
+          "Updates and licence",
+          "अपडेट और लाइसेंस की सेटिंग्स। लाइव साइट पर मान्य गेट एक्स्ट्रा लाइसेंस और आधिकारिक गाइड का पालन करें।"
+        ],
+        [
+          "guide",
+          "Guide and next step",
+          "यह वास्तविक लोकल प्रोडक्ट इंटरफ़ेस है, डेमो डेटा के साथ। अधिक जानकारी के लिए गेट एक्स्ट्रा पर चैटबॉक्स प्रो देखें।"
+        ]
+      ]
+    },
+    {
+      "key": "video-02",
+      "title": "ChatBox Pro v10.0.0 Installation | Actual Web Installer, MySQL 8 & First Login",
+      "description": "Genuine fresh installation of the exact verified buyer package on a private local MySQL 8 environment. Requirements, token, database setup, migrations, site/admin setup and first login. Valid production licence and SSL required; no live cPanel or WhatsApp provider operation performed.",
+      "keywords": [
+        "ChatBox Pro install",
+        "PHP install",
+        "MySQL 8 setup",
+        "cPanel installation guide",
+        "Node.js 22",
+        "GetXTRA"
+      ],
+      "chapters": [
+        [
+          "Installer and one-time setup token",
+          "Installer token",
+          "सबसे पहले असली चैटबॉक्स प्रो इंस्टॉलर खोलिए। अपनी होस्टिंग के फ़ाइल मैनेजर में बना वन टाइम सेटअप टोकन कॉपी करें। रिकॉर्डिंग में टोकन छुपाया गया है।"
+        ],
+        [
+          "Server requirements",
+          "Requirements check",
+          "रिक्वायरमेंट्स स्क्रीन पर पी एच पी, ज़रूरी एक्सटेंशन और नोड जे एस की जाँच करें। प्रोडक्शन में एच टी टी पी एस अनिवार्य रखें।"
+        ],
+        [
+          "Database and application URL",
+          "MySQL 8 connection",
+          "अपनी होस्टिंग में खाली माय एस क्यू एल आठ डेटाबेस और अधिकृत डेटाबेस यूज़र बनाएं। इंस्टॉलर में होस्ट, पोर्ट, नाम, यूज़र और पासवर्ड भरें।"
+        ],
+        [
+          "Create native MySQL 8 tables and migrations",
+          "Tables and migrations",
+          "इंस्टॉलर अब वास्तविक डेटाबेस टेबल और माइग्रेशन बनाएगा। एरर हो तो ठीक करके जारी रखें।"
+        ],
+        [
+          "Site and super admin setup",
+          "Site and admin",
+          "साइट नाम, टाइम ज़ोन, सपोर्ट ईमेल और अपना सुरक्षित सुपर एडमिन अकाउंट भरें। यह लोकल डेमो है। लाइव साइट के लिए अपना वैध गेट एक्स्ट्रा लाइसेंस उपयोग करें।"
+        ],
+        [
+          "Installation complete and cron/PM2 setup instructions",
+          "Installation complete",
+          "इंस्टॉलेशन पूरा हुआ। सी पैनल पर दिखाए गए क्रॉन निर्देश का पालन करें, या वी पी एस पर पी एम टू गाइड का। दोनों बॉट प्रोसेस साथ न चलाएं।"
+        ],
+        [
+          "Real login after fresh install",
+          "Real sign in",
+          "अब इंस्टॉल हुई साइट पर वास्तविक लॉगिन स्क्रीन देखें। अपना एडमिन अकाउंट इस्तेमाल करें।"
+        ],
+        [
+          "First successful super admin sign-in",
+          "First super admin dashboard",
+          "पहला सुपर एडमिन लॉगिन सफल। इसके बाद नोड जे एस और होस्टिंग सेटअप पेज की वास्तविक जाँच करें।"
+        ]
+      ]
+    }
+  ],
+  "pack": {
+    "version": 1,
+    "folder": "chatbox",
+    "items": [
+      {
+        "no": 1,
+        "key": "video",
+        "kind": "video",
+        "feature": "Actual features screen recording"
+      },
+      {
+        "no": 2,
+        "key": "short-01",
+        "kind": "short",
+        "feature": "Welcome and keyword reply settings"
+      },
+      {
+        "no": 3,
+        "key": "short-02",
+        "kind": "short",
+        "feature": "Catalogue and orders with demo records"
+      },
+      {
+        "no": 4,
+        "key": "reel-01",
+        "kind": "reel",
+        "feature": "Customer aapka tha, lekin late reply?"
+      },
+      {
+        "no": 5,
+        "key": "reel-02",
+        "kind": "reel",
+        "feature": "Developers: install se workspace tak"
+      },
+      {
+        "no": 6,
+        "key": "reel-03",
+        "kind": "reel",
+        "feature": "Ek shop team ka morning routine"
+      },
+      {
+        "no": 7,
+        "key": "reel-04",
+        "kind": "reel",
+        "feature": "Automation aur human handover"
+      },
+      {
+        "no": 8,
+        "key": "reel-05",
+        "kind": "reel",
+        "feature": "Three business modules"
+      },
+      {
+        "no": 9,
+        "key": "reel-06",
+        "kind": "reel",
+        "feature": "A refreshed brand, actual UI"
+      },
+      {
+        "no": 10,
+        "key": "reel-07",
+        "kind": "reel",
+        "feature": "Dashboard data explained"
+      },
+      {
+        "no": 11,
+        "key": "reel-08",
+        "kind": "reel",
+        "feature": "Human support and teamwork"
+      },
+      {
+        "no": 12,
+        "key": "post-01",
+        "kind": "post",
+        "feature": "Shared inbox guide"
+      },
+      {
+        "no": 13,
+        "key": "post-02",
+        "kind": "post",
+        "feature": "Developer install overview"
+      },
+      {
+        "no": 14,
+        "key": "post-03",
+        "kind": "post",
+        "feature": "Illustrative workflow"
+      },
+      {
+        "no": 15,
+        "key": "post-04",
+        "kind": "post",
+        "feature": "Human plus automation"
+      },
+      {
+        "no": 16,
+        "key": "post-05",
+        "kind": "post",
+        "feature": "Catalogue, orders and appointments"
+      },
+      {
+        "no": 17,
+        "key": "post-06",
+        "kind": "post",
+        "feature": "Current product identity"
+      },
+      {
+        "no": 18,
+        "key": "post-07",
+        "kind": "post",
+        "feature": "Activity and insights"
+      },
+      {
+        "no": 19,
+        "key": "post-08",
+        "kind": "post",
+        "feature": "Team experience"
+      },
+      {
+        "no": 20,
+        "key": "video-02",
+        "kind": "video",
+        "feature": "Actual fresh web installer recording"
+      },
+      {
+        "no": 21,
+        "key": "reel-09",
+        "kind": "reel",
+        "feature": "Audience selection before broadcast"
+      },
+      {
+        "no": 22,
+        "key": "reel-10",
+        "kind": "reel",
+        "feature": "API and integration settings"
+      },
+      {
+        "no": 23,
+        "key": "reel-11",
+        "kind": "reel",
+        "feature": "A practical morning checklist"
+      },
+      {
+        "no": 24,
+        "key": "reel-12",
+        "kind": "reel",
+        "feature": "Buyer question: connection methods"
+      },
+      {
+        "no": 25,
+        "key": "reel-13",
+        "kind": "reel",
+        "feature": "A quick workspace screen tour"
+      },
+      {
+        "no": 26,
+        "key": "reel-14",
+        "kind": "reel",
+        "feature": "Organize customer groups"
+      },
+      {
+        "no": 27,
+        "key": "reel-15",
+        "kind": "reel",
+        "feature": "Buyer checklist before choosing CRM"
+      },
+      {
+        "no": 28,
+        "key": "reel-16",
+        "kind": "reel",
+        "feature": "AI settings and knowledge base"
+      },
+      {
+        "no": 29,
+        "key": "post-09",
+        "kind": "post",
+        "feature": "Campaign readiness"
+      },
+      {
+        "no": 30,
+        "key": "post-10",
+        "kind": "post",
+        "feature": "Integration overview"
+      },
+      {
+        "no": 31,
+        "key": "post-11",
+        "kind": "post",
+        "feature": "Workflow management"
+      },
+      {
+        "no": 32,
+        "key": "post-12",
+        "kind": "post",
+        "feature": "Buyer readiness"
+      },
+      {
+        "no": 33,
+        "key": "post-13",
+        "kind": "post",
+        "feature": "Platform controls"
+      },
+      {
+        "no": 34,
+        "key": "post-14",
+        "kind": "post",
+        "feature": "Workspace configuration"
+      },
+      {
+        "no": 35,
+        "key": "post-15",
+        "kind": "post",
+        "feature": "Buyer evaluation"
+      },
+      {
+        "no": 36,
+        "key": "post-16",
+        "kind": "post",
+        "feature": "Human-centered AI setup"
+      },
+      {
+        "no": 37,
+        "key": "story-01",
+        "kind": "story",
+        "feature": "Shared inbox quick tour"
+      },
+      {
+        "no": 38,
+        "key": "story-02",
+        "kind": "story",
+        "feature": "Installation requirements preview"
+      }
+    ]
+  },
+  "approved_sample": "Reel 01 is the user-approved V3 with source screenshot-based animation, Microsoft Madhur and AI disclosure."
+}
