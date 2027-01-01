@@ -1,0 +1,120 @@
+name: PeopleDesk Pro v10 complete HR marketing kit
+on:
+  push:
+    branches: [rebuild/peopledesk-pro-v10-20270101]
+    paths: ['.github/workflows/rebuild-peopledesk-v10.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  render:
+    if: github.repository == 'getxtra-checks/getxtra-marketing-kit'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        group: [long-features, long-install, reels-1, reels-2, reels-3, reels-4, shorts, stories]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify exact 97 public demo capture inputs
+        working-directory: rebuild/peopledesk-pro
+        run: |
+          for file in input-bundle-*.zip; do unzip -oq "$file"; done
+          python - <<'PY2'
+          import json,hashlib,pathlib
+          m=json.load(open('input-manifest.json'));assert len(m)==97
+          for p,h in m.items():assert hashlib.sha256(pathlib.Path(p).read_bytes()).hexdigest()==h,p
+          print('PASS 97 public demo media inputs only; no buyer source')
+          PY2
+      - run: |
+          python -m pip install --quiet edge-tts pillow numpy
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+      - name: Render actual UI, live browser-motion inserts and Microsoft Madhur narration
+        env:
+          PACK_OUTPUT: ${{ runner.temp }}/pack
+          PYTHONUNBUFFERED: '1'
+        run: python rebuild/peopledesk-pro/render.py "${{ matrix.group }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: peopledesk-v10-${{ matrix.group }}
+          path: ${{ runner.temp }}/pack/
+          if-no-files-found: error
+          retention-days: 7
+  posts:
+    if: github.repository == 'getxtra-checks/getxtra-marketing-kit'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        group: [posts-1, posts-2, posts-3, posts-4]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - working-directory: rebuild/peopledesk-pro
+        run: |
+          for file in input-bundle-*.zip; do unzip -oq "$file"; done
+          python - <<'PY2'
+          import json,hashlib,pathlib
+          for p,h in json.load(open('input-manifest.json')).items():assert hashlib.sha256(pathlib.Path(p).read_bytes()).hexdigest()==h,p
+          PY2
+      - run: |
+          python -m pip install --quiet edge-tts pillow numpy
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-dejavu-core
+      - name: Render 7-slide HR guides with real matched screenshots
+        env:
+          PACK_OUTPUT: ${{ runner.temp }}/pack
+        run: python rebuild/peopledesk-pro/render.py "${{ matrix.group }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: peopledesk-v10-${{ matrix.group }}
+          path: ${{ runner.temp }}/pack/
+          if-no-files-found: error
+          retention-days: 7
+  final:
+    if: github.repository == 'getxtra-checks/getxtra-marketing-kit'
+    needs: [render,posts]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: peopledesk-v10-*
+          path: ${{ runner.temp }}/pack
+          merge-multiple: true
+      - working-directory: rebuild/peopledesk-pro
+        run: for f in input-bundle-*.zip; do unzip -oq "$f"; done
+      - run: |
+          python -m pip install --quiet pillow
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+      - name: Verify decoded audio and video, 38 items, 112 slides, exact metadata
+        env:
+          PACK_OUTPUT: ${{ runner.temp }}/pack
+        run: python rebuild/peopledesk-pro/qa.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: peopledesk-v10-final-verified-marketing-pack
+          path: ${{ runner.temp }}/pack/
+          if-no-files-found: error
+          retention-days: 7

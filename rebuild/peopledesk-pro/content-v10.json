@@ -1,0 +1,1801 @@
+{
+  "brand": "PeopleDesk Pro",
+  "by": "GetXTRA",
+  "version": "10.0.0",
+  "folder": "hr-management-system-pro",
+  "palette": {
+    "dark": "#101D31",
+    "surface": "#1B344D",
+    "mint": "#6CD7F2",
+    "accent": "#F5BE62",
+    "white": "#F5F8FC"
+  },
+  "voice": "hi-IN-MadhurNeural",
+  "source": {
+    "version": "10.0.0",
+    "archive_sha256": "eec9126f49fc4642432f7117d381d5354811854f51dd66c74fe21127bfb830ab",
+    "source_run": 52959556453,
+    "local_runtime": "PHP 8.4.29 MariaDB 11.8.9",
+    "synthetic_demo": true,
+    "demo_history": {
+      "attendance_days": 87093,
+      "payslips": 2816,
+      "period": "12 completed months; fictional demo"
+    }
+  },
+  "disclosure": {
+    "visible": "AI-ASSISTED / REAL PRODUCT UI",
+    "caption": "AI-generated narration and AI-assisted editing. Real product UI with fictional demonstration records. Verify statutory rates, filings and employment decisions with qualified human reviewers. Use the official AI disclosure when uploading."
+  },
+  "reels": [
+    {
+      "key": "reel-01",
+      "style": "cinematic-urgency",
+      "hook": "Payroll se pehle… data kahan hai?",
+      "feature": "Your HR command centre",
+      "shots": [
+        "dashboard",
+        "employees",
+        "attendance",
+        "payroll"
+      ],
+      "points": [
+        "See headcount and payroll overview",
+        "Review the employee directory",
+        "Check attendance records",
+        "Open payroll runs"
+      ],
+      "voice": [
+        "पेरोल से पहले डेटा कहाँ है? पीपल डेस्क प्रो के एच आर डैशबोर्ड में हेडकाउंट और पेरोल की जानकारी देखिए।",
+        "कर्मचारियों की डायरेक्टरी और उपस्थिति रिकॉर्ड एक जगह।",
+        "पेरोल मॉड्यूल में रन की समीक्षा करें।"
+      ],
+      "keywords": [
+        "your hr command centre",
+        "PeopleDesk Pro",
+        "HR payroll attendance software",
+        "HRMS India",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-02",
+      "style": "people-first",
+      "hook": "Every employee. A clear organisation.",
+      "feature": "Employee and organisation records",
+      "shots": [
+        "org",
+        "org-chart",
+        "employees",
+        "letters"
+      ],
+      "points": [
+        "Company and department structure",
+        "Visual organisation chart",
+        "Search employee records",
+        "HR letters and templates"
+      ],
+      "voice": [
+        "कर्मचारी किस कंपनी और विभाग में है? ऑर्गनाइज़ेशन सेटअप और चार्ट देखिए।",
+        "एम्प्लॉयी डायरेक्टरी से रिकॉर्ड खोजें।",
+        "एच आर लेटर के रिकॉर्ड भी अलग मॉड्यूल में हैं।"
+      ],
+      "keywords": [
+        "employee and organisation records",
+        "PeopleDesk Pro",
+        "HR payroll attendance software",
+        "HRMS India",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-03",
+      "style": "technical-blueprint",
+      "hook": "Punch records without the guesswork",
+      "feature": "Attendance capture and devices",
+      "shots": [
+        "time-punches",
+        "devices",
+        "attendance",
+        "shifts"
+      ],
+      "points": [
+        "Review time punches",
+        "Configure supported devices",
+        "Review attendance by date",
+        "Set shift records"
+      ],
+      "voice": [
+        "पंच आया या नहीं? टाइम पंच रिकॉर्ड और डिवाइस सेटिंग्स देखिए।",
+        "बायोमेट्रिक इंटीग्रेशन के लिए अपने डिवाइस की कॉन्फ़िगरेशन ज़रूरी है।",
+        "उपस्थिति और शिफ्ट अलग मॉड्यूल में देखिए।"
+      ],
+      "keywords": [
+        "attendance capture and devices",
+        "PeopleDesk Pro",
+        "HR payroll attendance software",
+        "HRMS India",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-04",
+      "style": "day-in-the-life",
+      "hook": "Shift badli, attendance ka kya?",
+      "feature": "Shifts and roster",
+      "shots": [
+        "roster",
+        "shifts",
+        "attendance",
+        "time-punches"
+      ],
+      "points": [
+        "Review team roster",
+        "Define working shifts",
+        "Check attendance",
+        "Inspect punch records"
+      ],
+      "voice": [
+        "शिफ्ट बदली तो उपस्थिति का क्या? टीम के रोस्टर का असली स्क्रीन देखिए।",
+        "शिफ्ट सेटिंग से काम के समय व्यवस्थित करें।",
+        "उपस्थिति रिकॉर्ड और पंच की समीक्षा करें।"
+      ],
+      "keywords": [
+        "shifts and roster",
+        "PeopleDesk Pro",
+        "HR payroll attendance software",
+        "HRMS India",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-05",
+      "style": "screen-tour",
+      "hook": "Leave approvals without chasing messages",
+      "feature": "Leave management",
+      "shots": [
+        "leave",
+        "mobile-leave",
+        "leave-balances",
+        "leave-calendar"
+      ],
+      "points": [
+        "Review leave requests",
+        "Employee mobile leave portal",
+        "Check leave balances",
+        "Review team calendar"
+      ],
+      "voice": [
+        "छुट्टी की रिक्वेस्ट चैट में खो गई? एच आर लीव मॉड्यूल देखिए।",
+        "कर्मचारी अपने फोन पर अपनी छुट्टी और रिक्वेस्ट देख सकता है।",
+        "बैलेंस और कैलेंडर से सही संदर्भ समझिए।"
+      ],
+      "keywords": [
+        "leave management",
+        "PeopleDesk Pro",
+        "HR payroll attendance software",
+        "HRMS India",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-06",
+      "style": "checklist-motion",
+      "hook": "Salary structure first. Payroll second.",
+      "feature": "Salary components and structures",
+      "shots": [
+        "salary",
+        "salary-structures",
+        "payroll",
+        "dashboard"
+      ],
+      "points": [
+        "Review earnings and deductions",
+        "Check salary structures",
+        "Open payroll runs",
+        "Review payroll indicators"
+      ],
+      "voice": [
+        "सैलरी स्ट्रक्चर सही होगा तभी पेरोल की समीक्षा आसान होगी। सैलरी कंपोनेंट और स्ट्रक्चर देखिए।",
+        "पेरोल रन शुरू करने से पहले इनपुट की जाँच करें।",
+        "अंतिम आंकड़े अपने एच आर और अकाउंट्स सलाहकार से सत्यापित करें।"
+      ],
+      "keywords": [
+        "salary components and structures",
+        "PeopleDesk Pro",
+        "HR payroll attendance software",
+        "HRMS India",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-07",
+      "style": "before-after",
+      "hook": "Salary day should not be spreadsheet day",
+      "feature": "Payroll runs and payslips",
+      "shots": [
+        "mobile-payslips",
+        "payroll",
+        "salary-structures",
+        "reports"
+      ],
+      "points": [
+        "Review employee payslips on mobile",
+        "Check payroll run periods",
+        "Check salary structures",
+        "Review reports"
+      ],
+      "voice": [
+        "सैलरी वाले दिन स्प्रेडशीट के पीछे मत भागिए। कर्मचारी अपने फोन पर प्रकाशित पेस्लिप देख सकता है।",
+        "एच आर टीम पेरोल रन के वास्तविक रिकॉर्ड की समीक्षा करती है।",
+        "सैलरी स्ट्रक्चर और रिपोर्ट की मानव समीक्षा करें।"
+      ],
+      "keywords": [
+        "payroll runs and payslips",
+        "PeopleDesk Pro",
+        "HR payroll attendance software",
+        "HRMS India",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-08",
+      "style": "myth-reveal",
+      "hook": "PF, ESI, PT: support, not automatic filing",
+      "feature": "Statutory records and compliance",
+      "shots": [
+        "compliance",
+        "tax",
+        "salary-structures",
+        "reports"
+      ],
+      "points": [
+        "Compliance overview and due dates",
+        "Income-tax module",
+        "Salary structure review",
+        "Reports for review"
+      ],
+      "voice": [
+        "पी एफ, ई एस आई और प्रोफेशनल टैक्स के रिकॉर्ड का सॉफ्टवेयर सपोर्ट देखिए।",
+        "वैधानिक दर और नियम अपने सी ए से सत्यापित करें।",
+        "यह सॉफ्टवेयर आपकी तरफ से ऑटोमैटिक रिटर्न फाइल नहीं करता।"
+      ],
+      "keywords": [
+        "statutory records and compliance",
+        "PeopleDesk Pro",
+        "HR payroll attendance software",
+        "HRMS India",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-09",
+      "style": "precision-zoom",
+      "hook": "Tax planning needs verified inputs",
+      "feature": "Income-tax review",
+      "shots": [
+        "tax",
+        "salary",
+        "payroll",
+        "reports"
+      ],
+      "points": [
+        "Income-tax module",
+        "Salary components",
+        "Payroll records",
+        "Review reports"
+      ],
+      "voice": [
+        "सैलरी पर टैक्स की समीक्षा के लिए सही इनपुट ज़रूरी हैं। इनकम टैक्स मॉड्यूल देखिए।",
+        "सैलरी और पेरोल रिकॉर्ड की जाँच करें।",
+        "टैक्स की अंतिम सलाह अपने योग्य सलाहकार से लें।"
+      ],
+      "keywords": [
+        "income-tax review",
+        "PeopleDesk Pro",
+        "HR payroll attendance software",
+        "HRMS India",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-10",
+      "style": "buyer-question",
+      "hook": "Exit day is not just a resignation letter",
+      "feature": "Exit and employee claims",
+      "shots": [
+        "exit",
+        "claims",
+        "employees",
+        "letters"
+      ],
+      "points": [
+        "Review exit records",
+        "Check claims workflow",
+        "Reference employee records",
+        "Review HR letters"
+      ],
+      "voice": [
+        "एग्ज़िट पर केवल रिज़ाइन लेटर नहीं, बाकी रिकॉर्ड भी ज़रूरी हैं। एग्ज़िट और क्लेम मॉड्यूल देखिए।",
+        "कर्मचारी का रिकॉर्ड और एच आर लेटर जाँचें।",
+        "फुल एंड फाइनल की राशि अपने नियम और सलाहकार के अनुसार सत्यापित करें।"
+      ],
+      "keywords": [
+        "exit and employee claims",
+        "PeopleDesk Pro",
+        "HR payroll attendance software",
+        "HRMS India",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-11",
+      "style": "sales-journey",
+      "hook": "Hire with a clear pipeline",
+      "feature": "Recruitment and careers",
+      "shots": [
+        "recruitment",
+        "careers",
+        "onboarding",
+        "employees"
+      ],
+      "points": [
+        "Review recruitment overview",
+        "Open public careers page",
+        "Review onboarding",
+        "Connect employee records"
+      ],
+      "voice": [
+        "भर्ती का हर चरण नज़र में रहे। रिक्रूटमेंट और करियर पेज देखिए।",
+        "जॉइनिंग के लिए ऑनबोर्डिंग का वर्कफ्लो है।",
+        "नया कर्मचारी बनने पर उसका रिकॉर्ड डायरेक्टरी में रखें।"
+      ],
+      "keywords": [
+        "recruitment and careers",
+        "PeopleDesk Pro",
+        "HR payroll attendance software",
+        "HRMS India",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-12",
+      "style": "timeline",
+      "hook": "The first day starts before day one",
+      "feature": "Onboarding and documents",
+      "shots": [
+        "onboarding",
+        "documents",
+        "letters",
+        "employees"
+      ],
+      "points": [
+        "Review onboarding tasks",
+        "Document expiry overview",
+        "Letter records",
+        "Employee directory"
+      ],
+      "voice": [
+        "नए कर्मचारी के पहले दिन की तैयारी पहले से कीजिए। ऑनबोर्डिंग वर्कफ्लो देखिए।",
+        "डॉक्यूमेंट और लेटर रिकॉर्ड को व्यवस्थित रखें।",
+        "कर्मचारी डायरेक्टरी से प्रक्रिया जोड़ें।"
+      ],
+      "keywords": [
+        "onboarding and documents",
+        "PeopleDesk Pro",
+        "HR payroll attendance software",
+        "HRMS India",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-13",
+      "style": "modular-mosaic",
+      "hook": "Goals and learning belong together",
+      "feature": "Performance and training",
+      "shots": [
+        "performance",
+        "learning",
+        "employees",
+        "reports"
+      ],
+      "points": [
+        "Review performance records",
+        "Open learning and training",
+        "Find employee records",
+        "Review reports"
+      ],
+      "voice": [
+        "परफॉर्मेंस और ट्रेनिंग को अलग-अलग फाइलों में क्यों रखें? गोल और लर्निंग मॉड्यूल देखिए।",
+        "कर्मचारी रिकॉर्ड से ट्रेनिंग की समीक्षा करें।",
+        "रिपोर्ट्स से टीम की योजना बनाएं।"
+      ],
+      "keywords": [
+        "performance and training",
+        "PeopleDesk Pro",
+        "HR payroll attendance software",
+        "HRMS India",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-14",
+      "style": "decision-matrix",
+      "hook": "Where are the laptop and HR ticket?",
+      "feature": "Assets and HR helpdesk",
+      "shots": [
+        "assets",
+        "helpdesk",
+        "employees",
+        "reports"
+      ],
+      "points": [
+        "Asset register",
+        "HR desk tickets",
+        "Employee records",
+        "Administrative reports"
+      ],
+      "voice": [
+        "लैपटॉप किसके पास है और एच आर टिकट कहाँ है? एसेट और हेल्पडेस्क मॉड्यूल देखिए।",
+        "एम्प्लॉयी रिकॉर्ड से संदर्भ समझिए।",
+        "रिपोर्ट के जरिए अपने रिकॉर्ड की समीक्षा करें।"
+      ],
+      "keywords": [
+        "assets and hr helpdesk",
+        "PeopleDesk Pro",
+        "HR payroll attendance software",
+        "HRMS India",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-15",
+      "style": "analytics-lens",
+      "hook": "Insights are signals, not verdicts",
+      "feature": "Smart HR and forecasts",
+      "shots": [
+        "smart-hr",
+        "forecast",
+        "dashboard",
+        "reports"
+      ],
+      "points": [
+        "Smart HR overview",
+        "Forecast review screens",
+        "Dashboard indicators",
+        "Review reports with context"
+      ],
+      "voice": [
+        "स्मार्ट एच आर के संकेत निर्णय नहीं हैं। फॉरकास्ट और डैशबोर्ड की जानकारी देखिए।",
+        "इन संकेतों की मानव समीक्षा करें।",
+        "किसी कर्मचारी के बारे में केवल एक स्कोर से फैसला न लें।"
+      ],
+      "keywords": [
+        "smart hr and forecasts",
+        "PeopleDesk Pro",
+        "HR payroll attendance software",
+        "HRMS India",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-16",
+      "style": "developer-inspect",
+      "hook": "Your HR data, on your own server",
+      "feature": "Privacy, security and self-hosting",
+      "shots": [
+        "setup",
+        "privacy",
+        "security",
+        "install-requirements"
+      ],
+      "points": [
+        "HR setup checklist",
+        "Privacy workflow",
+        "Security overview",
+        "Self-hosted installer requirements"
+      ],
+      "voice": [
+        "आपके कर्मचारियों का डेटा आपके सर्वर पर। पीपल डेस्क की सेटअप, प्राइवेसी और सिक्योरिटी स्क्रीन देखिए।",
+        "पी एच पी और डेटाबेस के इंस्टॉलर की ज़रूरतें जाँचें।",
+        "लाइव डोमेन के लिए खरीदी हुई लाइसेंस की ज़रूरत है।"
+      ],
+      "keywords": [
+        "privacy, security and self-hosting",
+        "PeopleDesk Pro",
+        "HR payroll attendance software",
+        "HRMS India",
+        "GetXTRA"
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "key": "short-01",
+      "style": "fast-kinetic",
+      "hook": "Attendance to payroll, quickly",
+      "feature": "HR day in action",
+      "shots": [
+        "attendance",
+        "payroll",
+        "reports"
+      ],
+      "points": [
+        "Review attendance",
+        "Review payroll runs",
+        "Inspect reports"
+      ],
+      "voice": [
+        "उपस्थिति से पेरोल तक का पीपल डेस्क वर्कफ्लो देखिए।",
+        "अटेंडेंस और पेरोल रिकॉर्ड अपने मॉड्यूल में हैं।",
+        "एच आर टीम रिपोर्ट की समीक्षा कर सकती है।"
+      ],
+      "keywords": [
+        "HR attendance payroll",
+        "PeopleDesk Pro"
+      ]
+    },
+    {
+      "key": "short-02",
+      "style": "myth-reveal",
+      "hook": "PF / ESI filing? Know the difference",
+      "feature": "Compliance tools and limits",
+      "shots": [
+        "compliance",
+        "tax",
+        "reports"
+      ],
+      "points": [
+        "Review due dates",
+        "Review income-tax inputs",
+        "Export and verify reports"
+      ],
+      "voice": [
+        "पी एफ और ई एस आई के रिकॉर्ड और मदद के टूल हैं। लेकिन सॉफ्टवेयर अपने आप रिटर्न फाइल नहीं करता।",
+        "अपने सी ए से नियम और फाइलिंग की जाँच करें।",
+        "पीपल डेस्क प्रो का असली डेमो देखें।"
+      ],
+      "keywords": [
+        "HR statutory compliance tools",
+        "PF ESI payroll",
+        "PeopleDesk Pro"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "key": "post-01",
+      "style": "data",
+      "hook": "Payroll se pehle… data kahan hai?",
+      "feature": "Your HR command centre field guide",
+      "points": [
+        "See headcount and payroll overview",
+        "Review the employee directory",
+        "Check attendance records",
+        "Open payroll runs",
+        "Explore the actual HR module"
+      ],
+      "shots": [
+        "dashboard",
+        "employees",
+        "attendance",
+        "payroll"
+      ],
+      "keywords": [
+        "your hr command centre",
+        "PeopleDesk Pro",
+        "HR payroll attendance software",
+        "HRMS India",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "dashboard",
+        "dashboard",
+        "employees",
+        "attendance",
+        "payroll",
+        "payroll",
+        "payroll"
+      ],
+      "slide_notes": [
+        "Headcount, joiners and payroll cost are overview indicators.",
+        "Employee records are searchable by organization and status.",
+        "Attendance review follows date, company and role scope.",
+        "Payroll runs organize processing periods and their status.",
+        "Read payroll runs alongside the dashboard; sample totals are not business results."
+      ]
+    },
+    {
+      "key": "post-02",
+      "style": "people",
+      "hook": "Every employee. A clear organisation.",
+      "feature": "Employee and organisation records field guide",
+      "points": [
+        "Company and department structure",
+        "Visual organisation chart",
+        "Search employee records",
+        "HR letters and templates",
+        "Explore the actual HR module"
+      ],
+      "shots": [
+        "org",
+        "org-chart",
+        "employees",
+        "letters"
+      ],
+      "keywords": [
+        "employee and organisation records",
+        "PeopleDesk Pro",
+        "HR payroll attendance software",
+        "HRMS India",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "org",
+        "org",
+        "org-chart",
+        "employees",
+        "letters",
+        "letters",
+        "letters"
+      ],
+      "slide_notes": [
+        "Companies and departments form the underlying HR structure.",
+        "The org chart shows reporting relationships where configured.",
+        "Employee directory filters are useful for large teams.",
+        "Letters and templates belong in the HR records.",
+        "Review access to letters and records before distributing them."
+      ]
+    },
+    {
+      "key": "post-03",
+      "style": "blueprint",
+      "hook": "Punch records without the guesswork",
+      "feature": "Attendance capture and devices field guide",
+      "points": [
+        "Review time punches",
+        "Configure supported devices",
+        "Review attendance by date",
+        "Set shift records",
+        "Explore the actual HR module"
+      ],
+      "shots": [
+        "time-punches",
+        "devices",
+        "attendance",
+        "shifts"
+      ],
+      "keywords": [
+        "attendance capture and devices",
+        "PeopleDesk Pro",
+        "HR payroll attendance software",
+        "HRMS India",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "time-punches",
+        "time-punches",
+        "devices",
+        "attendance",
+        "shifts",
+        "shifts",
+        "shifts"
+      ],
+      "slide_notes": [
+        "Punch list records incoming clock events and source.",
+        "Compatible ADMS devices require your own configuration.",
+        "Attendance records should be reviewed for exceptions.",
+        "Shift planning sets the expected work schedule.",
+        "Make sure punches and shift timings agree before payroll."
+      ]
+    },
+    {
+      "key": "post-04",
+      "style": "timeline",
+      "hook": "Shift badli, attendance ka kya?",
+      "feature": "Shifts and roster field guide",
+      "points": [
+        "Define working shifts",
+        "Review roster by team",
+        "Check attendance",
+        "Inspect source punch records",
+        "Explore the actual HR module"
+      ],
+      "shots": [
+        "shifts",
+        "roster",
+        "attendance",
+        "time-punches"
+      ],
+      "keywords": [
+        "shifts and roster",
+        "PeopleDesk Pro",
+        "HR payroll attendance software",
+        "HRMS India",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "shifts",
+        "shifts",
+        "roster",
+        "attendance",
+        "time-punches",
+        "time-punches",
+        "time-punches"
+      ],
+      "slide_notes": [
+        "Shifts describe working times, breaks and attendance rules.",
+        "Roster review supports assigned teams and periods.",
+        "Attendance shows daily status against the schedule.",
+        "Punches provide source clock records.",
+        "Use the punch list to investigate exceptions rather than guessing."
+      ]
+    },
+    {
+      "key": "post-05",
+      "style": "editorial",
+      "hook": "Leave approvals without chasing messages",
+      "feature": "Leave management field guide",
+      "points": [
+        "Review leave requests",
+        "Employee leave on the phone",
+        "Review calendar",
+        "Find employee record",
+        "Explore the actual HR module"
+      ],
+      "shots": [
+        "leave",
+        "leave-balances",
+        "leave-calendar",
+        "employees",
+        "mobile-leave"
+      ],
+      "keywords": [
+        "leave management",
+        "PeopleDesk Pro",
+        "HR payroll attendance software",
+        "HRMS India",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "leave",
+        "leave",
+        "mobile-leave",
+        "leave-calendar",
+        "employees",
+        "employees",
+        "employees"
+      ],
+      "slide_notes": [
+        "Leave requests have their own workflow and status.",
+        "The employee can review permitted leave records in the actual mobile browser portal.",
+        "The leave calendar shows relevant dates.",
+        "The employee directory connects requests to the right person.",
+        "Consider authorized role scope when reviewing leave records."
+      ]
+    },
+    {
+      "key": "post-06",
+      "style": "checklist",
+      "hook": "Salary structure first. Payroll second.",
+      "feature": "Salary components and structures field guide",
+      "points": [
+        "Review earnings and deductions",
+        "Check salary structures",
+        "Open payroll runs",
+        "Review payroll indicators",
+        "Explore the actual HR module"
+      ],
+      "shots": [
+        "salary",
+        "salary-structures",
+        "payroll",
+        "dashboard"
+      ],
+      "keywords": [
+        "salary components and structures",
+        "PeopleDesk Pro",
+        "HR payroll attendance software",
+        "HRMS India",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "salary",
+        "salary",
+        "salary-structures",
+        "payroll",
+        "dashboard",
+        "dashboard",
+        "dashboard"
+      ],
+      "slide_notes": [
+        "Salary components represent configured earnings and deductions.",
+        "Structures group the salary items for employee assignments.",
+        "Payroll runs use configured data and reviewed inputs.",
+        "Dashboard figures give a high-level view of payroll cost.",
+        "Always reconcile the payroll output with approved inputs."
+      ]
+    },
+    {
+      "key": "post-07",
+      "style": "decision",
+      "hook": "Salary day should not be spreadsheet day",
+      "feature": "Payroll runs and payslips field guide",
+      "points": [
+        "Review payroll run list",
+        "Employee payslips on mobile",
+        "Inspect payroll reports",
+        "Review dashboard totals",
+        "Explore the actual HR module"
+      ],
+      "shots": [
+        "payroll",
+        "salary-structures",
+        "reports",
+        "dashboard",
+        "mobile-payslips"
+      ],
+      "keywords": [
+        "payroll runs and payslips",
+        "PeopleDesk Pro",
+        "HR payroll attendance software",
+        "HRMS India",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "payroll",
+        "payroll",
+        "mobile-payslips",
+        "reports",
+        "dashboard",
+        "dashboard",
+        "dashboard"
+      ],
+      "slide_notes": [
+        "Review run periods and statuses before proceeding.",
+        "Published payslips are visible month-by-month in the responsive employee browser portal.",
+        "Reports support reconciliation and review.",
+        "Dashboard summarises payroll-related indicators.",
+        "The payroll workflow does not replace approval and banking checks."
+      ]
+    },
+    {
+      "key": "post-08",
+      "style": "myth",
+      "hook": "PF, ESI, PT: support, not automatic filing",
+      "feature": "Statutory records and compliance field guide",
+      "points": [
+        "Compliance overview and due dates",
+        "Income-tax module",
+        "Salary structure review",
+        "Reports for review",
+        "Explore the actual HR module"
+      ],
+      "shots": [
+        "compliance",
+        "tax",
+        "salary-structures",
+        "reports"
+      ],
+      "keywords": [
+        "statutory records and compliance",
+        "PeopleDesk Pro",
+        "HR payroll attendance software",
+        "HRMS India",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "compliance",
+        "compliance",
+        "tax",
+        "salary-structures",
+        "reports",
+        "reports",
+        "reports"
+      ],
+      "slide_notes": [
+        "Compliance calendar and statutory records support review.",
+        "Income-tax module depends on applicable rules and configured data.",
+        "Salary structures require review against current statutory requirements.",
+        "Reports and files support your adviser; filing is separate.",
+        "PeopleDesk Pro does not automatically file statutory returns."
+      ]
+    },
+    {
+      "key": "post-09",
+      "style": "technical",
+      "hook": "Tax planning needs verified inputs",
+      "feature": "Income-tax review field guide",
+      "points": [
+        "Income-tax module",
+        "Salary components",
+        "Payroll records",
+        "Review reports",
+        "Explore the actual HR module"
+      ],
+      "shots": [
+        "tax",
+        "salary",
+        "payroll",
+        "reports"
+      ],
+      "keywords": [
+        "income-tax review",
+        "PeopleDesk Pro",
+        "HR payroll attendance software",
+        "HRMS India",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "tax",
+        "tax",
+        "salary",
+        "payroll",
+        "reports",
+        "reports",
+        "reports"
+      ],
+      "slide_notes": [
+        "Tax records support review of salary-tax inputs.",
+        "Salary components should reflect approved organization settings.",
+        "Review payroll records before checking tax figures.",
+        "Reports can support reconciliation and adviser review.",
+        "Tax calculations and filing responsibilities remain human-reviewed."
+      ]
+    },
+    {
+      "key": "post-10",
+      "style": "faq",
+      "hook": "Exit day is not just a resignation letter",
+      "feature": "Exit and employee claims field guide",
+      "points": [
+        "Review exit records",
+        "Check claims workflow",
+        "Reference employee records",
+        "Review HR letters",
+        "Explore the actual HR module"
+      ],
+      "shots": [
+        "exit",
+        "claims",
+        "employees",
+        "letters"
+      ],
+      "keywords": [
+        "exit and employee claims",
+        "PeopleDesk Pro",
+        "HR payroll attendance software",
+        "HRMS India",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "exit",
+        "exit",
+        "claims",
+        "employees",
+        "letters",
+        "letters",
+        "letters"
+      ],
+      "slide_notes": [
+        "Exit records organize employee separation workflow.",
+        "Claims and loans need the appropriate approval process.",
+        "Employee directory provides the relevant employment context.",
+        "Letters have controlled records and templates.",
+        "Check final settlement rules with your HR and legal adviser."
+      ]
+    },
+    {
+      "key": "post-11",
+      "style": "campaign",
+      "hook": "Hire with a clear pipeline",
+      "feature": "Recruitment and careers field guide",
+      "points": [
+        "Review recruitment overview",
+        "Open public careers page",
+        "Review onboarding",
+        "Connect employee records",
+        "Explore the actual HR module"
+      ],
+      "shots": [
+        "recruitment",
+        "careers",
+        "onboarding",
+        "employees"
+      ],
+      "keywords": [
+        "recruitment and careers",
+        "PeopleDesk Pro",
+        "HR payroll attendance software",
+        "HRMS India",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "recruitment",
+        "recruitment",
+        "careers",
+        "onboarding",
+        "employees",
+        "employees",
+        "employees"
+      ],
+      "slide_notes": [
+        "Recruitment overview brings hiring records together.",
+        "The public careers page is part of the product.",
+        "Onboarding tracks joining workflow and tasks.",
+        "Employee directory organizes activated staff records.",
+        "Review permissions and consent when handling candidate information."
+      ]
+    },
+    {
+      "key": "post-12",
+      "style": "tour",
+      "hook": "The first day starts before day one",
+      "feature": "Onboarding and documents field guide",
+      "points": [
+        "Review onboarding tasks",
+        "Document expiry overview",
+        "Letter records",
+        "Employee directory",
+        "Explore the actual HR module"
+      ],
+      "shots": [
+        "onboarding",
+        "documents",
+        "letters",
+        "employees"
+      ],
+      "keywords": [
+        "onboarding and documents",
+        "PeopleDesk Pro",
+        "HR payroll attendance software",
+        "HRMS India",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "onboarding",
+        "onboarding",
+        "documents",
+        "letters",
+        "employees",
+        "employees",
+        "employees"
+      ],
+      "slide_notes": [
+        "Onboarding is a separate task workflow.",
+        "Document expiry records surface time-sensitive review work.",
+        "Letters can be managed using templates and record history.",
+        "Employee records hold the joining context.",
+        "Do not place real identity documents in a public demo."
+      ]
+    },
+    {
+      "key": "post-13",
+      "style": "showcase",
+      "hook": "Goals and learning belong together",
+      "feature": "Performance and training field guide",
+      "points": [
+        "Review performance records",
+        "Open learning and training",
+        "Find employee records",
+        "Review reports",
+        "Explore the actual HR module"
+      ],
+      "shots": [
+        "performance",
+        "learning",
+        "employees",
+        "reports"
+      ],
+      "keywords": [
+        "performance and training",
+        "PeopleDesk Pro",
+        "HR payroll attendance software",
+        "HRMS India",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "performance",
+        "performance",
+        "learning",
+        "employees",
+        "reports",
+        "reports",
+        "reports"
+      ],
+      "slide_notes": [
+        "Performance records organize goals and review workflow.",
+        "Learning module tracks training-related records.",
+        "The directory links employees with their organization.",
+        "Reports support team planning.",
+        "Use human judgment for performance decisions, not a single metric."
+      ]
+    },
+    {
+      "key": "post-14",
+      "style": "tips",
+      "hook": "Where are the laptop and HR ticket?",
+      "feature": "Assets and HR helpdesk field guide",
+      "points": [
+        "Asset register",
+        "HR desk tickets",
+        "Employee records",
+        "Administrative reports",
+        "Explore the actual HR module"
+      ],
+      "shots": [
+        "assets",
+        "helpdesk",
+        "employees",
+        "reports"
+      ],
+      "keywords": [
+        "assets and hr helpdesk",
+        "PeopleDesk Pro",
+        "HR payroll attendance software",
+        "HRMS India",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "assets",
+        "assets",
+        "helpdesk",
+        "employees",
+        "reports",
+        "reports",
+        "reports"
+      ],
+      "slide_notes": [
+        "Asset register keeps track of company equipment.",
+        "Helpdesk organizes internal HR queries.",
+        "Employee records provide the assigned-person context.",
+        "Reports support reviewing outstanding records.",
+        "Restrict access to sensitive employee and ticket information."
+      ]
+    },
+    {
+      "key": "post-15",
+      "style": "calm",
+      "hook": "Insights are signals, not verdicts",
+      "feature": "Smart HR and forecasts field guide",
+      "points": [
+        "Smart HR overview",
+        "Forecast review screens",
+        "Dashboard indicators",
+        "Review reports with context",
+        "Explore the actual HR module"
+      ],
+      "shots": [
+        "smart-hr",
+        "forecast",
+        "dashboard",
+        "reports"
+      ],
+      "keywords": [
+        "smart hr and forecasts",
+        "PeopleDesk Pro",
+        "HR payroll attendance software",
+        "HRMS India",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "smart-hr",
+        "smart-hr",
+        "forecast",
+        "dashboard",
+        "reports",
+        "reports",
+        "reports"
+      ],
+      "slide_notes": [
+        "Smart HR findings are configurable indicators, not automatic decisions.",
+        "Forecasts are estimates based on available configured data.",
+        "Dashboard indicators should be read in context.",
+        "Reports support human review of business data.",
+        "Review employment decisions fairly and do not rely on one score."
+      ]
+    },
+    {
+      "key": "post-16",
+      "style": "brand",
+      "hook": "Your HR data, on your own server",
+      "feature": "Privacy, security and self-hosting field guide",
+      "points": [
+        "HR setup checklist",
+        "Privacy workflow",
+        "Security overview",
+        "Self-hosted installer requirements",
+        "Explore the actual HR module"
+      ],
+      "shots": [
+        "setup",
+        "privacy",
+        "security",
+        "install-requirements"
+      ],
+      "keywords": [
+        "privacy, security and self-hosting",
+        "PeopleDesk Pro",
+        "HR payroll attendance software",
+        "HRMS India",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "setup",
+        "setup",
+        "privacy",
+        "security",
+        "install-requirements",
+        "install-requirements",
+        "install-requirements"
+      ],
+      "slide_notes": [
+        "The HR setup page lists initial organization tasks.",
+        "Privacy workflows support authorized data handling.",
+        "Security screens support reviewing protection settings.",
+        "Installer checks the PHP and database requirements.",
+        "Live deployments require the purchased licence and secure hosting."
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "key": "story-01",
+      "style": "urgent-story",
+      "hook": "HR dashboard check",
+      "feature": "People and cost overview",
+      "shots": [
+        "dashboard",
+        "employees"
+      ],
+      "points": [
+        "Review headcount",
+        "Employee directory"
+      ],
+      "voice": [
+        "एच आर डैशबोर्ड पर आज का हेडकाउंट देखिए।",
+        "पीपल डेस्क प्रो का डेमो खोलिए।"
+      ],
+      "keywords": [
+        "HR dashboard"
+      ]
+    },
+    {
+      "key": "story-02",
+      "style": "technical-story",
+      "hook": "My payslip, on my phone",
+      "feature": "Employee mobile self-service",
+      "shots": [
+        "mobile-dashboard",
+        "mobile-payslips"
+      ],
+      "points": [
+        "Employee dashboard",
+        "Published monthly payslips"
+      ],
+      "voice": [
+        "कर्मचारी अपने फोन पर अपना एच आर डैशबोर्ड देख सकता है।",
+        "प्रकाशित पेस्लिप की सूची भी मोबाइल पोर्टल पर मिलती है।"
+      ],
+      "keywords": [
+        "mobile employee self service",
+        "HR payslip portal"
+      ]
+    }
+  ],
+  "long": [
+    {
+      "key": "video",
+      "title": "PeopleDesk Pro v10.0.0 Full HRMS Demo | Attendance, Payroll, Recruitment & HR Reports",
+      "description": "Real browser screen recording of released PeopleDesk Pro v10.0.0, using an isolated fictional company demo. See employee records, attendance, leave, salary, payroll, recruitment, HR operations, privacy and reports. Statutory fields help with review; the software does not file returns automatically and does not replace professional advice.",
+      "keywords": [
+        "PeopleDesk Pro",
+        "HRMS PHP",
+        "attendance payroll management",
+        "Indian HR software",
+        "GetXTRA"
+      ],
+      "chapters": [
+        [
+          "dashboard",
+          "HR dashboard",
+          "पीपल डेस्क प्रो दस दशमलव शून्य दशमलव शून्य का असली लोकल डेमो। यहाँ एच आर डैशबोर्ड और कंपनी के संकेतक देखिए।"
+        ],
+        [
+          "org",
+          "Organisation structure",
+          "कंपनी, शाखा, विभाग और संगठन की संरचना के लिए यह सेटअप है।"
+        ],
+        [
+          "org-chart",
+          "Organisation chart",
+          "ऑर्ग चार्ट में रिपोर्टिंग संरचना की समीक्षा करें।"
+        ],
+        [
+          "employees",
+          "Employee directory",
+          "कर्मचारी सूची, खोज और फ़िल्टर से रिकॉर्ड ढूँढें।"
+        ],
+        [
+          "letters",
+          "HR letters",
+          "एच आर लेटर रिकॉर्ड और टेम्पलेट के विकल्प देखें।"
+        ],
+        [
+          "documents",
+          "Document expiries",
+          "समय सीमा वाले डॉक्यूमेंट का रिकॉर्ड समीक्षा के लिए उपलब्ध है।"
+        ],
+        [
+          "time-punches",
+          "Time capture",
+          "टाइम पंच की सूची से दर्ज उपस्थिति के स्रोत देखें।"
+        ],
+        [
+          "devices",
+          "Attendance devices",
+          "समर्थित डिवाइस की कॉन्फ़िगरेशन के लिए अलग स्क्रीन है।"
+        ],
+        [
+          "attendance",
+          "Attendance register",
+          "दिन और कंपनी के अनुसार उपस्थिति की समीक्षा करें।"
+        ],
+        [
+          "roster",
+          "Team roster",
+          "टीम के रोस्टर में काम की योजना देखिए।"
+        ],
+        [
+          "shifts",
+          "Shift planning",
+          "शिफ्ट सेटिंग्स में काम के समय को व्यवस्थित करें।"
+        ],
+        [
+          "leave",
+          "Leave requests",
+          "छुट्टी की रिक्वेस्ट और स्थिति का रिकॉर्ड।"
+        ],
+        [
+          "leave-calendar",
+          "Leave calendar",
+          "कैलेंडर से छुट्टी की समयावधि की समीक्षा।"
+        ],
+        [
+          "leave-balances",
+          "Leave balances",
+          "लीव बैलेंस का अलग रिकॉर्ड है।"
+        ],
+        [
+          "salary",
+          "Salary components",
+          "अर्निंग और डिडक्शन के कॉन्फ़िगरेशन की स्क्रीन।"
+        ],
+        [
+          "salary-structures",
+          "Salary structures",
+          "कर्मचारी के सैलरी स्ट्रक्चर की समीक्षा करें।"
+        ],
+        [
+          "payroll",
+          "Payroll runs",
+          "पेरोल रन और संबंधित रिकॉर्ड का मॉड्यूल।"
+        ],
+        [
+          "compliance",
+          "Statutory compliance",
+          "वैधानिक रिकॉर्ड और कैलेंडर में मदद। फाइलिंग अपने विशेषज्ञ से कराएं।"
+        ],
+        [
+          "tax",
+          "Income tax review",
+          "इनकम टैक्स से जुड़े इनपुट और रिपोर्ट की समीक्षा करें।"
+        ],
+        [
+          "exit",
+          "Exit records",
+          "एग्ज़िट और फुल एंड फाइनल की प्रक्रिया का रिकॉर्ड।"
+        ],
+        [
+          "claims",
+          "Employee claims",
+          "क्लेम और लोन के रिकॉर्ड की समीक्षा का मॉड्यूल।"
+        ],
+        [
+          "recruitment",
+          "Recruitment",
+          "भर्ती के चरण और रिक्तियों का रिकॉर्ड।"
+        ],
+        [
+          "onboarding",
+          "Onboarding",
+          "जॉइनिंग टास्क और नए कर्मचारी का वर्कफ्लो।"
+        ],
+        [
+          "performance",
+          "Performance",
+          "गोल और प्रदर्शन से जुड़े रिकॉर्ड की समीक्षा करें।"
+        ],
+        [
+          "learning",
+          "Learning and development",
+          "ट्रेनिंग और लर्निंग रिकॉर्ड का मॉड्यूल।"
+        ],
+        [
+          "assets",
+          "Asset register",
+          "कर्मचारियों को दिए गए एसेट का रिकॉर्ड।"
+        ],
+        [
+          "helpdesk",
+          "HR helpdesk",
+          "एच आर टिकट और संवाद के रिकॉर्ड देखिए।"
+        ],
+        [
+          "smart-hr",
+          "Smart HR findings",
+          "स्मार्ट एच आर संकेत देता है, मानव निर्णय का विकल्प नहीं।"
+        ],
+        [
+          "forecast",
+          "Forecast review",
+          "फॉरकास्ट को अनुमान मानकर अपने बिज़नेस संदर्भ में समीक्षा करें।"
+        ],
+        [
+          "reports",
+          "HR reports",
+          "कर्मचारी, समय और पेरोल की अलग रिपोर्ट उपलब्ध हैं।"
+        ],
+        [
+          "privacy",
+          "Privacy workflow",
+          "अनुमति और डेटा संरक्षण से संबंधित कार्यप्रवाह।"
+        ],
+        [
+          "security",
+          "Security overview",
+          "सिक्योरिटी की स्थिति और संगठन की सेटिंग्स देखें।"
+        ],
+        [
+          "setup",
+          "HR setup checklist",
+          "अपनी कंपनी की जरूरी सेटिंग्स और पहले दिन की चेकलिस्ट।"
+        ],
+        [
+          "careers",
+          "Careers page",
+          "सार्वजनिक करियर पेज से भर्ती की जानकारी देखी जा सकती है।"
+        ],
+        [
+          "website",
+          "Public website",
+          "यह पीपल डेस्क प्रो की वास्तविक लोकल डेमो वेबसाइट है।"
+        ],
+        [
+          "mobile-dashboard",
+          "Employee self-service on phone",
+          "ये मोबाइल ब्राउज़र पर कर्मचारी का वास्तविक पोर्टल है। उसका अपना डैशबोर्ड और अनुमत डेटा दिखाई देता है।"
+        ],
+        [
+          "mobile-attendance",
+          "My attendance on mobile",
+          "कर्मचारी अपने मोबाइल पर अपनी उपस्थिति की समीक्षा कर सकता है।"
+        ],
+        [
+          "mobile-leave",
+          "My leave on mobile",
+          "मोबाइल पोर्टल से अपनी छुट्टी की जानकारी और रिक्वेस्ट का विकल्प देख सकता है।"
+        ],
+        [
+          "mobile-payslips",
+          "Published payslips on mobile",
+          "प्रकाशित पेस्लिप की महीनेवार सूची कर्मचारी के मोबाइल पोर्टल पर मौजूद है।"
+        ]
+      ]
+    },
+    {
+      "key": "video-02",
+      "title": "PeopleDesk Pro v10.0.0 Real Installation Tutorial | PHP & MariaDB HRMS Setup",
+      "description": "Fresh actual install of the released PeopleDesk Pro package in an isolated PHP 8.4 and MariaDB environment. Requirements, database, site and admin, optional email, licence, completion and first sign-in. Local test skip is built in; live deployment requires the purchased licence, secure hosting and proper configuration.",
+      "keywords": [
+        "PeopleDesk installation",
+        "HRMS PHP install",
+        "MariaDB HR software",
+        "cPanel HRMS",
+        "GetXTRA"
+      ],
+      "chapters": [
+        [
+          "install-requirements",
+          "Hosting and PHP",
+          "डाउनलोड में शामिल पीपल डेस्क प्रो ज़िप निकालिए। असली इंस्टॉलर पी एच पी और आवश्यक एक्सटेंशन की जाँच करता है।"
+        ],
+        [
+          "install-database",
+          "Connect database",
+          "अपने होस्टिंग पैनल में खाली माय एस क्यू एल या मारिया डी बी डेटाबेस और यूज़र बनाएं। असली कनेक्शन फॉर्म देखिए।"
+        ],
+        [
+          "install-site",
+          "Site and admin",
+          "साइट का नाम, एड्रेस, भाषा और अपना एडमिन अकाउंट सेट करें। डेमो में केवल टेस्ट रिकॉर्ड हैं।"
+        ],
+        [
+          "install-mail",
+          "Optional mail setup",
+          "अपना एस एम टी पी बाद में सेट कर सकते हैं। लोकल डेमो में कोई ई मेल नहीं भेजा जा रहा।"
+        ],
+        [
+          "install-license",
+          "Licence",
+          "लाइव साइट पर अपनी खरीदी हुई लाइसेंस एक्टिवेट करें। स्किप केवल इस लोकल टेस्ट कंप्यूटर पर है।"
+        ],
+        [
+          "install-done",
+          "Installation completed",
+          "इंस्टॉलेशन पूरा हुआ। वास्तविक होस्टिंग पर गाइड के अनुसार क्रॉन और एच टी टी पी एस सेट करें तथा इंस्टॉलर हटाएं।"
+        ],
+        [
+          "install-login",
+          "Admin sign-in",
+          "अपने बनाए एडमिन अकाउंट से लॉग इन करें। डेमो अकाउंट केवल टेस्ट के लिए हैं।"
+        ],
+        [
+          "install-first-dashboard",
+          "First admin dashboard",
+          "इंस्टॉल होने के बाद ये वास्तविक एडमिन पैनल है। कंपनी सेटअप और एच आर मॉड्यूल में जाएं।"
+        ]
+      ]
+    }
+  ],
+  "pack": {
+    "version": 1,
+    "folder": "hr-management-system-pro",
+    "items": [
+      {
+        "no": 1,
+        "key": "video",
+        "kind": "video",
+        "feature": "Actual native HR features walkthrough"
+      },
+      {
+        "no": 2,
+        "key": "short-01",
+        "kind": "short",
+        "feature": "HR day in action"
+      },
+      {
+        "no": 3,
+        "key": "short-02",
+        "kind": "short",
+        "feature": "Compliance tools and limits"
+      },
+      {
+        "no": 4,
+        "key": "reel-01",
+        "kind": "reel",
+        "feature": "Your HR command centre"
+      },
+      {
+        "no": 5,
+        "key": "reel-02",
+        "kind": "reel",
+        "feature": "Employee and organisation records"
+      },
+      {
+        "no": 6,
+        "key": "reel-03",
+        "kind": "reel",
+        "feature": "Attendance capture and devices"
+      },
+      {
+        "no": 7,
+        "key": "reel-04",
+        "kind": "reel",
+        "feature": "Shifts and roster"
+      },
+      {
+        "no": 8,
+        "key": "reel-05",
+        "kind": "reel",
+        "feature": "Leave management"
+      },
+      {
+        "no": 9,
+        "key": "reel-06",
+        "kind": "reel",
+        "feature": "Salary components and structures"
+      },
+      {
+        "no": 10,
+        "key": "reel-07",
+        "kind": "reel",
+        "feature": "Payroll runs and payslips"
+      },
+      {
+        "no": 11,
+        "key": "reel-08",
+        "kind": "reel",
+        "feature": "Statutory records and compliance"
+      },
+      {
+        "no": 12,
+        "key": "post-01",
+        "kind": "post",
+        "feature": "Your HR command centre field guide"
+      },
+      {
+        "no": 13,
+        "key": "post-02",
+        "kind": "post",
+        "feature": "Employee and organisation records field guide"
+      },
+      {
+        "no": 14,
+        "key": "post-03",
+        "kind": "post",
+        "feature": "Attendance capture and devices field guide"
+      },
+      {
+        "no": 15,
+        "key": "post-04",
+        "kind": "post",
+        "feature": "Shifts and roster field guide"
+      },
+      {
+        "no": 16,
+        "key": "post-05",
+        "kind": "post",
+        "feature": "Leave management field guide"
+      },
+      {
+        "no": 17,
+        "key": "post-06",
+        "kind": "post",
+        "feature": "Salary components and structures field guide"
+      },
+      {
+        "no": 18,
+        "key": "post-07",
+        "kind": "post",
+        "feature": "Payroll runs and payslips field guide"
+      },
+      {
+        "no": 19,
+        "key": "post-08",
+        "kind": "post",
+        "feature": "Statutory records and compliance field guide"
+      },
+      {
+        "no": 20,
+        "key": "video-02",
+        "kind": "video",
+        "feature": "Fresh native installation recording"
+      },
+      {
+        "no": 21,
+        "key": "reel-09",
+        "kind": "reel",
+        "feature": "Income-tax review"
+      },
+      {
+        "no": 22,
+        "key": "reel-10",
+        "kind": "reel",
+        "feature": "Exit and employee claims"
+      },
+      {
+        "no": 23,
+        "key": "reel-11",
+        "kind": "reel",
+        "feature": "Recruitment and careers"
+      },
+      {
+        "no": 24,
+        "key": "reel-12",
+        "kind": "reel",
+        "feature": "Onboarding and documents"
+      },
+      {
+        "no": 25,
+        "key": "reel-13",
+        "kind": "reel",
+        "feature": "Performance and training"
+      },
+      {
+        "no": 26,
+        "key": "reel-14",
+        "kind": "reel",
+        "feature": "Assets and HR helpdesk"
+      },
+      {
+        "no": 27,
+        "key": "reel-15",
+        "kind": "reel",
+        "feature": "Smart HR and forecasts"
+      },
+      {
+        "no": 28,
+        "key": "reel-16",
+        "kind": "reel",
+        "feature": "Privacy, security and self-hosting"
+      },
+      {
+        "no": 29,
+        "key": "post-09",
+        "kind": "post",
+        "feature": "Income-tax review field guide"
+      },
+      {
+        "no": 30,
+        "key": "post-10",
+        "kind": "post",
+        "feature": "Exit and employee claims field guide"
+      },
+      {
+        "no": 31,
+        "key": "post-11",
+        "kind": "post",
+        "feature": "Recruitment and careers field guide"
+      },
+      {
+        "no": 32,
+        "key": "post-12",
+        "kind": "post",
+        "feature": "Onboarding and documents field guide"
+      },
+      {
+        "no": 33,
+        "key": "post-13",
+        "kind": "post",
+        "feature": "Performance and training field guide"
+      },
+      {
+        "no": 34,
+        "key": "post-14",
+        "kind": "post",
+        "feature": "Assets and HR helpdesk field guide"
+      },
+      {
+        "no": 35,
+        "key": "post-15",
+        "kind": "post",
+        "feature": "Smart HR and forecasts field guide"
+      },
+      {
+        "no": 36,
+        "key": "post-16",
+        "kind": "post",
+        "feature": "Privacy, security and self-hosting field guide"
+      },
+      {
+        "no": 37,
+        "key": "story-01",
+        "kind": "story",
+        "feature": "People and cost overview"
+      },
+      {
+        "no": 38,
+        "key": "story-02",
+        "kind": "story",
+        "feature": "Employee mobile self-service"
+      }
+    ]
+  }
+}
