@@ -1,0 +1,39 @@
+name: ChatBox Pro cinematic concept V2 real logo
+on:
+  push:
+    branches: [concept/chatbox-no-footage-v2-20270101]
+    paths: ['.github/workflows/chatbox-cinematic-concept-v2.yml']
+permissions:
+  contents: read
+jobs:
+  render:
+    if: github.repository == 'getxtra-checks/getxtra-marketing-kit'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify authentic released brand asset
+        working-directory: concept/chatbox-no-footage-v2
+        run: |
+          echo 'd54d1a5c4eb8c95051d4225e2e93f2a20975111250bcb1a26271cc42e0c2eaac  brand/logo-dark.png' | sha256sum -c -
+          echo '2f62147d48713ca34c1447e932be71398158288e5e5a52a7266c76733a3fa1a2  brand/favicon-512.png' | sha256sum -c -
+      - run: |
+          python -m pip install --quiet edge-tts pillow numpy
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+      - name: Render cinematic concept art, original motion, Madhur voice and branded CTA
+        env:
+          PACK_OUTPUT: ${{ runner.temp }}/concept
+          PYTHONUNBUFFERED: '1'
+        run: python concept/chatbox-no-footage-v2/render.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chatbox-cinematic-no-footage-v2
+          path: ${{ runner.temp }}/concept/
+          if-no-files-found: error
+          retention-days: 7
