@@ -521,11 +521,11 @@
       "hook": "Stop losing useful enquiries",
       "feature": "Shared inbox guide",
       "points": [
-        "Inbox review",
-        "Assign to teammates",
-        "Use canned replies",
-        "Check follow-up",
-        "Open real demo"
+        "Review conversations",
+        "Team roles and access",
+        "Organise contact records",
+        "Review follow-up in inbox",
+        "Open the actual demo"
       ],
       "shots": [
         "inbox",
@@ -537,7 +537,23 @@
         "chatbox pro",
         "getxtra"
       ],
-      "slide_count": 7
+      "slide_count": 7,
+      "slide_shots": [
+        "inbox",
+        "inbox",
+        "team",
+        "contacts",
+        "inbox",
+        "public-home",
+        "inbox"
+      ],
+      "slide_notes": [
+        "Review incoming and active conversations in the shared inbox.",
+        "Give staff appropriate workspace access and roles.",
+        "Find customer history through organised contact records.",
+        "Return to conversations that need human attention.",
+        "See the actual software before choosing."
+      ]
     },
     {
       "key": "post-02",
@@ -561,7 +577,23 @@
         "chatbox pro",
         "getxtra"
       ],
-      "slide_count": 7
+      "slide_count": 7,
+      "slide_shots": [
+        "install-requirements",
+        "install-requirements",
+        "install-database",
+        "node-setup",
+        "cron-setup",
+        "cpanel-setup",
+        "install-requirements"
+      ],
+      "slide_notes": [
+        "Check server extensions before installing the package.",
+        "Use a fresh MySQL 8 database and authorised database user.",
+        "Use supported Node.js for the WhatsApp bot setup.",
+        "Choose the documented cron path or VPS PM2, never both.",
+        "Check hosting prerequisites in the setup guide."
+      ]
     },
     {
       "key": "post-03",
@@ -572,8 +604,8 @@
         "Open dashboard",
         "Review conversations",
         "Find contact records",
-        "Check orders",
-        "Use relevant follow-up"
+        "Check order records",
+        "Review lead stages"
       ],
       "shots": [
         "workspace-dashboard",
@@ -585,7 +617,23 @@
         "chatbox pro",
         "getxtra"
       ],
-      "slide_count": 7
+      "slide_count": 7,
+      "slide_shots": [
+        "workspace-dashboard",
+        "workspace-dashboard",
+        "inbox",
+        "contacts",
+        "orders",
+        "pipeline",
+        "workspace-dashboard"
+      ],
+      "slide_notes": [
+        "Review actual activity before opening your workspace.",
+        "See conversations in the shared inbox.",
+        "Find customer records by name and other fields.",
+        "Review the status of sample orders.",
+        "Use pipeline stages to plan follow-ups."
+      ]
     },
     {
       "key": "post-04",
@@ -610,7 +658,23 @@
         "chatbox pro",
         "getxtra"
       ],
-      "slide_count": 7
+      "slide_count": 7,
+      "slide_shots": [
+        "welcome",
+        "welcome",
+        "keywords",
+        "flows",
+        "inbox",
+        "team",
+        "welcome"
+      ],
+      "slide_notes": [
+        "Configure greetings for new conversations.",
+        "Create keyword reply rules for common questions.",
+        "Configure chat flows for your own process.",
+        "Human team members can work from the inbox.",
+        "Control workspace roles and access."
+      ]
     },
     {
       "key": "post-05",
@@ -635,7 +699,23 @@
         "chatbox pro",
         "getxtra"
       ],
-      "slide_count": 7
+      "slide_count": 7,
+      "slide_shots": [
+        "catalog",
+        "catalog",
+        "orders",
+        "pipeline",
+        "appointments",
+        "analytics",
+        "catalog"
+      ],
+      "slide_notes": [
+        "See actual product records in the catalogue.",
+        "Inspect order lists without making any real payment.",
+        "Review lead stages for the sales process.",
+        "Manage appointments through the booking workspace.",
+        "Review activity through analytics."
+      ]
     },
     {
       "key": "post-06",
@@ -659,7 +739,23 @@
         "chatbox pro",
         "getxtra"
       ],
-      "slide_count": 7
+      "slide_count": 7,
+      "slide_shots": [
+        "public-home",
+        "public-home",
+        "public-home",
+        "workspace-dashboard",
+        "superadmin",
+        "install-requirements",
+        "public-home"
+      ],
+      "slide_notes": [
+        "The canonical v10 product identity is ChatBox Pro.",
+        "See the actual public product experience.",
+        "View the genuine workspace dashboard.",
+        "The platform's super admin has its own controls.",
+        "Follow the exact installation requirements."
+      ]
     },
     {
       "key": "post-07",
@@ -683,7 +779,23 @@
         "chatbox pro",
         "getxtra"
       ],
-      "slide_count": 7
+      "slide_count": 7,
+      "slide_shots": [
+        "workspace-dashboard",
+        "workspace-dashboard",
+        "contacts",
+        "workspace-dashboard",
+        "analytics",
+        "numbers",
+        "workspace-dashboard"
+      ],
+      "slide_notes": [
+        "The workspace dashboard shows a 14-day chart.",
+        "Find and organise customer records.",
+        "Review messaging activity at a glance.",
+        "Open analytics for detailed workspace insights.",
+        "Check your configured number status."
+      ]
     },
     {
       "key": "post-08",
@@ -707,7 +819,23 @@
         "chatbox pro",
         "getxtra"
       ],
-      "slide_count": 7
+      "slide_count": 7,
+      "slide_shots": [
+        "inbox",
+        "inbox",
+        "team",
+        "contacts",
+        "guide",
+        "inbox",
+        "inbox"
+      ],
+      "slide_notes": [
+        "Review real conversations in one shared workspace.",
+        "Set suitable permissions for team members.",
+        "Organise contact records before follow-up.",
+        "Use the in-panel guide to understand your tools.",
+        "Keep human follow-up available when it matters."
+      ]
     },
     {
       "key": "post-09",
@@ -731,7 +859,23 @@
         "chatbox pro",
         "getxtra"
       ],
-      "slide_count": 7
+      "slide_count": 7,
+      "slide_shots": [
+        "contacts",
+        "contacts",
+        "contacts",
+        "segments",
+        "broadcast",
+        "segments",
+        "contacts"
+      ],
+      "slide_notes": [
+        "Review the permission/opt-in status of relevant contacts.",
+        "Filter contact records for your campaign.",
+        "Create a relevant saved audience segment.",
+        "Check the intended audience before sending.",
+        "Only contact people who have permitted messages."
+      ]
     },
     {
       "key": "post-10",
@@ -739,11 +883,11 @@
       "hook": "Inside your developer settings",
       "feature": "Integration overview",
       "points": [
-        "Check integration options",
-        "API credentials",
-        "Webhook configuration",
-        "Guide and examples",
-        "Test before going live"
+        "Review integration options",
+        "See API guidance",
+        "Review webhook events",
+        "Follow product documentation",
+        "Test before connecting live providers"
       ],
       "shots": [
         "integrations",
@@ -755,7 +899,23 @@
         "chatbox pro",
         "getxtra"
       ],
-      "slide_count": 7
+      "slide_count": 7,
+      "slide_shots": [
+        "integrations",
+        "integrations",
+        "integrations",
+        "integrations",
+        "guide",
+        "integrations",
+        "integrations"
+      ],
+      "slide_notes": [
+        "Review the actual settings before connecting a provider.",
+        "The integration screen explains available API options.",
+        "Review documented webhook events and requirements.",
+        "Follow the product's own setup guidance.",
+        "Use authorised credentials only after testing."
+      ]
     },
     {
       "key": "post-11",
@@ -780,7 +940,23 @@
         "chatbox pro",
         "getxtra"
       ],
-      "slide_count": 7
+      "slide_count": 7,
+      "slide_shots": [
+        "numbers",
+        "numbers",
+        "workspace-dashboard",
+        "inbox",
+        "contacts",
+        "team",
+        "numbers"
+      ],
+      "slide_notes": [
+        "Review the configured WhatsApp number status.",
+        "Check workspace activity in the dashboard.",
+        "Look at conversations that need attention.",
+        "Review contact records and follow-up needs.",
+        "Check who has access to the team workspace."
+      ]
     },
     {
       "key": "post-12",
@@ -804,7 +980,23 @@
         "chatbox pro",
         "getxtra"
       ],
-      "slide_count": 7
+      "slide_count": 7,
+      "slide_shots": [
+        "numbers",
+        "numbers",
+        "numbers",
+        "settings",
+        "guide",
+        "guide",
+        "numbers"
+      ],
+      "slide_notes": [
+        "Inspect how number connections are configured.",
+        "QR and official Cloud API have different prerequisites.",
+        "Check which options are available in your workspace.",
+        "Read the provider setup guidance before going live.",
+        "No real WhatsApp connection is made in this demo."
+      ]
     },
     {
       "key": "post-13",
@@ -830,7 +1022,23 @@
         "chatbox pro",
         "getxtra"
       ],
-      "slide_count": 7
+      "slide_count": 7,
+      "slide_shots": [
+        "superadmin",
+        "superadmin",
+        "tenants",
+        "plans",
+        "updates",
+        "cpanel-setup",
+        "superadmin"
+      ],
+      "slide_notes": [
+        "Review the platform dashboard as super admin.",
+        "See registered tenants and their status.",
+        "Configure plans and module access.",
+        "Review official update and licence settings.",
+        "Check real hosting prerequisites; local fixture shown."
+      ]
     },
     {
       "key": "post-14",
@@ -855,7 +1063,23 @@
         "chatbox pro",
         "getxtra"
       ],
-      "slide_count": 7
+      "slide_count": 7,
+      "slide_shots": [
+        "settings",
+        "team",
+        "integrations",
+        "ai",
+        "numbers",
+        "guide",
+        "settings"
+      ],
+      "slide_notes": [
+        "Review team roles before sharing access.",
+        "Inspect integration settings before connecting providers.",
+        "Configure a supported AI provider when needed.",
+        "Review each configured WhatsApp number.",
+        "Use the guide before changing settings."
+      ]
     },
     {
       "key": "post-15",
@@ -880,7 +1104,23 @@
         "chatbox pro",
         "getxtra"
       ],
-      "slide_count": 7
+      "slide_count": 7,
+      "slide_shots": [
+        "public-home",
+        "public-home",
+        "install-requirements",
+        "install-requirements",
+        "team",
+        "guide",
+        "public-home"
+      ],
+      "slide_notes": [
+        "Inspect the real product before choosing a script.",
+        "Read the actual installer requirements.",
+        "Verify hosting, PHP, Node.js and MySQL compatibility.",
+        "Check team collaboration and access options.",
+        "Review the product's documentation and controls."
+      ]
     },
     {
       "key": "post-16",
@@ -904,7 +1144,23 @@
         "chatbox pro",
         "getxtra"
       ],
-      "slide_count": 7
+      "slide_count": 7,
+      "slide_shots": [
+        "ai",
+        "ai",
+        "knowledge",
+        "ai",
+        "inbox",
+        "contacts",
+        "ai"
+      ],
+      "slide_notes": [
+        "Review AI reply configuration, not just a marketing claim.",
+        "Add relevant, permitted knowledge-base information.",
+        "Configure your authorised AI provider.",
+        "Keep the human shared inbox available.",
+        "Respect customer consent and communication preferences."
+      ]
     }
   ],
   "stories": [
