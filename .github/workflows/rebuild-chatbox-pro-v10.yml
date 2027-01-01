@@ -1,4 +1,4 @@
-name: GetXTRA ChatBox Pro v10 full marketing pack render and QA
+name: GetXTRA ChatBox Pro v10 full marketing pack render and QA (marketing-only inputs)
 on:
   push:
     branches: [rebuild/chatbox-pro-v10-20270101]
@@ -11,7 +11,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   render:
-    if: github.repository == 'getxtra-checks/getxtra-marketing-kit' && github.event.repository.private && github.ref == 'refs/heads/rebuild/chatbox-pro-v10-20270101'
+    if: github.repository == 'getxtra-checks/getxtra-marketing-kit' && github.ref == 'refs/heads/rebuild/chatbox-pro-v10-20270101'
     runs-on: ubuntu-24.04
     timeout-minutes: 50
     strategy:
@@ -51,7 +51,7 @@ jobs:
           if-no-files-found: error
           retention-days: 7
   verify:
-    if: github.repository == 'getxtra-checks/getxtra-marketing-kit' && github.event.repository.private
+    if: github.repository == 'getxtra-checks/getxtra-marketing-kit'
     needs: render
     runs-on: ubuntu-24.04
     timeout-minutes: 30
