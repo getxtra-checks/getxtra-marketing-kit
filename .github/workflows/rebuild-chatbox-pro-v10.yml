@@ -1,4 +1,4 @@
-name: GetXTRA ChatBox Pro v10 full marketing pack render and QA (marketing-only inputs)
+name: GetXTRA ChatBox Pro v10 full marketing pack render and QA (FFmpeg installed)
 on:
   push:
     branches: [rebuild/chatbox-pro-v10-20270101]
@@ -8,7 +8,7 @@ permissions:
   actions: read
 concurrency:
   group: chatbox-pro-v10-marketing-rebuild
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   render:
     if: github.repository == 'getxtra-checks/getxtra-marketing-kit' && github.ref == 'refs/heads/rebuild/chatbox-pro-v10-20270101'
@@ -39,7 +39,10 @@ jobs:
       - name: Prepare rendering tools
         run: |
           python -m pip install --quiet edge-tts numpy pillow
-          ffmpeg -version | head -1
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          command -v ffmpeg
+          command -v ffprobe
       - name: Render only scoped product media and unique captions
         env:
           PACK_OUTPUT: ${{ runner.temp }}/pack-render
@@ -62,7 +65,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m pip install --quiet pillow
+      - run: |
+          python -m pip install --quiet pillow
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          command -v ffprobe
       - uses: actions/download-artifact@v4
         with:
           pattern: rebuilt-chatbox-*
