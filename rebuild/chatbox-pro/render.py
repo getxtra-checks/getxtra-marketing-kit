@@ -294,10 +294,10 @@ def render_long(item):
         markers={x['step']:x['seconds'] for x in install['events']};ordered=install['events'];full=duration(INPUT/'videos/install-native.webm')
     for i,entry in enumerate(item['chapters'],1):
         ident,label,say=entry;audio=work/f'{i:02d}.mp3';tts(say,audio,rate='+5%')
-        if install:
+        if install and not ident.startswith('setup:'):
             assert ident in markers,ident;start=markers[ident];idx=next(n for n,x in enumerate(ordered) if x['step']==ident);end=ordered[idx+1]['seconds'] if idx+1<len(ordered) else full;src=INPUT/'videos/install-native.webm'
         else:
-            src=INPUT/'videos'/f'{ident}.webm';assert src.is_file(),ident;start=0;end=duration(src)
+            src=INPUT/'videos'/f'{ident.removeprefix("setup:")}.webm';assert src.is_file(),ident;start=0;end=duration(src)
         dur=math.ceil(max(10.0,end-start,duration(audio)+.40)*30)/30
         v=work/f'{i:02d}.mp4';long_scene(src,start,end,dur,label,v);paths.append(v);voices.append((t,audio));chapters.append((t,label));t+=dur
     v=work/'99-ending.mp4';long_card(closing,5,v);paths.append(v);t+=5
