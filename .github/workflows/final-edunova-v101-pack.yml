@@ -1,0 +1,62 @@
+name: EduNova ERP v10.1 complete marketing pack verified
+on:
+  push:
+    branches: [rebuild/edunova-erp-v101-20270101]
+    paths: ['.github/workflows/final-edunova-v101-pack.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  final:
+    if: github.repository == 'getxtra-checks/getxtra-marketing-kit'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify every required original and retry job passed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import subprocess,json
+          R='getxtra-checks/getxtra-marketing-kit'
+          for run,prefix,groups in [(53165709858,'render',['long-install','reels-2','reels-3','shorts','stories','posts-1','posts-2','posts-3','posts-4']),(53166767844,'retry',['long-features','reels-1','reels-4'])]:
+            jobs={x['name']:x['conclusion'] for x in json.loads(subprocess.check_output(['gh','api',f'repos/{R}/actions/runs/{run}/jobs?per_page=100']))['jobs']}
+            for group in groups:assert jobs.get(f'{prefix} ({group})')=='success',(run,group,jobs)
+          print('PASS all 12 required product render groups')
+          PY
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: edunova-erp-v101-*
+          path: ${{ runner.temp }}/pack
+          run-id: 53165709858
+          github-token: ${{ github.token }}
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: edunova-retry-v101-*
+          path: ${{ runner.temp }}/pack
+          run-id: 53166767844
+          github-token: ${{ github.token }}
+          merge-multiple: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - working-directory: rebuild/edunova-erp
+        run: for f in input-bundle-*.zip; do unzip -oq "$f"; done
+      - run: |
+          python -m pip install --quiet pillow
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+      - name: Decode all video and audio and verify exact pack structure
+        env:
+          PACK_OUTPUT: ${{ runner.temp }}/pack
+        run: python rebuild/edunova-erp/qa.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: edunova-erp-v101-final-verified-marketing-pack
+          path: ${{ runner.temp }}/pack/
+          if-no-files-found: error
+          retention-days: 7
