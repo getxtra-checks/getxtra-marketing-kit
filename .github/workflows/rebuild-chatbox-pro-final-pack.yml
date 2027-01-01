@@ -1,0 +1,69 @@
+name: ChatBox Pro v10 final consolidated media QA and pack
+on:
+  push:
+    branches: [rebuild/chatbox-pro-v10-20270101]
+    paths: ['.github/workflows/rebuild-chatbox-pro-final-pack.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  final:
+    if: github.repository == 'getxtra-checks/getxtra-marketing-kit'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Prove earlier actual voiced render groups and corrected carousel groups succeeded
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import subprocess,json
+          R='getxtra-checks/getxtra-marketing-kit'
+          for id,groups in [(53159060256,['reels-1','reels-2','reels-3','reels-4','shorts','stories','long-features','long-install']),(53159468802,['posts-1','posts-2','posts-3','posts-4'])]:
+            a=json.loads(subprocess.check_output(['gh','api',f'repos/{R}/actions/runs/{id}/jobs?per_page=100']))
+            jobs={j['name']:j['conclusion'] for j in a['jobs']}
+            for g in groups:
+              assert jobs.get(('render' if id==53159060256 else 'posts')+' ('+g+')')=='success',(id,g,jobs)
+          print('PASS all 8 genuine voiced video render groups + 4 corrected carousel groups')
+          PY
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: rebuilt-chatbox-*
+          path: ${{ runner.temp }}/pack
+          run-id: 53159060256
+          github-token: ${{ github.token }}
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: revised-chatbox-*
+          path: ${{ runner.temp }}/carousels
+          run-id: 53159468802
+          github-token: ${{ github.token }}
+          merge-multiple: true
+      - name: Replace only old carousel renders in staging pack
+        run: |
+          set -euo pipefail
+          find "$RUNNER_TEMP/pack/instagram/chatbox" -maxdepth 1 -type f -name 'post-*' -delete
+          cp -a "$RUNNER_TEMP/carousels/instagram/chatbox/." "$RUNNER_TEMP/pack/instagram/chatbox/"
+          test "$(find "$RUNNER_TEMP/pack/instagram/chatbox" -name 'post-*-*.jpg' | wc -l)" = 112
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install --quiet pillow
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          command -v ffprobe
+      - name: Verify complete exact 38-item pack with decoded sound and video, no stale carousel files
+        env:
+          PACK_OUTPUT: ${{ runner.temp }}/pack
+        run: python rebuild/chatbox-pro/qa.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chatbox-pro-v10-final-verified-marketing-pack
+          path: ${{ runner.temp }}/pack/
+          if-no-files-found: error
+          retention-days: 7
