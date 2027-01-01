@@ -1,0 +1,278 @@
+{
+  "version": "10.0.0",
+  "native_synthetic_demo_only": true,
+  "chapters": [
+    {
+      "id": "ai",
+      "path": "videos/ai.webm",
+      "bytes": 849512,
+      "sha256": "289b75a322e857e13c14a6c414c0d4cb24a81bcdd80ad98bee7b77ee6b208632",
+      "duration": 8.96,
+      "evidence_run": "53155867725",
+      "capture_scope": "actual fresh local demo workspace screen recording"
+    },
+    {
+      "id": "analytics",
+      "path": "videos/analytics.webm",
+      "bytes": 775424,
+      "sha256": "7b14cc50957f344805323561220e9347abbb0091cedfd321759cc3428f668f20",
+      "duration": 8.92,
+      "evidence_run": "53155867725",
+      "capture_scope": "actual fresh local demo workspace screen recording"
+    },
+    {
+      "id": "appointments",
+      "path": "videos/appointments.webm",
+      "bytes": 712718,
+      "sha256": "b14f7f8351434dfc746f001a6c69bf275e30b2dfa82611348e7c5f6098994e04",
+      "duration": 8.96,
+      "evidence_run": "53155867725",
+      "capture_scope": "actual fresh local demo workspace screen recording"
+    },
+    {
+      "id": "automations",
+      "path": "videos/automations.webm",
+      "bytes": 644895,
+      "sha256": "457e8fc2a670e33debaf593537ac8f1b50d37d74d14fc959b3695fa1fd0e4aa1",
+      "duration": 8.92,
+      "evidence_run": "53155867725",
+      "capture_scope": "actual fresh local demo workspace screen recording"
+    },
+    {
+      "id": "broadcast",
+      "path": "videos/broadcast.webm",
+      "bytes": 668881,
+      "sha256": "2accb68b1450767e24d81a3f4e3365633e5412da18b89e53002b7c3129a98016",
+      "duration": 8.96,
+      "evidence_run": "53155867725",
+      "capture_scope": "actual fresh local demo workspace screen recording"
+    },
+    {
+      "id": "catalog",
+      "path": "videos/catalog.webm",
+      "bytes": 751228,
+      "sha256": "3434c51efef723ee310e999519bf8876bc6462e4bb4c5b0b5d5af1aafdc55bd9",
+      "duration": 9.2,
+      "evidence_run": "53155867725",
+      "capture_scope": "actual fresh local demo workspace screen recording"
+    },
+    {
+      "id": "contacts",
+      "path": "videos/contacts.webm",
+      "bytes": 810463,
+      "sha256": "4f73c5d15976613b6e1fe85be4a333fa1ac2150e0dcce7288866855c1574815b",
+      "duration": 9.12,
+      "evidence_run": "53155867725",
+      "capture_scope": "actual fresh local demo workspace screen recording"
+    },
+    {
+      "id": "flows",
+      "path": "videos/flows.webm",
+      "bytes": 663417,
+      "sha256": "26093f3c5385cdc63ae78a43c89e322259f31f2c42d122a5b3fe5b9136673926",
+      "duration": 9.04,
+      "evidence_run": "53155867725",
+      "capture_scope": "actual fresh local demo workspace screen recording"
+    },
+    {
+      "id": "guide",
+      "path": "videos/guide.webm",
+      "bytes": 772129,
+      "sha256": "bba288f2adcfc538cb25a83587e55a4445eba46c787bfb8a7405b1c134214c7b",
+      "duration": 9.08,
+      "evidence_run": "53155867725",
+      "capture_scope": "actual fresh local demo workspace screen recording"
+    },
+    {
+      "id": "inbox",
+      "path": "videos/inbox.webm",
+      "bytes": 830894,
+      "sha256": "76f00fef588cfacc8201dcdda7d5f80f8db4882a5100f4fb2083a84f7444305e",
+      "duration": 8.92,
+      "evidence_run": "53155867725",
+      "capture_scope": "actual fresh local demo workspace screen recording"
+    },
+    {
+      "id": "keywords",
+      "path": "videos/keywords.webm",
+      "bytes": 730169,
+      "sha256": "fbbfd90656c60ac8256cf3fcdea9333c3cc64cf7fcd05359f8b12baa73861d10",
+      "duration": 9.08,
+      "evidence_run": "53155867725",
+      "capture_scope": "actual fresh local demo workspace screen recording"
+    },
+    {
+      "id": "knowledge",
+      "path": "videos/knowledge.webm",
+      "bytes": 781978,
+      "sha256": "3994248cffc70e67a2044c2a9bfdcc55454ef0d421aaf1b777a4284388348373",
+      "duration": 9.12,
+      "evidence_run": "53155867725",
+      "capture_scope": "actual fresh local demo workspace screen recording"
+    },
+    {
+      "id": "numbers",
+      "path": "videos/numbers.webm",
+      "bytes": 761035,
+      "sha256": "79bfe7beadb01cbe1ba9a9fb189250a7640b5cdda9ebfebe10de4ec29719930d",
+      "duration": 9.12,
+      "evidence_run": "53155867725",
+      "capture_scope": "actual fresh local demo workspace screen recording"
+    },
+    {
+      "id": "orders",
+      "path": "videos/orders.webm",
+      "bytes": 629287,
+      "sha256": "9f71c85ede05e4367643b77bd63af9b15501165e2325caa649700b63f8ea6fd2",
+      "duration": 9.12,
+      "evidence_run": "53155867725",
+      "capture_scope": "actual fresh local demo workspace screen recording"
+    },
+    {
+      "id": "pipeline",
+      "path": "videos/pipeline.webm",
+      "bytes": 832315,
+      "sha256": "6c37565828e7e0d8f5a5abc315a6aa3cbfbccc439cdaef98107209e69253bae2",
+      "duration": 9.0,
+      "evidence_run": "53155867725",
+      "capture_scope": "actual fresh local demo workspace screen recording"
+    },
+    {
+      "id": "plans",
+      "path": "videos/plans.webm",
+      "bytes": 1024911,
+      "sha256": "04264917fd331904c189aa891e40efb5aec25599142dfe5dac2f31ff98dc410e",
+      "duration": 9.0,
+      "evidence_run": "53155867725",
+      "capture_scope": "actual fresh local demo workspace screen recording"
+    },
+    {
+      "id": "public-home",
+      "path": "videos/public-home.webm",
+      "bytes": 1004930,
+      "sha256": "cebdbe15f044163cab162cfd2de2ea979572aabd999c132af23577164f0c44a2",
+      "duration": 8.92,
+      "evidence_run": "53155867725",
+      "capture_scope": "actual fresh local demo workspace screen recording"
+    },
+    {
+      "id": "segments",
+      "path": "videos/segments.webm",
+      "bytes": 704866,
+      "sha256": "7d373fb41da03e6ac9db7cb7b3d76f4397d4a57621b57f83e5d2122c7224553d",
+      "duration": 8.84,
+      "evidence_run": "53155867725",
+      "capture_scope": "actual fresh local demo workspace screen recording"
+    },
+    {
+      "id": "settings",
+      "path": "videos/settings.webm",
+      "bytes": 701633,
+      "sha256": "39c4818c9ebe3bdf5c2d95ba688884af4bfbaa2972fb892ee434a65661b76d35",
+      "duration": 9.0,
+      "evidence_run": "53155867725",
+      "capture_scope": "actual fresh local demo workspace screen recording"
+    },
+    {
+      "id": "superadmin",
+      "path": "videos/superadmin.webm",
+      "bytes": 715892,
+      "sha256": "e9f79b7b6c4f1d812a31af688076439367252e67d334ef14627b448e30352ba3",
+      "duration": 9.0,
+      "evidence_run": "53155867725",
+      "capture_scope": "actual fresh local demo workspace screen recording"
+    },
+    {
+      "id": "team",
+      "path": "videos/team.webm",
+      "bytes": 742844,
+      "sha256": "e3824e29e70d1c4e02fc65df3e12ee74acdb1635538399ded71f4b19b16aed6f",
+      "duration": 8.96,
+      "evidence_run": "53155867725",
+      "capture_scope": "actual fresh local demo workspace screen recording"
+    },
+    {
+      "id": "tenants",
+      "path": "videos/tenants.webm",
+      "bytes": 643138,
+      "sha256": "899de0652aaef08020b3b15ee1fb0652df3ca179fdd8396236c53cc38a9589e7",
+      "duration": 8.96,
+      "evidence_run": "53155867725",
+      "capture_scope": "actual fresh local demo workspace screen recording"
+    },
+    {
+      "id": "welcome",
+      "path": "videos/welcome.webm",
+      "bytes": 845252,
+      "sha256": "7834462b20086517a8bfe35ccf624742a7d752f9a4c984561601940eeec002a0",
+      "duration": 9.16,
+      "evidence_run": "53155867725",
+      "capture_scope": "actual fresh local demo workspace screen recording"
+    },
+    {
+      "id": "workspace-dashboard",
+      "path": "videos/workspace-dashboard.webm",
+      "bytes": 769910,
+      "sha256": "4fa1f405c4f2924cb12dfdfb0bbc85806f5be5b33bfca838b919b10810f57b44",
+      "duration": 8.92,
+      "evidence_run": "53155867725",
+      "capture_scope": "actual fresh local demo workspace screen recording"
+    },
+    {
+      "id": "node-setup",
+      "route": "/superadmin/node-setup.php",
+      "role": "owner-local-fixture",
+      "title": "Node.js setup guide",
+      "path": "videos/node-setup.webm",
+      "bytes": 895464,
+      "sha256": "075efbd887d49e79d688609a39a90d89879ce69c44644d7ea6e8337082609b5e",
+      "evidence_run": "53157170234",
+      "capture_scope": "native independent local live-mode fixture, read only, no real providers"
+    },
+    {
+      "id": "cpanel-setup",
+      "route": "/superadmin/cpanel-setup.php",
+      "role": "owner-local-fixture",
+      "title": "cPanel configuration guide",
+      "path": "videos/cpanel-setup.webm",
+      "bytes": 716410,
+      "sha256": "c4007e79f38fafee5ed3be599be8e4fd5d9462e7209f1ee91a6e897359e866f8",
+      "evidence_run": "53157170234",
+      "capture_scope": "native independent local live-mode fixture, read only, no real providers"
+    },
+    {
+      "id": "cron-setup",
+      "route": "/superadmin/cron-setup.php",
+      "role": "owner-local-fixture",
+      "title": "Cron setup guide",
+      "path": "videos/cron-setup.webm",
+      "bytes": 835111,
+      "sha256": "246678215ba68127446e4a9eceb37784543563f4064155d9ca386028e4a317be",
+      "evidence_run": "53157170234",
+      "capture_scope": "native independent local live-mode fixture, read only, no real providers"
+    },
+    {
+      "id": "updates",
+      "route": "/superadmin/updates.php",
+      "role": "owner-local-fixture",
+      "title": "Updates and licence settings",
+      "path": "videos/updates.webm",
+      "bytes": 747539,
+      "sha256": "6f5b157d20f49aea0473d9d8d3ccbcf04394a85d02b0c4b4a34ffd6fdeb37ddc",
+      "evidence_run": "53157170234",
+      "capture_scope": "native independent local live-mode fixture, read only, no real providers"
+    },
+    {
+      "id": "integrations",
+      "route": "/app/integrations.php",
+      "role": "owner-local-fixture",
+      "title": "Integration configuration (fixture workspace)",
+      "path": "videos/integrations.webm",
+      "bytes": 811130,
+      "sha256": "53480a5298016a29d28c7071f27d815bd261f863e96eb7745a90ae760d969cc2",
+      "evidence_run": "53157170234",
+      "capture_scope": "native independent local live-mode fixture, read only, no real providers"
+    }
+  ],
+  "scope": "24 actual demo recordings and five independent local live-mode fixture setup/integration captures; both exact verified source, no production use."
+}

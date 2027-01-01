@@ -1,0 +1,42 @@
+{
+  "events": [
+    {
+      "step": "Installer and one-time setup token",
+      "seconds": 0.84
+    },
+    {
+      "step": "Server requirements",
+      "seconds": 6.54
+    },
+    {
+      "step": "Database and application URL",
+      "seconds": 12.94
+    },
+    {
+      "step": "Create native MySQL 8 tables and migrations",
+      "seconds": 19.92
+    },
+    {
+      "step": "Site and super admin setup",
+      "seconds": 34.36
+    },
+    {
+      "step": "Installation complete and cron/PM2 setup instructions",
+      "seconds": 46.57
+    },
+    {
+      "step": "Real login after fresh install",
+      "seconds": 54.76
+    },
+    {
+      "step": "First successful super admin sign-in",
+      "seconds": 59.07
+    }
+  ],
+  "media": {
+    "path": "videos/install-native.webm",
+    "bytes": 4547180,
+    "sha256": "193f2737cb36ad87c6cc2b7645d8197da7e2b255f1ae7e27ed0583076973ef4b"
+  },
+  "scope": "Actual web installer on fresh isolated MySQL 8; generated local token masked; demo records only; localhost licence exemption explicitly; no production hosting or providers."
+}

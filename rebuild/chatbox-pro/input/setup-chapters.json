@@ -1,0 +1,51 @@
+{
+  "version": "10.0.0",
+  "scope": "Independent fresh local live-mode test; localhost only, no production licence, no provider connections or system actions. Setup pages were read and recorded, not executed. All statuses genuine.",
+  "chapters": [
+    {
+      "id": "node-setup",
+      "route": "/superadmin/node-setup.php",
+      "role": "owner-local-fixture",
+      "title": "Node.js setup guide",
+      "path": "videos/node-setup.webm",
+      "bytes": 895464,
+      "sha256": "075efbd887d49e79d688609a39a90d89879ce69c44644d7ea6e8337082609b5e"
+    },
+    {
+      "id": "cpanel-setup",
+      "route": "/superadmin/cpanel-setup.php",
+      "role": "owner-local-fixture",
+      "title": "cPanel configuration guide",
+      "path": "videos/cpanel-setup.webm",
+      "bytes": 716410,
+      "sha256": "c4007e79f38fafee5ed3be599be8e4fd5d9462e7209f1ee91a6e897359e866f8"
+    },
+    {
+      "id": "cron-setup",
+      "route": "/superadmin/cron-setup.php",
+      "role": "owner-local-fixture",
+      "title": "Cron setup guide",
+      "path": "videos/cron-setup.webm",
+      "bytes": 835111,
+      "sha256": "246678215ba68127446e4a9eceb37784543563f4064155d9ca386028e4a317be"
+    },
+    {
+      "id": "updates",
+      "route": "/superadmin/updates.php",
+      "role": "owner-local-fixture",
+      "title": "Updates and licence settings",
+      "path": "videos/updates.webm",
+      "bytes": 747539,
+      "sha256": "6f5b157d20f49aea0473d9d8d3ccbcf04394a85d02b0c4b4a34ffd6fdeb37ddc"
+    },
+    {
+      "id": "integrations",
+      "route": "/app/integrations.php",
+      "role": "owner-local-fixture",
+      "title": "Integration configuration (fixture workspace)",
+      "path": "videos/integrations.webm",
+      "bytes": 811130,
+      "sha256": "53480a5298016a29d28c7071f27d815bd261f863e96eb7745a90ae760d969cc2"
+    }
+  ]
+}

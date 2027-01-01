@@ -269,9 +269,9 @@ def long_scene(src,start,end,dur,head,out):
     d.rounded_rectangle((22,12,1160,64),14,fill=(11,32,27,255));d.text((39,37),head,font=fittext(d,head,1100,28),fill=WHITE,anchor='lm')
     badge(d,w,4);d.text((22,1059),'RECORDED FROM REAL CHATBOX PRO • LOCAL DEMO',font=font(16,False),fill=(150,214,188),anchor='ls')
     png=out.with_suffix('.png');ov.save(png)
-    length=max(.3,end-start);hold=max(0,dur-length)+.18
-    vf=f"[0:v]scale=1600:1000:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:72:color=0x071c19,setsar=1,fps=30,tpad=stop_mode=clone:stop_duration={hold:.3f},trim=duration={dur:.3f},setpts=PTS-STARTPTS[base];[base][1:v]overlay=0:0:format=auto,format=yuv420p[v]"
-    cmd('ffmpeg','-v','error','-y','-ss',str(start),'-t',str(length),'-i',src,'-i',png,'-filter_complex',vf,'-map','[v]','-c:v','libx264','-preset','veryfast','-crf','23','-maxrate','2M','-bufsize','4M','-threads','2','-t',str(dur),out)
+    length=max(.3,end-start);hold=max(0,dur-length)+.50;nframes=round(dur*30)
+    vf=f"[0:v]scale=1600:1000:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:72:color=0x071c19,setsar=1,fps=30,tpad=stop_mode=clone:stop_duration={hold:.3f},trim=end_frame={nframes},setpts=N/(30*TB)[base];[base][1:v]overlay=0:0:format=auto,format=yuv420p[v]"
+    cmd('ffmpeg','-v','error','-y','-ss',str(start),'-t',str(length),'-i',src,'-i',png,'-filter_complex',vf,'-map','[v]','-c:v','libx264','-preset','veryfast','-crf','23','-maxrate','2M','-bufsize','4M','-threads','2','-r','30','-fps_mode','cfr','-frames:v',str(nframes),out)
 def long_card(im,d,out):
     jpg=out.with_suffix('.jpg');im.save(jpg,quality=94)
     cmd('ffmpeg','-v','error','-y','-loop','1','-i',jpg,'-t',str(d),'-c:v','libx264','-preset','veryfast','-crf','23','-maxrate','2M','-bufsize','4M','-threads','2','-r','30','-pix_fmt','yuv420p',out)
