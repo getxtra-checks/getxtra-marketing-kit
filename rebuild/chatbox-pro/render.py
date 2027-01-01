@@ -242,18 +242,44 @@ def short_render(item,kind):
             im.save(folder/f'{k}-{platform}-cover.jpg',quality=94)
     captions(item,kind,folder)
 def post_render(item):
-    k=item['key'];folder=OUT/'instagram'/FOLDER;a=accent(k,item['style'])
+    k=item['key'];folder=OUT/'instagram'/FOLDER;a=accent(k,item['style']);variant=style_variant(item['style'])
+    assert len(item['slide_shots'])==7 and len(item['slide_notes'])==5
     for i in range(7):
         im=bg(1080,1350,k+str(i),a);d=ImageDraw.Draw(im);brand(d,1080,74)
         label=item['feature'].upper();rr(d,(62,178,1012,226),16,(14,49,41),(62,108,86));d.text((81,202),label,font=fittext(d,label,900,23),fill=a,anchor='lm')
         title=item['hook'] if i==0 else item['points'][i-1] if i<6 else 'Explore ChatBox Pro'
-        yy=block(d,64,285,title,930,74 if i==0 else 66,WHITE,maxlines=3);d.rounded_rectangle((64,yy+20,375,yy+27),4,fill=a)
-        shot=item['shots'][min((i if i!=6 else 0)%len(item['shots']),len(item['shots'])-1)]
-        device(im,shot,(62,max(435,yy+30),956,620),ang=(-3 if i%2 else 2))
+        note=item['feature'] if i==0 else item['slide_notes'][i-1] if i<6 else 'Actual product demo. Comment GETXTRA for information.'
+        shot=item['slide_shots'][i]
+        if variant==0: # Screen-first cinematic editorial
+            yy=block(d,64,275,title,950,72 if i==0 else 66,WHITE,maxlines=2);d.rounded_rectangle((64,yy+10,380,yy+17),4,fill=a)
+            top=max(475,yy+35);browser_panel(im,shot,(64,top,952,max(430,1060-top)),label='ACTUAL PRODUCT UI')
+        elif variant==1: # Developer blueprint
+            d.text((65,264),'TECH / '+f'{i+1:02d}',font=font(22),fill=a)
+            yy=block(d,65,310,title,948,69,WHITE,maxlines=2);d.line((64,yy+19,1010,yy+19),fill=a,width=3)
+            top=max(470,yy+33);browser_panel(im,shot,(65,top,950,max(430,1045-top)),label='NATIVE SOFTWARE SCREEN')
+        elif variant==2: # Timeline/card story
+            d.line((82,281,82,1065),fill=a,width=3);d.ellipse((65,276,99,310),fill=a)
+            d.text((128,274),f'SLIDE {i+1:02d}',font=font(24),fill=a)
+            yy=block(d,125,326,title,882,69,WHITE,maxlines=2)
+            top=max(472,yy+27);browser_panel(im,shot,(126,top,878,max(430,1050-top)),label='REAL UI')
+        elif variant==3: # FAQ / myth response
+            rr(d,(63,255,1016,466),25,(37,29,23),GOLD,2);d.text((91,278),'QUESTION' if i==0 else 'IN PRACTICE',font=font(23),fill=GOLD)
+            block(d,91,333,title,880,62,WHITE,maxlines=2);browser_panel(im,shot,(61,488,958,560),label='ACTUAL ANSWER / SOFTWARE UI')
+        elif variant==4: # Product showcase, dual panels only as an actual same-screen magnification
+            yy=block(d,68,275,title,920,70,WHITE,maxlines=2);d.line((65,yy+17,1010,yy+17),fill=a,width=2)
+            top=max(470,yy+30);browser_panel(im,shot,(68,top,940,max(400,1035-top)),angle=-1,label='FEATURE '+f'{i+1:02d}')
+            if i==0:device(im,shot,(700,750,285,340),ang=4,phone=screen(shot).height>screen(shot).width)
+        else: # Precision detail, label the genuine cropped UI explicitly.
+            d.text((70,266),'FOCUS / '+f'{i+1:02d}',font=font(23),fill=a)
+            yy=block(d,66,312,title,945,65,WHITE,maxlines=2);top=max(465,yy+37)
+            browser_panel(im,shot,(67,top,947,360),label='REAL SCREEN')
+            browser_panel(im,shot,(267,top+285,735,295),crop=(.14,.15,.96,.79),label='MAGNIFIED DETAIL')
         d=ImageDraw.Draw(im)
-        if i==6:rr(d,(65,1100,1010,1190),24,MINT);d.text((89,1145),'COMMENT GETXTRA  •  LINK IN BIO',font=fittext(d,'COMMENT GETXTRA  •  LINK IN BIO',900,36),fill=DARK,anchor='lm')
-        else:rr(d,(65,1100,1010,1190),24,(14,49,41),(62,108,86),2);d.text((90,1145),item['feature'] if i==0 else 'ACTUAL PRODUCT UI  •  DEMO DATA',font=fittext(d,item['feature'] if i==0 else 'ACTUAL PRODUCT UI  •  DEMO DATA',870,32),fill=a,anchor='lm')
-        d.text((67,1268),f'{i+1}/7  ·  ChatBox Pro by GetXTRA',font=font(23,False),fill=MUTE)
+        if i==6:
+            rr(d,(65,1082,1010,1213),24,MINT);d.text((90,1100),'COMMENT GETXTRA  •  LINK IN BIO',font=fittext(d,'COMMENT GETXTRA  •  LINK IN BIO',900,36),fill=DARK);block(d,90,1154,note,880,26,DARK,b=False,maxlines=2)
+        else:
+            rr(d,(65,1082,1010,1213),24,(14,49,41),(62,108,86),2);block(d,91,1097,note,895,30,WHITE,b=False,maxlines=3)
+        d.text((67,1268),f'{i+1}/7  ·  ACTUAL PRODUCT UI  •  DEMO DATA',font=font(22,False),fill=MUTE)
         im.save(folder/f'{k}-{i+1}.jpg',quality=94)
     captions(item,'post',folder)
 def long_art(head,sub,shot,closing=False):
