@@ -1,0 +1,47 @@
+name: EduNova voice-safe retry of incomplete groups
+on:
+  push:
+    branches: [rebuild/edunova-erp-v101-20270101]
+    paths: ['.github/workflows/retry-edunova-v101-voice.yml']
+permissions:
+  contents: read
+jobs:
+  retry:
+    if: github.repository == 'getxtra-checks/getxtra-marketing-kit'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        group: [long-features, reels-1, reels-4]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - working-directory: rebuild/edunova-erp
+        run: |
+          for f in input-bundle-*.zip; do unzip -oq "$f"; done
+          python - <<'PY'
+          import json,pathlib,hashlib
+          for p,h in json.load(open('input-manifest.json')).items():
+            assert hashlib.sha256(pathlib.Path(p).read_bytes()).hexdigest()==h,p
+          PY
+      - run: |
+          python -m pip install --quiet edge-tts pillow numpy
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+      - name: Retry failed voice render with cooling-off and bounded exponential backoff
+        env:
+          PACK_OUTPUT: ${{ runner.temp }}/pack
+          PYTHONUNBUFFERED: '1'
+        run: python rebuild/edunova-erp/render.py "${{ matrix.group }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: edunova-retry-v101-${{ matrix.group }}
+          path: ${{ runner.temp }}/pack/
+          if-no-files-found: error
+          retention-days: 7

@@ -188,16 +188,23 @@ def cta_art(item):
     d.text((70,1760),'ACTUAL UI • DEMO DATA',font=font(23,False),fill=MUTE)
     return im
 async def speech(text,out,rate='+12%'):
-    for attempt in range(3):
+    # Respect temporary provider throttling. Keep the explicitly requested Microsoft voice.
+    for attempt in range(6):
         try:
-            c=edge_tts.Communicate(text,VOICE,rate=rate,pitch='-2Hz',max_retries=2)
+            await asyncio.sleep(4 if attempt==0 else min(120,15*2**(attempt-1)))
+            c=edge_tts.Communicate(text,VOICE,rate=rate,pitch='-2Hz',max_retries=1,connect_timeout=20,receive_timeout=60)
             await c.save(str(out))
             assert out.stat().st_size>1500 and duration(out)>.5
             return
-        except Exception:
-            if attempt==2:raise
-            await asyncio.sleep(2+attempt)
-def tts(text,path,rate='+12%'):asyncio.run(speech(text,path,rate))
+        except Exception as e:
+            print('Voice request temporarily unsuccessful',type(e).__name__,'attempt',attempt+1,flush=True)
+            if attempt==5:raise
+def tts(text,path,rate='+12%'):
+    cache=TMP/'voice-cache';cache.mkdir(exist_ok=True)
+    key=hashlib.sha256((VOICE+'|'+rate+'|'+text).encode()).hexdigest()
+    hit=cache/(key+'.mp3')
+    if hit.is_file():shutil.copyfile(hit,path);return
+    asyncio.run(speech(text,path,rate));shutil.copyfile(path,hit)
 def wav_read(path):
     data=runout('ffmpeg','-v','error','-i',path,'-vn','-f','s16le','-ac','1','-ar',str(S),'-')
     return np.frombuffer(data,dtype='<i2').astype(np.float32)/32768.
