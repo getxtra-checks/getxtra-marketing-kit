@@ -235,7 +235,7 @@ def short_render(item,kind):
             audio=work/'cta.mp3';tts('चैटबॉक्स प्रो, बाय गेट एक्स्ट्रा। जानकारी के लिए कमेंट करें, गेट एक्स्ट्रा।',audio,rate='+15%')
             dur=math.ceil(max(4.8,duration(audio)+.25)*30)/30;vid=work/'cta.mp4';scene_video(jpg,dur,vid,2);paths.append(vid);sc.append((start,audio));start+=dur
         merged=work/'silent.mp4';concat_video(paths,merged);snd=work/'mix.wav';soundmix(sc,start,snd,sum(map(ord,k)))
-        cmd('ffmpeg','-v','error','-y','-i',merged,'-i',snd,'-c:v','copy','-c:a','aac','-b:a','160k','-t',f'{start:.3f}','-metadata','comment',DISC,'-movflags','+faststart',folder/f'{k}.mp4')
+        cmd('ffmpeg','-v','error','-y','-i',merged,'-i',snd,'-c:v','copy','-c:a','aac','-b:a','160k','-t',f'{start:.3f}','-metadata','comment='+DISC,'-movflags','+faststart',folder/f'{k}.mp4')
     if kind!='short':
         for platform in ['ig','fb']:
             im=art(item,0,4,item['hook'],item['feature'],item['shots'][0],cover=True,platform='Instagram' if platform=='ig' else 'Facebook')
@@ -302,7 +302,7 @@ def render_long(item):
         v=work/f'{i:02d}.mp4';long_scene(src,start,end,dur,label,v);paths.append(v);voices.append((t,audio));chapters.append((t,label));t+=dur
     v=work/'99-ending.mp4';long_card(closing,5,v);paths.append(v);t+=5
     silent=work/'silent.mp4';concat_video(paths,silent);snd=work/'mix.wav';soundmix(voices,t,snd,sum(map(ord,key)))
-    cmd('ffmpeg','-v','error','-y','-i',silent,'-i',snd,'-c:v','copy','-c:a','aac','-b:a','128k','-t',f'{t:.3f}','-metadata','comment',DISC,'-movflags','+faststart',folder/f'{filename}.mp4')
+    cmd('ffmpeg','-v','error','-y','-i',silent,'-i',snd,'-c:v','copy','-c:a','aac','-b:a','128k','-t',f'{t:.3f}','-metadata','comment='+DISC,'-movflags','+faststart',folder/f'{filename}.mp4')
     chaptertext='\n'.join(f'{mmss(s)} {l}' for s,l in chapters);textwrite(folder/f'youtube-metadata{suffix}.txt',f"TITLE\n{item['title']}\n\nDESCRIPTION\n{item['description']}\n{DISC}\nComment GETXTRA. Link in bio.\n\nCHAPTERS\n{chaptertext}\n\nTAGS\n{', '.join(item['keywords'])}\n\nHASHTAGS\n#ChatBoxPro #WhatsAppCRM #GetXTRA\n\nTHUMBNAIL TEXT\n{head}\n\nPINNED COMMENT\nSee the actual demo and installation guide. Comment GETXTRA for the product link.")
 def main():
     p=argparse.ArgumentParser();p.add_argument('group');args=p.parse_args();g=args.group
