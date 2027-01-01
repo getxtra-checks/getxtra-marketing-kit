@@ -1,0 +1,56 @@
+name: ChatBox Pro verified long-video transfer optimization
+on:
+  push:
+    branches: [rebuild/chatbox-pro-v10-20270101]
+    paths: ['.github/workflows/chatbox-pro-transfer-optimize.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  optimize:
+    if: github.repository == 'getxtra-checks/getxtra-marketing-kit'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: chatbox-pro-v10-final-verified-marketing-pack
+          path: ${{ runner.temp }}/pack
+          run-id: 53159802802
+          github-token: ${{ github.token }}
+      - name: Optimize same genuine screen recording for media connector transport
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          mkdir -p "$RUNNER_TEMP/optimized"
+          cd "$RUNNER_TEMP"
+          src="$RUNNER_TEMP/pack/youtube-videos/chatbox/chatbox.mp4"
+          dst="$RUNNER_TEMP/optimized/chatbox.mp4"
+          ffmpeg -hide_banner -loglevel error -y -i "$src" -map 0:v:0 -c:v libx264 -preset slow -b:v 205k -pass 1 -passlogfile cb-pass -an -f null /dev/null
+          ffmpeg -hide_banner -loglevel error -y -i "$src" -map 0:v:0 -map 0:a:0 -c:v libx264 -preset slow -b:v 205k -pass 2 -passlogfile cb-pass -c:a aac -b:a 80k -movflags +faststart "$dst"
+          ffmpeg -v error -i "$dst" -f null -
+          ffmpeg -hide_banner -i "$src" -i "$dst" -lavfi "[0:v][1:v]ssim" -an -f null - 2> "$RUNNER_TEMP/ssim.log"
+          python - <<'PY'
+          import os,json,hashlib,subprocess,re
+          from pathlib import Path
+          t=Path(os.environ['RUNNER_TEMP']); src=t/'pack/youtube-videos/chatbox/chatbox.mp4'; dst=t/'optimized/chatbox.mp4'
+          sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+          old=json.loads((t/'pack/qa-evidence.json').read_text())
+          assert old['file_hashes']['youtube-videos/chatbox/chatbox.mp4']==sha(src)
+          def probe(p):return json.loads(subprocess.check_output(['ffprobe','-v','error','-show_streams','-show_format','-of','json',str(p)]))
+          a,b=probe(src),probe(dst);v=next(x for x in b['streams'] if x['codec_type']=='video');audio=next(x for x in b['streams'] if x['codec_type']=='audio')
+          dur=float(b['format']['duration']);assert abs(dur-float(a['format']['duration']))<0.1
+          assert (v['width'],v['height'])==(1920,1080) and audio['codec_name']=='aac' and float(audio['duration'])>270
+          assert dst.stat().st_size<10400000
+          ssim=float(re.findall(r'All:([0-9.]+)',(t/'ssim.log').read_text())[-1]);assert ssim>=0.95,ssim
+          report={'source_sha256':sha(src),'optimized_sha256':sha(dst),'duration':dur,'pixels':[1920,1080],'audio':'AAC; original Microsoft Madhur narration retained','ssim':ssim,'bytes':dst.stat().st_size,'source_run':53159802802,'decoded':True}
+          (t/'optimized/transfer-qa.json').write_text(json.dumps(report,indent=2))
+          print('PASS same source and voiceover, 1080p, optimized:',report)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chatbox-pro-feature-video-optimized-verified
+          path: ${{ runner.temp }}/optimized/
+          if-no-files-found: error
+          retention-days: 7
