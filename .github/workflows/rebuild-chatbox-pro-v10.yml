@@ -1,4 +1,4 @@
-name: GetXTRA ChatBox Pro v10 full marketing pack render and QA (FFmpeg installed)
+name: GetXTRA ChatBox Pro v10 full marketing pack render and QA (metadata validated)
 on:
   push:
     branches: [rebuild/chatbox-pro-v10-20270101]
