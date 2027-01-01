@@ -1046,6 +1046,11 @@
           "नॉलेज बेस में व्यवसाय से संबंधित जानकारी कॉन्फ़िगर की जा सकती है।"
         ],
         [
+          "integrations",
+          "Integration configuration",
+          "इंटीग्रेशन की असली सेटिंग्स देखें। गूगल शीट्स और API से जुड़ी उपलब्ध सेटिंग्स हैं। इसके लिए अपना अधिकृत सेटअप आवश्यक है।"
+        ],
+        [
           "numbers",
           "Number management",
           "क्यू आर और क्लाउड ए पी आई नंबर के कॉन्फ़िगरेशन के विकल्प नंबर मैनेजमेंट में हैं।"
@@ -1095,7 +1100,7 @@
     {
       "key": "video-02",
       "title": "ChatBox Pro v10.0.0 Installation | Actual Web Installer, MySQL 8 & First Login",
-      "description": "Genuine fresh installation of the exact verified buyer package on a private local MySQL 8 environment. Requirements, token, database setup, migrations, site/admin setup and first login. Valid production licence and SSL required; no live cPanel or WhatsApp provider operation performed.",
+      "description": "Genuine fresh installation of the exact verified buyer package on a private local MySQL 8 environment. Requirements, token, database setup, migrations, site/admin setup and first login. Valid production licence and SSL required; no live cPanel or WhatsApp provider operation performed. Also shows genuine independent local setup-guide recordings for Node.js, cPanel, Cron and update readiness; configuration screens only, never a fake successful provider setup.",
       "keywords": [
         "ChatBox Pro install",
         "PHP install",
@@ -1144,6 +1149,26 @@
           "First successful super admin sign-in",
           "First super admin dashboard",
           "पहला सुपर एडमिन लॉगिन सफल। इसके बाद नोड जे एस और होस्टिंग सेटअप पेज की वास्तविक जाँच करें।"
+        ],
+        [
+          "setup:node-setup",
+          "Native Node.js setup guide",
+          "अब वास्तविक नोड जे एस सेटअप पेज। अपने सर्वर पर नोड बाईस या चौबीस एल टी एस और बॉट पैकेज की जाँच करें।"
+        ],
+        [
+          "setup:cpanel-setup",
+          "Native cPanel setup guide",
+          "सी पैनल सेटअप के वास्तविक पेज पर अपनी होस्टिंग की पी एच पी, डोमेन, एस एस एल और बाकी सेटिंग्स की स्थिति जाँचें। यह लोकल टेस्ट है, लाइव सी पैनल नहीं।"
+        ],
+        [
+          "setup:cron-setup",
+          "Native Cron setup guide",
+          "क्रॉन सेटअप के असली निर्देश देखें। सी पैनल पर एक क्रॉन लाइन रखें, या वी पी एस पर पी एम टू। बॉट को दोनों से एक साथ शुरू न करें।"
+        ],
+        [
+          "setup:updates",
+          "Licence and update readiness",
+          "लाइव साइट पर वैध गेट एक्स्ट्रा लाइसेंस और सुरक्षित अपडेट की जानकारी देखें। इस लोकल रिकॉर्डिंग में कोई लाइसेंस या प्रदाता कॉल नहीं की गई।"
         ]
       ]
     }
