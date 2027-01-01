@@ -392,7 +392,8 @@ def render_long(item):
     voices=[];paths=[];t=0;chapters=[]
     # Welcome/ending cards bookend an otherwise genuine screen-recorded presentation.
     intro=work/'intro.mp3'
-    tts('स्कूल चलाने के लिए कितने रजिस्टर बदलते हैं? एडुनोवा का वास्तविक डेमो देखिए।' if key=='video' else 'अपने सर्वर पर एच आर और पेरोल कैसे सेट अप करें? आज वास्तविक इंस्टॉलेशन देखते हैं।',intro,rate='+5%')
+    print('VOICE INTRO',item['intro_voice'],flush=True)
+    tts(item['intro_voice'],intro,rate='+5%')
     intro_d=math.ceil(max(4,duration(intro)+.4)*30)/30
     v=work/'00-welcome.mp4';long_card(welcome,intro_d,v);paths.append(v);voices.append((0,intro));chapters.append((0,'Introduction'));t=intro_d
     for i,entry in enumerate(item['chapters'],1):
@@ -400,7 +401,7 @@ def render_long(item):
         src=INPUT/'videos'/f'{ident}.webm';assert src.is_file(),ident;start=first_visible(src) if key=='video' else 0;end=duration(src)
         dur=math.ceil(max(7.0 if key=='video' else 11.0,end-start,duration(audio)+.40)*30)/30
         v=work/f'{i:02d}.mp4';long_scene(src,start,end,dur,label,v);paths.append(v);voices.append((t,audio));chapters.append((t,label));t+=dur
-    outro=work/'outro.mp3';tts('अपनी कंपनी के लिए पीपल डेस्क प्रो का लाइव डेमो और इंस्टॉलेशन गाइड देखें। बाय गेट एक्स्ट्रा।',outro,rate='+5%')
+    outro=work/'outro.mp3';tts(item['outro_voice'],outro,rate='+5%')
     outro_d=math.ceil(max(5,duration(outro)+.4)*30)/30
     v=work/'99-ending.mp4';long_card(closing,outro_d,v);paths.append(v);voices.append((t,outro));t+=outro_d
     silent=work/'silent.mp4';concat_video(paths,silent);snd=work/'mix.wav';soundmix(voices,t,snd,sum(map(ord,key)))

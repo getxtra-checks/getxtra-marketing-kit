@@ -1,0 +1,51 @@
+name: PeopleDesk Pro brand-corrected native Features Long
+on:
+  push:
+    branches: [rebuild/peopledesk-pro-v10-20270101]
+    paths: ['.github/workflows/peopledesk-brand-corrected-features.yml']
+permissions:
+  contents: read
+jobs:
+  features:
+    if: github.repository == 'getxtra-checks/getxtra-marketing-kit'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - working-directory: rebuild/peopledesk-pro
+        run: |
+          for f in input-bundle-*.zip; do unzip -oq "$f"; done
+          python - <<'PY'
+          import json,pathlib,hashlib
+          for p,h in json.load(open('input-manifest.json')).items():assert hashlib.sha256(pathlib.Path(p).read_bytes()).hexdigest()==h,p
+          s=json.load(open('content-v10.json'))
+          assert s['brand']=='PeopleDesk Pro' and 'पीपल डेस्क प्रो' in s['long'][0]['intro_voice']
+          assert 'एडुनोवा' not in pathlib.Path('render.py').read_text()
+          print('PASS spoken opening uses PeopleDesk Pro brand')
+          PY
+      - run: |
+          python -m pip install --quiet edge-tts pillow numpy
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+      - name: Rerender only corrected features long video
+        env:
+          PACK_OUTPUT: ${{ runner.temp }}/pack
+          PYTHONUNBUFFERED: '1'
+        run: python rebuild/peopledesk-pro/render.py long-features
+      - name: Decode and verify opening audio and exact native video
+        run: |
+          f="$RUNNER_TEMP/pack/youtube-videos/hr-management-system-pro/hr-management-system-pro.mp4"
+          ffmpeg -v error -i "$f" -f null -
+          ffmpeg -hide_banner -i "$f" -t 10 -vn -af volumedetect -f null - 2>&1 | grep -E 'mean_volume|max_volume'
+          ffprobe -v error -show_entries stream=codec_name,width,height,bit_rate -show_entries format=duration,size -of json "$f"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: peopledesk-v10-brand-corrected-long-features
+          path: ${{ runner.temp }}/pack/
+          if-no-files-found: error
+          retention-days: 7
