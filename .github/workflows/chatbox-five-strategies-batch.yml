@@ -1,0 +1,23 @@
+name: ChatBox Pro batched Madhur narration fallback
+on:
+  push:
+    branches: ['concept/chatbox-five-strategies-20270102']
+    paths: ['concept/chatbox-five-strategies/batch_voice.py','.github/workflows/chatbox-five-strategies-batch.yml']
+permissions:
+  contents: read
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install edge-tts
+      - run: python concept/chatbox-five-strategies/batch_voice.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chatbox-five-strategy-madhur-batch
+          path: out-batch/
+          retention-days: 7
