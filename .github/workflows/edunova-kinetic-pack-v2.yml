@@ -1,0 +1,79 @@
+name: EduNova ERP 38-item Campus Ivy kinetic marketing rebuild
+on:
+  push:
+    branches: [rebuild/edunova-erp-kinetic-20270102]
+    paths: ['.github/workflows/edunova-kinetic-pack-v2.yml']
+permissions:
+  contents: read
+jobs:
+  render:
+    if: github.repository == 'getxtra-checks/getxtra-marketing-kit'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        group: [reels-1, reels-2, reels-3, reels-4, shorts, stories, long-features, long-install, posts-1, posts-2, posts-3, posts-4]
+    env:
+      PACK_OUTPUT: staging-output
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore verified authorized capture bundles
+        working-directory: rebuild/edunova-erp
+        run: for f in input-bundle-*.zip; do unzip -oq "$f"; done
+      - name: Verify exact capture and logo hashes
+        run: |
+          python - <<'PY'
+          import json,pathlib,hashlib
+          q=pathlib.Path('rebuild/edunova-erp')
+          expected=json.loads((q/'input-manifest.json').read_text())
+          actual={p.relative_to(q).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in (q/'input').rglob('*') if p.is_file()}
+          assert actual==expected
+          assert actual['input/screens/brand-logo.png']=='2b19e0beceb8b348b54e021d99da6a91376654af12f760ca6311471d86e2e63f'
+          print('PASS exact source captures',len(actual))
+          PY
+      - name: Prepare native rendering tools
+        run: |
+          python -m pip install --quiet pillow numpy edge-tts
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-dejavu-core
+      - run: python rebuild/edunova-erp/kinetic.py "${{ matrix.group }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: edunova-kinetic-${{ matrix.group }}
+          path: staging-output
+          if-no-files-found: error
+          retention-days: 7
+  verify:
+    needs: render
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      PACK_OUTPUT: staging-output
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - working-directory: rebuild/edunova-erp
+        run: for f in input-bundle-*.zip; do unzip -oq "$f"; done
+      - run: |
+          python -m pip install --quiet pillow
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: edunova-kinetic-*
+          merge-multiple: true
+          path: staging-output
+      - run: python rebuild/edunova-erp/qa.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: edunova-erp-kinetic-38-items-staging
+          path: staging-output
+          if-no-files-found: error
+          retention-days: 7
