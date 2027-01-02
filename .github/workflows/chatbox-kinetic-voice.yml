@@ -1,0 +1,22 @@
+name: ChatBox kinetic Hindi voice
+on:
+  push:
+    branches: ['concept/chatbox-kinetic-20270102']
+    paths: ['concept/chatbox-kinetic/**', '.github/workflows/chatbox-kinetic-voice.yml']
+permissions:
+  contents: read
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install edge-tts
+      - run: python concept/chatbox-kinetic/voice.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chatbox-kinetic-hindi-voice
+          path: out-kinetic/
