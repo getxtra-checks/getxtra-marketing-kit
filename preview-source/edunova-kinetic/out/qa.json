@@ -1,0 +1,15 @@
+{
+  "video_sha256": "51a1fb54760c1540e6a323e48c6f3aca1f789da15c6e512144e61abe768308ec",
+  "actual_product_version": "10.1.0",
+  "package_sha256": "39f4d76ca8707d558b46f5289ec7c11a384b5ce9ce1eeaad005e0d200f681e8e",
+  "logo_sha256": "2b19e0beceb8b348b54e021d99da6a91376654af12f760ca6311471d86e2e63f",
+  "voice": "hi-IN-MadhurNeural",
+  "voice_alignment": 1.0,
+  "decoded_audio_correlation": 0.9994547576016479,
+  "scenes": 8,
+  "duration": 41.533333,
+  "native_pixels": [
+    1080,
+    1920
+  ]
+}
