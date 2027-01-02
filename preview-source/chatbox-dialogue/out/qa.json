@@ -1,0 +1,238 @@
+{
+  "duration": 67.166667,
+  "lines": [
+    {
+      "id": "01",
+      "speaker": "ravi",
+      "text": "मैं चैटबॉक्स प्रो क्यों खरीदूँ? व्हाट्सऐप तो पहले से ही है।",
+      "caption": "Why buy ChatBox Pro if I already have WhatsApp?",
+      "start": 0.0,
+      "frames": 145,
+      "duration": 6.041666666666667,
+      "speech_duration": 5.818625,
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "+10Hz"
+    },
+    {
+      "id": "02",
+      "speaker": "arjun",
+      "text": "कस्टमर बढ़ें तो देर से जवाब देने पर बिक्री का मौका छूट सकता है। टीम इनबॉक्स में अलग अलग बातचीत एक जगह देखो।",
+      "caption": "Manage conversations together, reduce missed opportunities.",
+      "start": 6.041666666666667,
+      "frames": 248,
+      "duration": 10.333333333333334,
+      "speech_duration": 10.074041666666666,
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "-8Hz"
+    },
+    {
+      "id": "03",
+      "speaker": "ravi",
+      "text": "मतलब, मेरा स्टाफ भी कस्टमर को जवाब दे पाएगा?",
+      "caption": "Can my staff handle customer replies too?",
+      "start": 16.375,
+      "frames": 98,
+      "duration": 4.083333333333333,
+      "speech_duration": 3.8295416666666666,
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "+10Hz"
+    },
+    {
+      "id": "04",
+      "speaker": "arjun",
+      "text": "हाँ। टीम इनबॉक्स में सही चैट खोलो, सवाल पढ़ो और जवाब भेजो।",
+      "caption": "Read, reply and continue conversations as a team.",
+      "start": 20.458333333333332,
+      "frames": 159,
+      "duration": 6.625,
+      "speech_duration": 6.380958333333333,
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "-8Hz"
+    },
+    {
+      "id": "05",
+      "speaker": "ravi",
+      "text": "डिलीवरी और प्राइस के वही सवाल बार बार आते हैं। समय बहुत जाता है!",
+      "caption": "Repeated delivery and price questions take time!",
+      "start": 27.083333333333332,
+      "frames": 171,
+      "duration": 7.125,
+      "speech_duration": 6.886375,
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "+10Hz"
+    },
+    {
+      "id": "06",
+      "speaker": "arjun",
+      "text": "कीवर्ड के लिए रिप्लाई रूल सेट करो। मैच होने पर तय जवाब भेजने का वर्कफ़्लो देखो।",
+      "caption": "Configure keyword reply rules for repetitive questions.",
+      "start": 34.208333333333336,
+      "frames": 183,
+      "duration": 7.625,
+      "speech_duration": 7.369041666666667,
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "-8Hz"
+    },
+    {
+      "id": "07",
+      "speaker": "ravi",
+      "text": "और कस्टमर का नाम और नंबर बाद में कहाँ मिलेगा?",
+      "caption": "Where do I find my customer details later?",
+      "start": 41.833333333333336,
+      "frames": 95,
+      "duration": 3.9583333333333335,
+      "speech_duration": 3.7272916666666664,
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "+10Hz"
+    },
+    {
+      "id": "08",
+      "speaker": "arjun",
+      "text": "कॉन्टैक्ट मैनेजमेंट में नाम और नंबर के रिकॉर्ड व्यवस्थित रखो।",
+      "caption": "Organise customer names and phone numbers.",
+      "start": 45.791666666666664,
+      "frames": 119,
+      "duration": 4.958333333333333,
+      "speech_duration": 4.726208333333333,
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "-8Hz"
+    },
+    {
+      "id": "09",
+      "speaker": "ravi",
+      "text": "अच्छा! खरीदने पर क्या मिलेगा?",
+      "caption": "Great! What do I get when I buy?",
+      "start": 50.75,
+      "frames": 91,
+      "duration": 3.7916666666666665,
+      "speech_duration": 3.5461666666666667,
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "+10Hz"
+    },
+    {
+      "id": "10",
+      "speaker": "arjun",
+      "text": "चैटबॉक्स प्रो व्हाट्सऐप सी आर एम और मार्केटिंग सास स्क्रिप्ट है, सोर्स कोड के साथ। खरीदने से पहले असली डेमो देखो। गेट एक्स्ट्रा कमेंट करो।",
+      "caption": "WhatsApp CRM & marketing script with source code. Explore the real demo.",
+      "start": 54.541666666666664,
+      "frames": 303,
+      "duration": 12.625,
+      "speech_duration": 12.39375,
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "-8Hz"
+    }
+  ],
+  "sha256": "3209f367deffe7b9f14be83570081e97b5fff59c7af7e735e4d5b628f81167f4",
+  "rhubarb_phonetic_lip_cues": {
+    "01": 33,
+    "02": 60,
+    "03": 26,
+    "04": 33,
+    "05": 38,
+    "06": 44,
+    "07": 29,
+    "08": 28,
+    "09": 17,
+    "10": 73
+  },
+  "fictional_digital_actors": true,
+  "actual_mouth_shape_variants": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "X"
+  ],
+  "profile_portraits": [
+    "ravi",
+    "arjun",
+    "asha",
+    "meera"
+  ],
+  "actual_logo": true,
+  "no_screenshots_or_recording": true,
+  "ai_disclosure": true,
+  "audio_rms_by_line": [
+    {
+      "id": "01",
+      "speaker": "ravi",
+      "rms": 0.104,
+      "mouth_cues": 33,
+      "distinct_shapes": 7
+    },
+    {
+      "id": "02",
+      "speaker": "arjun",
+      "rms": 0.1145,
+      "mouth_cues": 60,
+      "distinct_shapes": 7
+    },
+    {
+      "id": "03",
+      "speaker": "ravi",
+      "rms": 0.1143,
+      "mouth_cues": 26,
+      "distinct_shapes": 8
+    },
+    {
+      "id": "04",
+      "speaker": "arjun",
+      "rms": 0.1145,
+      "mouth_cues": 33,
+      "distinct_shapes": 7
+    },
+    {
+      "id": "05",
+      "speaker": "ravi",
+      "rms": 0.1144,
+      "mouth_cues": 38,
+      "distinct_shapes": 7
+    },
+    {
+      "id": "06",
+      "speaker": "arjun",
+      "rms": 0.1146,
+      "mouth_cues": 44,
+      "distinct_shapes": 9
+    },
+    {
+      "id": "07",
+      "speaker": "ravi",
+      "rms": 0.1144,
+      "mouth_cues": 29,
+      "distinct_shapes": 8
+    },
+    {
+      "id": "08",
+      "speaker": "arjun",
+      "rms": 0.1144,
+      "mouth_cues": 28,
+      "distinct_shapes": 7
+    },
+    {
+      "id": "09",
+      "speaker": "ravi",
+      "rms": 0.1119,
+      "mouth_cues": 17,
+      "distinct_shapes": 6
+    },
+    {
+      "id": "10",
+      "speaker": "arjun",
+      "rms": 0.1117,
+      "mouth_cues": 73,
+      "distinct_shapes": 8
+    }
+  ],
+  "lip_sync_method": "Rhubarb phonetic recognizer with nine actual facial morph targets; approximate Hindi viseme alignment, not exact phoneme-perfect lip sync",
+  "voice_profiles": [
+    "Microsoft hi-IN-MadhurNeural +10Hz rate +10%",
+    "Microsoft hi-IN-MadhurNeural -8Hz rate +5%"
+  ],
+  "model_license": "https://github.com/makehumancommunity/mpfb2/blob/master/LICENSE.md",
+  "voice_artifact": 18441496871
+}
