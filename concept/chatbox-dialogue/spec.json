@@ -2,61 +2,61 @@
   {
     "id": "01",
     "speaker": "ravi",
-    "text": "भाई, कस्टमर मेरा था, ऑर्डर किसी और का! देर से जवाब दिया तो मौका निकल गया।",
-    "caption": "Customer mera tha, order kisi aur ka!"
+    "text": "मैं चैटबॉक्स प्रो क्यों खरीदूँ? व्हाट्सऐप तो पहले से ही है।",
+    "caption": "Why buy ChatBox Pro if I already have WhatsApp?"
   },
   {
     "id": "02",
     "speaker": "arjun",
-    "text": "इसीलिए चैटबॉक्स प्रो का टीम इनबॉक्स देखो। अलग अलग बातचीत एक जगह मिलती है।",
-    "caption": "Bring your customer conversations together."
+    "text": "कस्टमर बढ़ें तो देर से जवाब देने पर बिक्री का मौका छूट सकता है। टीम इनबॉक्स में अलग अलग बातचीत एक जगह देखो।",
+    "caption": "Manage conversations together, reduce missed opportunities."
   },
   {
     "id": "03",
     "speaker": "ravi",
-    "text": "मतलब, मैं और मेरी टीम दोनों बातचीत संभाल सकते हैं?",
-    "caption": "Can my team handle the chats too?"
+    "text": "मतलब, मेरा स्टाफ भी कस्टमर को जवाब दे पाएगा?",
+    "caption": "Can my staff handle customer replies too?"
   },
   {
     "id": "04",
     "speaker": "arjun",
-    "text": "हाँ। सही चैट खोलो, सवाल पढ़ो और जवाब भेजो।",
-    "caption": "Open the chat, read and reply."
+    "text": "हाँ। टीम इनबॉक्स में सही चैट खोलो, सवाल पढ़ो और जवाब भेजो।",
+    "caption": "Read, reply and continue conversations as a team."
   },
   {
     "id": "05",
     "speaker": "ravi",
-    "text": "लेकिन डिलीवरी और प्राइस के वही सवाल बार बार आते हैं!",
-    "caption": "What about repeated price and delivery questions?"
+    "text": "डिलीवरी और प्राइस के वही सवाल बार बार आते हैं। समय बहुत जाता है!",
+    "caption": "Repeated delivery and price questions take time!"
   },
   {
     "id": "06",
     "speaker": "arjun",
-    "text": "कीवर्ड के लिए रिप्लाई रूल सेट करो। मैच होने पर तय जवाब का वर्कफ़्लो देखो।",
-    "caption": "Set a keyword-based reply rule."
+    "text": "कीवर्ड के लिए रिप्लाई रूल सेट करो। मैच होने पर तय जवाब भेजने का वर्कफ़्लो देखो।",
+    "caption": "Configure keyword reply rules for repetitive questions."
   },
   {
     "id": "07",
     "speaker": "ravi",
     "text": "और कस्टमर का नाम और नंबर बाद में कहाँ मिलेगा?",
-    "caption": "Where do I find the customer details?"
+    "caption": "Where do I find my customer details later?"
   },
   {
     "id": "08",
     "speaker": "arjun",
     "text": "कॉन्टैक्ट मैनेजमेंट में नाम और नंबर के रिकॉर्ड व्यवस्थित रखो।",
-    "caption": "Organise names and phone numbers in contacts."
+    "caption": "Organise customer names and phone numbers."
   },
   {
     "id": "09",
     "speaker": "ravi",
-    "text": "अच्छा! इसका असली डेमो कहाँ मिलेगा?",
-    "caption": "Great! Where can I see the real demo?"
+    "text": "अच्छा! खरीदने पर क्या मिलेगा?",
+    "caption": "Great! What do I get when I buy?"
   },
   {
     "id": "10",
     "speaker": "arjun",
-    "text": "चैटबॉक्स प्रो, बाय गेट एक्स्ट्रा। डेमो के लिए गेट एक्स्ट्रा कमेंट करो।",
-    "caption": "Comment GETXTRA to explore the real demo."
+    "text": "चैटबॉक्स प्रो व्हाट्सऐप सी आर एम और मार्केटिंग सास स्क्रिप्ट है, सोर्स कोड के साथ। खरीदने से पहले असली डेमो देखो। गेट एक्स्ट्रा कमेंट करो।",
+    "caption": "WhatsApp CRM & marketing script with source code. Explore the real demo."
   }
 ]
