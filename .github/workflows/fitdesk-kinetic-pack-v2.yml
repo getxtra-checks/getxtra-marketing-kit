@@ -1,20 +1,21 @@
-name: FitDesk Pro 38-item fitness kinetic marketing rebuild
+name: FitDesk Pro recovery - four reels and consolidated QA
 on:
   push:
     branches: [rebuild/fitdesk-pro-kinetic-20270102]
     paths: ['.github/workflows/fitdesk-kinetic-pack-v2.yml']
 permissions:
   contents: read
+  actions: read
 jobs:
   render:
     if: github.repository == 'getxtra-checks/getxtra-marketing-kit'
     runs-on: ubuntu-24.04
-    timeout-minutes: 35
+    timeout-minutes: 60
     strategy:
       fail-fast: false
-      max-parallel: 4
+      max-parallel: 1
       matrix:
-        group: [reels-1, reels-2, reels-3, reels-4, shorts, stories, long-features, long-install, posts-1, posts-2, posts-3, posts-4]
+        group: [reel-05, reel-06, reel-07, reel-08]
     env:
       PACK_OUTPUT: staging-output
     steps:
@@ -44,14 +45,14 @@ jobs:
       - run: python rebuild/fitdesk-pro/kinetic.py "${{ matrix.group }}"
       - uses: actions/upload-artifact@v4
         with:
-          name: fitdesk-kinetic-${{ matrix.group }}
+          name: fitdesk-recovery-${{ matrix.group }}
           path: staging-output
           if-no-files-found: error
           retention-days: 7
   verify:
     needs: render
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 60
     env:
       PACK_OUTPUT: staging-output
     steps:
@@ -68,6 +69,14 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           pattern: fitdesk-kinetic-*
+          github-token: ${{ github.token }}
+          repository: getxtra-checks/getxtra-marketing-kit
+          run-id: 53271822787
+          merge-multiple: true
+          path: staging-output
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: fitdesk-recovery-*
           merge-multiple: true
           path: staging-output
       - name: Add verified original nonmusical effects to all reels and shorts

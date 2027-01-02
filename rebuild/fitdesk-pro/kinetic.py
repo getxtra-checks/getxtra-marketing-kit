@@ -83,7 +83,7 @@ def icon(d,x,y,r,kind,c):
   box(-.85,-.76,1.7,1.52,.1);line([(-.85,-.22),(.85,-.22)]);line([(-.26,-.22),(-.26,.76)]);line([(-.26,.28),(.85,.28)])
 def norm(s):return ''.join(x for x in unicodedata.normalize('NFC',s) if unicodedata.category(x)[0] in 'LMN').casefold()
 async def synth(say,out):
- for i in range(4):
+ for i in range(10):
   try:
    words=[]
    with out.open('wb') as f:
@@ -93,9 +93,10 @@ async def synth(say,out):
    ratio=difflib.SequenceMatcher(None,norm(say),norm(''.join(w['text'] for w in words)),autojunk=False).ratio()
    assert words and ratio>.93 and out.stat().st_size>1500,(say,ratio)
    return words,ratio
-  except Exception:
-   if i==3:raise
-   await asyncio.sleep(7*(i+1))
+  except Exception as exc:
+   print('Microsoft TTS retry', i+1, type(exc).__name__, flush=True)
+   if i==9:raise
+   await asyncio.sleep(min(90,15*(i+1)))
 def voice(say,out):
  words,ratio=asyncio.run(synth(say,out))
  a=np.frombuffer(subprocess.check_output(['ffmpeg','-v','error','-i',str(out),'-f','s16le','-ac','1','-ar',str(SR),'-']),dtype='<i2').astype(np.float32)/32768
@@ -196,6 +197,7 @@ def main():
  group=sys.argv[1]
  groups={'reel-15':[x for x in L.SPEC['reels'] if x['key']=='reel-15'],'shorts':L.SPEC['shorts'],'stories':L.SPEC['stories'],'long-features':[L.SPEC['long'][0]],'long-install':[L.SPEC['long'][1]]}
  for n in range(4):groups[f'reels-{n+1}']=L.SPEC['reels'][n*4:n*4+4];groups[f'posts-{n+1}']=L.SPEC['posts'][n*4:n*4+4]
+ for x in L.SPEC['reels']:groups[x['key']]=[x]
  for item in groups[group]:
   if group.startswith('long'):L.render_long(item)
   elif group.startswith('posts'):L.post_render(item)
