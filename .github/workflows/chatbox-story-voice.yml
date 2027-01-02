@@ -1,0 +1,22 @@
+name: ChatBox cinematic story voice
+on:
+  push:
+    branches: ['concept/chatbox-story-cinema-20270102']
+    paths: ['concept/chatbox-story/**', '.github/workflows/chatbox-story-voice.yml']
+permissions:
+  contents: read
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install edge-tts
+      - run: python concept/chatbox-story/voice.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cinematic-story-voice
+          path: out-dialogue/
