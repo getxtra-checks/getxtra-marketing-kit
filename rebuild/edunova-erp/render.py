@@ -339,7 +339,7 @@ def mmss(t):t=int(t);return f'{t//60}:{t%60:02d}'
 def render_long(item):
     key=item['key'];folder=OUT/'youtube-videos'/FOLDER;work=TMP/key;work.mkdir(exist_ok=True)
     filename='school-erp' if key=='video' else 'school-erp-02';suffix='' if key=='video' else '-02'
-    head='Actual Features Walkthrough' if key=='video' else 'Fresh Installation Walkthrough'
+    head='School ERP: Full Hindi Demo' if key=='video' else 'Fresh School ERP Install'
     thumbshot='dashboard' if key=='video' else 'install-requirements'
     welcome=long_art(head,'EduNova ERP v10.1.0 • Genuine native screen recordings',thumbshot)
     welcome.resize((1280,720),Image.Resampling.LANCZOS).save(folder/f'thumbnail{suffix}.png')
