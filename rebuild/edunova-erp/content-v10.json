@@ -4,11 +4,11 @@
   "version": "10.1.0",
   "folder": "school-erp",
   "palette": {
-    "dark": "#103832",
-    "surface": "#1C4C43",
-    "mint": "#A6DF9A",
-    "accent": "#F5B64E",
-    "white": "#F4F5E9"
+    "dark": "#103B35",
+    "surface": "#277264",
+    "mint": "#77D9AE",
+    "accent": "#F7B648",
+    "white": "#F3F9F5"
   },
   "voice": "hi-IN-MadhurNeural",
   "source": {
@@ -20,13 +20,13 @@
   },
   "disclosure": {
     "visible": "AI-ASSISTED / REAL PRODUCT UI",
-    "caption": "AI-generated narration and AI-assisted editing. Actual product UI with fictional demo records. Android review screenshots show evaluation builds. Use official AI disclosure at upload."
+    "caption": "AI-generated narration; original conceptual motion graphics. Real software UI and synthetic school demo records only where shown."
   },
   "reels": [
     {
       "key": "reel-01",
       "style": "cinematic-urgency",
-      "hook": "School chal raha hai… ya registers?",
+      "hook": "Fees ka hisab? Register se?",
       "feature": "Campus command center",
       "shots": [
         "dashboard",
@@ -41,7 +41,7 @@
         "Check attendance by class"
       ],
       "voice": [
-        "स्कूल चल रहा है, या रजिस्टर चला रहे हैं? एक ही डैशबोर्ड पर आज का काम देखें।",
+        "स्कूल की फीस, उपस्थिति और रिजल्ट अलग-अलग रजिस्टर में हैं?",
         "विद्यार्थियों की सूची और प्रवेश रिकॉर्ड एक जगह।",
         "शुल्क वसूली और उपस्थिति के विकल्प देखिए।"
       ],
@@ -56,7 +56,7 @@
     {
       "key": "reel-02",
       "style": "day-in-the-life",
-      "hook": "Admission season, without the chaos",
+      "hook": "Admission ka record? Ek profile.",
       "feature": "Student admissions & records",
       "shots": [
         "admissions",
@@ -71,7 +71,7 @@
         "Linked parent accounts"
       ],
       "voice": [
-        "एडमिशन सीज़न में फाइलें ढूँढने में समय क्यों जाए? नया प्रवेश फॉर्म देखिए।",
+        "एडमिशन की फाइल के लिए अलग रजिस्टर क्यों खोजें?",
         "विद्यार्थी रिकॉर्ड और एक्सेल इंपोर्ट की जाँच एक ही सिस्टम में।",
         "पैरेंट अकाउंट भी छात्र रिकॉर्ड से जुड़े रहते हैं।"
       ],
@@ -86,7 +86,7 @@
     {
       "key": "reel-03",
       "style": "analytics-lens",
-      "hook": "Absent today? Know before the last bell",
+      "hook": "Aaj kaun absent? Class register.",
       "feature": "Class attendance",
       "shots": [
         "attendance",
@@ -99,7 +99,7 @@
         "See attendance overview"
       ],
       "voice": [
-        "बच्चा आज स्कूल नहीं आया? क्लास और सेक्शन की उपस्थिति यहाँ दिखती है।",
+        "बच्चा आज स्कूल नहीं आया? रोज़ की उपस्थिति क्लास के हिसाब से देखें।",
         "मंथली रजिस्टर से पूरे महीने की समीक्षा करें।",
         "अभिभावक अलर्ट के लिए अपना मैसेजिंग प्रोवाइडर सेट करें।"
       ],
@@ -114,7 +114,7 @@
     {
       "key": "reel-04",
       "style": "precision-zoom",
-      "hook": "Fees mili… receipt kahan hai?",
+      "hook": "Fees due? Receipt ready?",
       "feature": "Fee collection and receipts",
       "shots": [
         "fee-report",
@@ -129,7 +129,7 @@
         "Review outstanding dues"
       ],
       "voice": [
-        "फीस मिली, लेकिन रसीद कहाँ है? एडुनोवा की कलेक्शन रिपोर्ट में पूरा हिसाब देखिए।",
+        "फीस जमा हुई, लेकिन रसीद और बकाया का हिसाब कहाँ है?",
         "छात्र चुनकर शुल्क का रिकॉर्ड देखें।",
         "रसीदों की सूची और बकाया का हिसाब अलग से उपलब्ध है।"
       ],
@@ -144,7 +144,7 @@
     {
       "key": "reel-05",
       "style": "myth-reveal",
-      "hook": "Report card day should not be panic day",
+      "hook": "Result day? Pehle setup.",
       "feature": "Exams and report cards",
       "shots": [
         "exam",
@@ -157,7 +157,7 @@
         "Class and subject structure"
       ],
       "voice": [
-        "रिज़ल्ट वाले दिन घबराहट नहीं, पहले से तैयारी। परीक्षा सेटअप और अंक के विकल्प देखें।",
+        "रिजल्ट वाले दिन आखिरी समय की भागदौड़ क्यों?",
         "सीबीएसई या स्टेट बोर्ड का रिज़ल्ट सिस्टम स्कूल की सेटिंग से चुनें।",
         "प्रकाशित परिणाम अभिभावक पोर्टल में देखे जा सकते हैं।"
       ],
@@ -172,7 +172,7 @@
     {
       "key": "reel-06",
       "style": "technical-blueprint",
-      "hook": "Every class. One timetable.",
+      "hook": "Kaunsi class? Kaunsa period?",
       "feature": "Academics and timetable",
       "shots": [
         "academic",
@@ -185,7 +185,7 @@
         "Homework with attachments"
       ],
       "voice": [
-        "कौन सी क्लास किस पीरियड में? टाइमटेबल एक जगह देखिए।",
+        "कौन सी क्लास किस पीरियड में है, एक टाइमटेबल में देखिए।",
         "क्लास, सेक्शन और विषय स्कूल की संरचना के अनुसार सेट करें।",
         "होमवर्क और अटैचमेंट्स भी यहीं व्यवस्थित होते हैं।"
       ],
@@ -200,7 +200,7 @@
     {
       "key": "reel-07",
       "style": "people-first",
-      "hook": "Parents need answers, not another phone call",
+      "hook": "Parent ka sawaal? Portal par dekho.",
       "feature": "Connected parent experience",
       "shots": [
         "parents",
@@ -215,7 +215,7 @@
         "Eligible PTM booking"
       ],
       "voice": [
-        "पैरेंट को हर जानकारी के लिए स्कूल फोन क्यों करना पड़े? लिंक्ड पैरेंट अकाउंट देखिए।",
+        "अभिभावक को हर अपडेट के लिए फोन करने की ज़रूरत क्यों?",
         "एंड्रॉइड कम्पैनियन में बच्चे की उपस्थिति, होमवर्क और परिणाम उपलब्ध हैं।",
         "योग्य पी टी एम स्लॉट बुक या कैंसल किए जा सकते हैं।"
       ],
@@ -230,7 +230,7 @@
     {
       "key": "reel-08",
       "style": "brand-reveal",
-      "hook": "The school app is native, not a WebView",
+      "hook": "School app? Native Flutter.",
       "feature": "Android companion source kit",
       "shots": [
         "android-admin",
@@ -245,7 +245,7 @@
         "Hindi and dark-mode review screens"
       ],
       "voice": [
-        "ये सिर्फ वेबसाइट का वेबव्यू नहीं है। एडुनोवा एंड्रॉइड कम्पैनियन का नेटिव फ्लटर सोर्स साथ मिलता है।",
+        "स्कूल के लिए नेटिव एंड्रॉइड कम्पैनियन चाहिए? यह फ्लटर सोर्स किट देखिए।",
         "स्टूडेंट, पैरेंट, टीचर और एडमिन की अलग अनुमतियाँ हैं।",
         "दिया गया ए पी के टेस्ट साइन है, प्रोडक्शन साइनिंग अलग करनी होगी।"
       ],
@@ -260,7 +260,7 @@
     {
       "key": "reel-09",
       "style": "before-after",
-      "hook": "Payroll day, minus the spreadsheet chase",
+      "hook": "Payroll day? Staff record ready.",
       "feature": "Staff and payroll",
       "shots": [
         "staff",
@@ -275,7 +275,7 @@
         "Dashboard quick actions"
       ],
       "voice": [
-        "सैलरी वाले दिन स्प्रेडशीट ढूँढनी पड़ती है? स्टाफ डायरेक्टरी देखिए।",
+        "सैलरी वाले दिन हर स्टाफ का रिकॉर्ड व्यवस्थित है क्या?",
         "पेरोल सेटअप और महीने के रिकॉर्ड स्कूल के सिस्टम में हैं।",
         "स्टाफ की भूमिका के अनुसार उसका एक्सेस अलग रहता है।"
       ],
@@ -290,7 +290,7 @@
     {
       "key": "reel-10",
       "style": "screen-tour",
-      "hook": "Books, returns, fines: track the library",
+      "hook": "Book issued? Return kab?",
       "feature": "Library management",
       "shots": [
         "library",
@@ -303,7 +303,7 @@
         "Review reports"
       ],
       "voice": [
-        "लाइब्रेरी की किताब कहाँ है? बुक कैटलॉग, इश्यू और रिटर्न के रिकॉर्ड देखिए।",
+        "लाइब्रेरी की किताब किसके पास है और कब लौटनी है?",
         "लाइब्रेरी के ड्यू डेट और फाइन के विकल्प हैं।",
         "स्कूल की रिपोर्ट से रिकॉर्ड की समीक्षा करें।"
       ],
@@ -318,7 +318,7 @@
     {
       "key": "reel-11",
       "style": "decision-matrix",
-      "hook": "Route, stop, fee — one school system",
+      "hook": "Bus route? Student stop?",
       "feature": "School transport",
       "shots": [
         "transport",
@@ -331,7 +331,7 @@
         "Transport-related fee dues"
       ],
       "voice": [
-        "कौन सा बच्चा किस रूट से आता है? वाहन, रूट और स्टॉप की जानकारी देखिए।",
+        "कौन सा बच्चा किस बस स्टॉप से आता है?",
         "विद्यार्थी को उसके ट्रांसपोर्ट स्टॉप से जोड़ें।",
         "शुल्क के रिकॉर्ड में ट्रांसपोर्ट का हिसाब रखा जा सकता है।"
       ],
@@ -346,7 +346,7 @@
     {
       "key": "reel-12",
       "style": "modular-mosaic",
-      "hook": "Beds and stock should not be guesswork",
+      "hook": "Hostel beds? Stock records?",
       "feature": "Hostel and inventory",
       "shots": [
         "hostel",
@@ -359,7 +359,7 @@
         "School reports"
       ],
       "voice": [
-        "हॉस्टल में कितने बेड उपलब्ध हैं? कमरे और आवंटन का रिकॉर्ड देखिए।",
+        "खाली बेड और स्टॉक के रिकॉर्ड अंदाज़े से मत रखिए।",
         "इन्वेंट्री में स्टॉक और जारी वस्तुओं का प्रबंधन करें।",
         "ज़रूरी रिपोर्ट स्कूल की अपनी टीम देख सकती है।"
       ],
@@ -374,7 +374,7 @@
     {
       "key": "reel-13",
       "style": "fast-kinetic",
-      "hook": "One notice. The right school audience.",
+      "hook": "Notice ready? Right audience.",
       "feature": "Notice board and calendar",
       "shots": [
         "notices",
@@ -387,7 +387,7 @@
         "Role-scoped mobile notices"
       ],
       "voice": [
-        "एक नोटिस सही लोगों तक पहुँचे। स्कूल का नोटिस बोर्ड और कैलेंडर देखिए।",
+        "स्कूल का नोटिस सही लोगों तक पहुँचना चाहिए।",
         "इवेंट और छुट्टियों की जानकारी व्यवस्थित करें।",
         "एंड्रॉइड कम्पैनियन में नोटिस इनबॉक्स भी है।"
       ],
@@ -402,7 +402,7 @@
     {
       "key": "reel-14",
       "style": "sales-journey",
-      "hook": "Your own school website, inside the ERP",
+      "hook": "Website + admission? One system.",
       "feature": "Website and online admissions",
       "shots": [
         "website",
@@ -415,7 +415,7 @@
         "Staff admission workflow"
       ],
       "voice": [
-        "स्कूल की वेबसाइट और एडमिशन फॉर्म अलग-अलग सिस्टम में क्यों? असली डेमो देखिए।",
+        "स्कूल की वेबसाइट और प्रवेश फॉर्म अलग-अलग क्यों?",
         "परिवार ऑनलाइन आवेदन कर सकता है।",
         "स्कूल टीम अपने प्रवेश रिकॉर्ड की समीक्षा कर सकती है।"
       ],
@@ -430,7 +430,7 @@
     {
       "key": "reel-15",
       "style": "developer-inspect",
-      "hook": "Who sees which school data?",
+      "hook": "School data? Correct permissions.",
       "feature": "Roles and management reports",
       "shots": [
         "roles",
@@ -443,7 +443,7 @@
         "Administrator dashboard"
       ],
       "voice": [
-        "हर स्टाफ को हर डेटा दिखाने की ज़रूरत नहीं। रोल और परमिशन स्क्रीन देखिए।",
+        "हर कर्मचारी को हर स्कूल रिकॉर्ड की पहुँच क्यों हो?",
         "रिपोर्ट्स में स्कूल के रिकॉर्ड की समीक्षा करें।",
         "एडमिन और अन्य भूमिकाओं का एक्सेस अलग रहता है।"
       ],
@@ -458,7 +458,7 @@
     {
       "key": "reel-16",
       "style": "buyer-question",
-      "hook": "Make the school yours, not someone else’s",
+      "hook": "Apna server. Apna school ERP.",
       "feature": "Self-hosted installer and ownership",
       "shots": [
         "install-requirements",
@@ -473,7 +473,7 @@
         "Open installed school dashboard"
       ],
       "voice": [
-        "अपना स्कूल, अपना सर्वर, अपना डेटा। एडुनोवा का असली इंस्टॉलर देखिए।",
+        "अपना स्कूल सिस्टम अपने सर्वर पर चलाने से पहले सेटअप समझिए।",
         "पी एच पी और डेटाबेस रिक्वायरमेंट्स चेक करके सेटअप करें।",
         "लाइव साइट के लिए खरीद की लाइसेंस की ज़रूरत है।"
       ],
@@ -490,7 +490,7 @@
     {
       "key": "short-01",
       "style": "fast-kinetic",
-      "hook": "School ERP in 30 seconds",
+      "hook": "School fee ka hisab?",
       "feature": "A complete school-day tour",
       "shots": [
         "dashboard",
@@ -504,7 +504,7 @@
         "Fee collection and dues"
       ],
       "voice": [
-        "एडुनोवा ई आर पी में स्कूल के दिन की शुरुआत डैशबोर्ड से करें।",
+        "स्कूल की फीस का हिसाब एक जगह कैसे रखें?",
         "एडमिशन, उपस्थिति और फीस का रिकॉर्ड अलग-अलग मॉड्यूल में देखें।",
         "अपने स्कूल के लिए असली डेमो देखें।"
       ],
@@ -517,7 +517,7 @@
     {
       "key": "short-02",
       "style": "precision-zoom",
-      "hook": "School admin to parent app",
+      "hook": "School app? Native Flutter.",
       "feature": "Native Android companion",
       "shots": [
         "android-admin",
@@ -530,7 +530,7 @@
         "Role-based PTM workflows"
       ],
       "voice": [
-        "स्कूल एडमिन से पैरेंट तक, अलग रोल के लिए अलग अनुभव।",
+        "स्कूल के लिए नेटिव एंड्रॉइड ऐप चाहिए? फ्लटर कम्पैनियन सोर्स किट देखिए।",
         "एंड्रॉइड कम्पैनियन का सोर्स और टेस्ट बिल्ड शामिल है।",
         "प्रोडक्शन ऐप के लिए स्कूल की साइनिंग और कॉन्फ़िगरेशन ज़रूरी है।"
       ],
@@ -545,7 +545,7 @@
     {
       "key": "post-01",
       "style": "editorial",
-      "hook": "School chal raha hai… ya registers?",
+      "hook": "Daily school command desk",
       "feature": "Campus command center field guide",
       "points": [
         "Start with today at school",
@@ -588,8 +588,8 @@
     },
     {
       "key": "post-02",
-      "style": "timeline",
-      "hook": "Admission season, without the chaos",
+      "style": "blueprint",
+      "hook": "Admission: from enquiry to student",
       "feature": "Student admissions & records field guide",
       "points": [
         "Capture a new admission",
@@ -632,8 +632,8 @@
     },
     {
       "key": "post-03",
-      "style": "data",
-      "hook": "Absent today? Know before the last bell",
+      "style": "timeline",
+      "hook": "Daily attendance register",
       "feature": "Class attendance field guide",
       "points": [
         "Select the class and date",
@@ -675,8 +675,8 @@
     },
     {
       "key": "post-04",
-      "style": "technical",
-      "hook": "Fee register se receipt tak",
+      "style": "myth",
+      "hook": "Fee records and receipt trail",
       "feature": "Fee collection and receipts field guide",
       "points": [
         "Choose the student",
@@ -719,8 +719,8 @@
     },
     {
       "key": "post-05",
-      "style": "myth",
-      "hook": "Report card day should not be panic day",
+      "style": "showcase",
+      "hook": "Exam setup to result review",
       "feature": "Exams and report cards field guide",
       "points": [
         "Plan the exam",
@@ -763,8 +763,8 @@
     },
     {
       "key": "post-06",
-      "style": "blueprint",
-      "hook": "Every class. One timetable.",
+      "style": "brand",
+      "hook": "Timetable and classroom tasks",
       "feature": "Academics and timetable field guide",
       "points": [
         "Start with classes",
@@ -807,8 +807,8 @@
     },
     {
       "key": "post-07",
-      "style": "people",
-      "hook": "Parents need answers, not another phone call",
+      "style": "data",
+      "hook": "Parent experience at a glance",
       "feature": "Connected parent experience field guide",
       "points": [
         "Connect the parent account",
@@ -851,8 +851,8 @@
     },
     {
       "key": "post-08",
-      "style": "showcase",
-      "hook": "The school app is native, not a WebView",
+      "style": "calm",
+      "hook": "Native companion, role by role",
       "feature": "Android companion source kit field guide",
       "points": [
         "Native Flutter source comes with ERP",
@@ -896,7 +896,7 @@
     {
       "key": "post-09",
       "style": "campaign",
-      "hook": "Payroll day, minus the spreadsheet chase",
+      "hook": "Staff payroll checklist",
       "feature": "Staff and payroll field guide",
       "points": [
         "Browse the staff directory",
@@ -939,8 +939,8 @@
     },
     {
       "key": "post-10",
-      "style": "tour",
-      "hook": "Books, returns, fines: track the library",
+      "style": "technical",
+      "hook": "Library issue and return",
       "feature": "Library management field guide",
       "points": [
         "Browse the book catalog",
@@ -982,8 +982,8 @@
     },
     {
       "key": "post-11",
-      "style": "decision",
-      "hook": "Route, stop, fee — one school system",
+      "style": "checklist",
+      "hook": "Transport route and stop records",
       "feature": "School transport field guide",
       "points": [
         "Review vehicles and routes",
@@ -1026,8 +1026,8 @@
     },
     {
       "key": "post-12",
-      "style": "tips",
-      "hook": "Beds and stock should not be guesswork",
+      "style": "faq",
+      "hook": "Hostel and inventory planning",
       "feature": "Hostel and inventory field guide",
       "points": [
         "View hostel room records",
@@ -1068,8 +1068,8 @@
     },
     {
       "key": "post-13",
-      "style": "calm",
-      "hook": "One notice. The right school audience.",
+      "style": "tour",
+      "hook": "Notices and school calendar",
       "feature": "Notice board and calendar field guide",
       "points": [
         "Publish school notices",
@@ -1112,8 +1112,8 @@
     },
     {
       "key": "post-14",
-      "style": "brand",
-      "hook": "Your own school website, inside the ERP",
+      "style": "tips",
+      "hook": "School website and applications",
       "feature": "Website and online admissions field guide",
       "points": [
         "Start from the school website",
@@ -1156,8 +1156,8 @@
     },
     {
       "key": "post-15",
-      "style": "checklist",
-      "hook": "Who sees which school data?",
+      "style": "decision",
+      "hook": "Role-based school records",
       "feature": "Roles and management reports field guide",
       "points": [
         "Review role permission matrix",
@@ -1200,8 +1200,8 @@
     },
     {
       "key": "post-16",
-      "style": "faq",
-      "hook": "Make the school yours, not someone else’s",
+      "style": "people",
+      "hook": "Self-hosted school setup",
       "feature": "Self-hosted installer and ownership field guide",
       "points": [
         "Check PHP requirements",
@@ -1247,7 +1247,7 @@
     {
       "key": "story-01",
       "style": "urgent-story",
-      "hook": "Know today’s school status",
+      "hook": "School desk ka daily check?",
       "feature": "Campus dashboard",
       "shots": [
         "dashboard",
@@ -1269,7 +1269,7 @@
     {
       "key": "story-02",
       "style": "technical-story",
-      "hook": "Your school, mobile-ready",
+      "hook": "School app? Native experience.",
       "feature": "Android evaluation kit",
       "shots": [
         "android-student",
@@ -1292,7 +1292,7 @@
   "long": [
     {
       "key": "video",
-      "title": "EduNova ERP v10.1.0 Full School ERP Demo | Admissions, Fees, Attendance & Exams",
+      "title": "EduNova ERP v10.1.0 Hindi Features Demo | Admissions, Fees, Attendance, Exams & Parent Portal",
       "description": "Complete native browser walkthrough of the released EduNova ERP v10.1.0 in an isolated school demo: admissions, student records, attendance, fees, exams, operations, roles, website. The included Android Flutter companion is a separate evaluation kit; production signing and background push setup are school-specific. No live providers or real pupil records are used.",
       "keywords": [
         "EduNova ERP",
@@ -1456,7 +1456,7 @@
     },
     {
       "key": "video-02",
-      "title": "EduNova ERP v10.1.0 Installation Tutorial | Real PHP + MariaDB Setup & First Login",
+      "title": "EduNova ERP v10.1.0 Fresh Installation in Hindi | PHP + MariaDB, Licence & First Dashboard",
       "description": "Actual fresh local installation of the released EduNova ERP v10.1.0 buyer package, PHP 8.4 and MariaDB 11.8.9. Requirements, database, school, licence and first login. Production uses your purchased licence and hosting configuration. Local test skip demonstrated; no activation request sent.",
       "keywords": [
         "EduNova ERP installation",
