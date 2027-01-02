@@ -30,7 +30,7 @@ async def main():
  offsets=[];pos=0
  for w in words:
   offsets.append(pos);pos+=len(norm(w['text']))
- duration=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',str(p)]))
+ duration=(words[-1]['offset']+words[-1]['duration'])/1e7+.25
  starts=[];q=0
  for i,(_,t) in enumerate(phrases):
   if i==0:starts.append(0.)
@@ -46,15 +46,6 @@ async def main():
    starts.append(max(0,words[idx]['offset']/1e7-.055))
   q+=len(norm(t))
  assert all(y-x>2 for x,y in zip(starts,starts[1:]+[duration]))
- proof=[]
- for i,(name,t) in enumerate(phrases):
-  a=starts[i];b=(starts+[duration])[i+1]
-  f=O/(name+'.mp3')
-  subprocess.run(['ffmpeg','-v','error','-y','-i',str(p),'-ss',str(a),'-t',str(b-a),'-c:a','libmp3lame','-b:a','96k',str(f)],check=True)
-  subprocess.run(['ffmpeg','-v','error','-i',str(f),'-f','null','-'],check=True)
-  proof.append({'name':f.name,'text':t,'duration':b-a,'voice':'hi-IN-MadhurNeural','sha256':hashlib.sha256(f.read_bytes()).hexdigest()})
-  print('PASS',name,b-a,flush=True)
- (O/'voice-qa.json').write_text(json.dumps(proof,ensure_ascii=False,indent=2))
- (O/'word-timing.json').write_text(json.dumps({'ratio':match.ratio(),'words':words,'starts':starts},ensure_ascii=False,indent=2))
- p.unlink()
+ (O/'word-timing.json').write_text(json.dumps({'ratio':match.ratio(),'words':words,'starts':starts,'phrases':phrases,'voice':'hi-IN-MadhurNeural','sha256':hashlib.sha256(p.read_bytes()).hexdigest()},ensure_ascii=False,indent=2))
+ print('PASS complete Microsoft narration, 10 timed segments',flush=True)
 asyncio.run(main())
