@@ -21,7 +21,7 @@ def native_brand(d,w,y=130):
 L.brand=native_brand
 old_long_art=L.long_art
 def new_long_art(*args,**kwargs):
- im=old_long_art(*args,**kwargs);d=ImageDraw.Draw(im);d.rounded_rectangle((62,46,624,158),19,fill=(5,25,21));l=LOGO.resize((345,108),Image.Resampling.LANCZOS);im.paste(l,(73,47),l);return im
+ im=old_long_art(*args,**kwargs);d=ImageDraw.Draw(im);d.rounded_rectangle((62,46,740,158),19,fill=(5,25,21));l=LOGO.resize((345,108),Image.Resampling.LANCZOS);im.paste(l,(73,47),l);return im
 L.long_art=new_long_art
 COLORS=[((8,27,23),(112,231,175),(248,185,99)),((16,42,38),(126,213,221),(249,207,137)),((12,30,22),(191,237,158),(250,173,83)),((17,33,30),(113,217,182),(236,190,111))]
 def F(n,t='b'):
@@ -177,7 +177,7 @@ def render(item,kind,idx):
 def main():
  assert features.check_feature('raqm'), 'Devanagari shaping unavailable'
  group=sys.argv[1]
- groups={'shorts':L.SPEC['shorts'],'stories':L.SPEC['stories'],'long-features':[L.SPEC['long'][0]],'long-install':[L.SPEC['long'][1]]}
+ groups={'reel-15':[x for x in L.SPEC['reels'] if x['key']=='reel-15'],'shorts':L.SPEC['shorts'],'stories':L.SPEC['stories'],'long-features':[L.SPEC['long'][0]],'long-install':[L.SPEC['long'][1]]}
  for n in range(4):groups[f'reels-{n+1}']=L.SPEC['reels'][n*4:n*4+4];groups[f'posts-{n+1}']=L.SPEC['posts'][n*4:n*4+4]
  for item in groups[group]:
   if group.startswith('long'):L.render_long(item)
