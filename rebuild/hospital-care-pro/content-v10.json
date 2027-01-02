@@ -1,0 +1,1798 @@
+{
+  "brand": "Hospital Care Pro",
+  "by": "GetXTRA",
+  "version": "10.0.0",
+  "folder": "hospital-management-system",
+  "palette": {
+    "dark": "#08131D",
+    "surface": "#173549",
+    "mint": "#7DD3FC",
+    "accent": "#0F766E",
+    "white": "#F6F9FB"
+  },
+  "voice": "hi-IN-MadhurNeural",
+  "source": {
+    "version": "10.0.0",
+    "archive_sha256": "56ffe01442690819f9a04d74774bcd39baa8d69e6a7281b0dc71c77613bb514d",
+    "source_run": 52994010034,
+    "local_runtime": "PHP 8.4.29 MariaDB 11.8.9",
+    "synthetic_demo": true
+  },
+  "disclosure": {
+    "visible": "AI-ASSISTED / REAL PRODUCT UI",
+    "caption": "AI-generated narration and original conceptual motion graphics. Actual software UI and fictional hospital demo records only where shown. Software demonstration, not medical advice."
+  },
+  "reels": [
+    {
+      "key": "reel-01",
+      "style": "cinematic-urgency",
+      "hook": "Busy hospital? See the workflow.",
+      "feature": "Hospital operations dashboard",
+      "shots": [
+        "hospital-dashboard",
+        "patients",
+        "opd",
+        "billing"
+      ],
+      "points": [
+        "Review hospital overview",
+        "Find patient register",
+        "Open OPD workspace",
+        "Review billing records"
+      ],
+      "voice": [
+        "अस्पताल की अलग अलग डेस्क का रिकॉर्ड कहां देखें?",
+        "हॉस्पिटल के ऑपरेशनल डैशबोर्ड और पेशेंट रजिस्टर का असली डेमो देखिए।",
+        "ओ पी डी और बिलिंग मॉड्यूल भी अलग पेज पर उपलब्ध हैं।"
+      ],
+      "keywords": [
+        "hospital overview",
+        "Hospital Care Pro",
+        "hospital management software",
+        "hospital management PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-02",
+      "style": "technical-blueprint",
+      "hook": "Patient desk? Open the register.",
+      "feature": "Patient registration and records",
+      "shots": [
+        "patients",
+        "patients-new",
+        "records",
+        "org"
+      ],
+      "points": [
+        "Review patient list",
+        "Open registration form",
+        "Explore record workspace",
+        "Check department setup"
+      ],
+      "voice": [
+        "पेशेंट रजिस्ट्रेशन के लिए असली इंटरफेस देखना चाहते हैं?",
+        "मेड अप डेमो डेटा के साथ पेशेंट लिस्ट और नया रजिस्ट्रेशन फॉर्म देखिए।",
+        "मरीज के वास्तविक दस्तावेज केवल अधिकृत स्टाफ के लिए होने चाहिए।"
+      ],
+      "keywords": [
+        "patient registration",
+        "Hospital Care Pro",
+        "hospital management software",
+        "hospital management PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-03",
+      "style": "day-in-the-life",
+      "hook": "OPD queue? See it clearly.",
+      "feature": "OPD workspace and queue",
+      "shots": [
+        "opd",
+        "opd-queue",
+        "opd-setup",
+        "public-health-packages"
+      ],
+      "points": [
+        "Open OPD workspace",
+        "Review queue page",
+        "Inspect setup",
+        "View public health packages"
+      ],
+      "voice": [
+        "ओ पी डी की कतार और विजिट का रिकॉर्ड कहां दिखता है?",
+        "ओ पी डी वर्कस्पेस और क्यू पेज का असली डेमो देखिए।",
+        "पब्लिक हेल्थ पैकेज का पेज भी देख सकते हैं।"
+      ],
+      "keywords": [
+        "opd desk",
+        "Hospital Care Pro",
+        "hospital management software",
+        "hospital management PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-04",
+      "style": "myth-reveal",
+      "hook": "Clinical file? Review records.",
+      "feature": "Clinical record workspace",
+      "shots": [
+        "records",
+        "emr-unsigned",
+        "emr-templates",
+        "patients"
+      ],
+      "points": [
+        "Explore records workspace",
+        "Review unsigned record list",
+        "Inspect templates",
+        "Review patient register"
+      ],
+      "voice": [
+        "क्लिनिकल रिकॉर्ड के लिए कौन से सॉफ्टवेयर पेज उपलब्ध हैं?",
+        "रिकॉर्ड वर्कस्पेस, अनसाइन्ड लिस्ट और टेम्पलेट का डेमो देखें।",
+        "यह सॉफ्टवेयर प्रदर्शन है, चिकित्सकीय सलाह नहीं।"
+      ],
+      "keywords": [
+        "record workflow",
+        "Hospital Care Pro",
+        "hospital management software",
+        "hospital management PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-05",
+      "style": "modular-mosaic",
+      "hook": "Invoice review? See the desk.",
+      "feature": "Hospital billing and registers",
+      "shots": [
+        "billing",
+        "billing-registers",
+        "billing-shift",
+        "billing-corporate"
+      ],
+      "points": [
+        "Open billing workspace",
+        "Review registers",
+        "Inspect shift records",
+        "View corporate billing"
+      ],
+      "voice": [
+        "अस्पताल में बिलिंग और रजिस्टर की समीक्षा करनी है?",
+        "बिलिंग पेज और रजिस्टर का वास्तविक डेमो देखिए।",
+        "शिफ्ट और कॉर्पोरेट बिलिंग के विकल्प भी दिखते हैं।"
+      ],
+      "keywords": [
+        "billing desk",
+        "Hospital Care Pro",
+        "hospital management software",
+        "hospital management PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-06",
+      "style": "brand-reveal",
+      "hook": "Ward overview? Review admissions.",
+      "feature": "Inpatient and admission records",
+      "shots": [
+        "ipd",
+        "ipd-admit",
+        "ipd-consults",
+        "hospital-dashboard"
+      ],
+      "points": [
+        "Review IPD workspace",
+        "Open admission form",
+        "Inspect consultations list",
+        "Review hospital dashboard"
+      ],
+      "voice": [
+        "वार्ड और बेड का सॉफ्टवेयर रिकॉर्ड कहां दिखता है?",
+        "आई पी डी और एडमिशन फॉर्म के पेज देखिए।",
+        "प्रवेश फॉर्म और परामर्श सूची का डेमो भी उपलब्ध है।"
+      ],
+      "keywords": [
+        "ward and beds",
+        "Hospital Care Pro",
+        "hospital management software",
+        "hospital management PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-07",
+      "style": "analytics-lens",
+      "hook": "Emergency records? Open the desk.",
+      "feature": "Emergency and theatre workspaces",
+      "shots": [
+        "er",
+        "ot",
+        "ot-planner",
+        "hospital-dashboard"
+      ],
+      "points": [
+        "Inspect emergency workspace",
+        "Open OT workspace",
+        "Review planning page",
+        "Inspect hospital overview"
+      ],
+      "voice": [
+        "इमरजेंसी और ओ टी के रिकॉर्ड देखने के लिए कौन से मॉड्यूल हैं?",
+        "असली इमरजेंसी वर्कस्पेस और ओ टी पेज का डेमो देखें।",
+        "यह उपचार का निर्देश नहीं, केवल सॉफ्टवेयर का प्रदर्शन है।"
+      ],
+      "keywords": [
+        "emergency desk",
+        "Hospital Care Pro",
+        "hospital management software",
+        "hospital management PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-08",
+      "style": "people-first",
+      "hook": "Lab order list? Review the workspace.",
+      "feature": "Laboratory records and list",
+      "shots": [
+        "lab",
+        "lab-tests",
+        "lab-tat",
+        "lab-qc"
+      ],
+      "points": [
+        "Inspect lab workspace",
+        "Review test list",
+        "Open turnaround report",
+        "View quality control records"
+      ],
+      "voice": [
+        "लैब के रिकॉर्ड और टेस्ट लिस्ट का इंटरफेस देखिए।",
+        "लैब वर्कस्पेस, टेस्ट लिस्ट और रिपोर्ट का असली डेमो मौजूद है।",
+        "टेस्ट परिणाम की व्याख्या योग्य चिकित्सा विशेषज्ञ ही करें।"
+      ],
+      "keywords": [
+        "lab worklist",
+        "Hospital Care Pro",
+        "hospital management software",
+        "hospital management PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-09",
+      "style": "before-after",
+      "hook": "Imaging desk? Review records.",
+      "feature": "Radiology records",
+      "shots": [
+        "radiology",
+        "records",
+        "lab",
+        "hospital-dashboard"
+      ],
+      "points": [
+        "Review radiology workspace",
+        "Explore records page",
+        "Review lab workspace",
+        "Explore records"
+      ],
+      "voice": [
+        "रेडियोलॉजी के रिकॉर्ड की सूची कैसी दिखती है?",
+        "रेडियोलॉजी और रिकॉर्ड के पेज का असली डेमो देखिए।",
+        "यह किसी भी स्कैन की चिकित्सकीय व्याख्या नहीं है।"
+      ],
+      "keywords": [
+        "imaging records",
+        "Hospital Care Pro",
+        "hospital management software",
+        "hospital management PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-10",
+      "style": "developer-inspect",
+      "hook": "Pharmacy counter? Review items.",
+      "feature": "Pharmacy item register and counter",
+      "shots": [
+        "pharmacy",
+        "pharmacy-items",
+        "pharmacy-counter",
+        "pharmacy-reports"
+      ],
+      "points": [
+        "Review pharmacy workspace",
+        "Inspect item list",
+        "Open counter page",
+        "Review reports"
+      ],
+      "voice": [
+        "फार्मेसी के आइटम और काउंटर का रिकॉर्ड देखना है?",
+        "आइटम लिस्ट और काउंटर वर्कस्पेस का डेमो देखें।",
+        "दवा संबंधी निर्णय योग्य चिकित्सा स्टाफ के लिए हैं।"
+      ],
+      "keywords": [
+        "pharmacy records",
+        "Hospital Care Pro",
+        "hospital management software",
+        "hospital management PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-11",
+      "style": "checklist-motion",
+      "hook": "Claim file? See the record.",
+      "feature": "Insurance and claims",
+      "shots": [
+        "insurance",
+        "insurance-claims",
+        "billing",
+        "billing-corporate"
+      ],
+      "points": [
+        "Review insurance workspace",
+        "Inspect claims list",
+        "Open billing record list",
+        "Review corporate billing"
+      ],
+      "voice": [
+        "इंश्योरेंस क्लेम के रिकॉर्ड का इंटरफेस कैसे दिखता है?",
+        "इंश्योरेंस और क्लेम लिस्ट का वास्तविक डेमो देखिए।",
+        "यह क्लेम मंजूरी की गारंटी नहीं देता।"
+      ],
+      "keywords": [
+        "insurance desk",
+        "Hospital Care Pro",
+        "hospital management software",
+        "hospital management PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-12",
+      "style": "buyer-question",
+      "hook": "Staff roster? Review the schedule.",
+      "feature": "Staff and roster records",
+      "shots": [
+        "staff",
+        "rosters",
+        "org",
+        "hospital-dashboard"
+      ],
+      "points": [
+        "Open staff list",
+        "Review roster workspace",
+        "Inspect organisation",
+        "View dashboard"
+      ],
+      "voice": [
+        "अस्पताल के स्टाफ और रोस्टर का रिकॉर्ड देखिए।",
+        "स्टाफ लिस्ट और रोस्टर पेज का वास्तविक डेमो उपलब्ध है।",
+        "ऑर्गेनाइजेशन और डैशबोर्ड में संबंधित रिकॉर्ड देख सकते हैं।"
+      ],
+      "keywords": [
+        "staff and shifts",
+        "Hospital Care Pro",
+        "hospital management software",
+        "hospital management PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-13",
+      "style": "screen-tour",
+      "hook": "Quality review? Inspect records.",
+      "feature": "Quality and operations",
+      "shots": [
+        "quality",
+        "quality-indicators",
+        "health",
+        "setup"
+      ],
+      "points": [
+        "Review quality workspace",
+        "Inspect indicators",
+        "View system health",
+        "Inspect setup profile"
+      ],
+      "voice": [
+        "क्वालिटी रिकॉर्ड का सॉफ्टवेयर इंटरफेस देखना चाहते हैं?",
+        "क्वालिटी और इंडिकेटर पेज का असली डेमो देखिए।",
+        "यह प्रमाणन का दावा नहीं, केवल रिकॉर्ड समीक्षा का इंटरफेस है।"
+      ],
+      "keywords": [
+        "quality records",
+        "Hospital Care Pro",
+        "hospital management software",
+        "hospital management PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-14",
+      "style": "precision-zoom",
+      "hook": "Sensitive records? Review access.",
+      "feature": "Privacy and access review",
+      "shots": [
+        "privacy",
+        "access-log",
+        "records",
+        "setup"
+      ],
+      "points": [
+        "Review privacy workspace",
+        "Inspect access log page",
+        "Explore record workspace",
+        "Review hospital setup"
+      ],
+      "voice": [
+        "पेशेंट रिकॉर्ड में निजता और अधिकृत एक्सेस की समीक्षा जरूरी है।",
+        "प्राइवेसी वर्कस्पेस और एक्सेस लॉग का डेमो देखें।",
+        "अपने संस्थान में उचित सुरक्षा और कानून का पालन सुनिश्चित करें।"
+      ],
+      "keywords": [
+        "privacy workflow",
+        "Hospital Care Pro",
+        "hospital management software",
+        "hospital management PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-15",
+      "style": "decision-matrix",
+      "hook": "Hospital online? Show the pages.",
+      "feature": "Hospital website and public pages",
+      "shots": [
+        "home",
+        "public-doctors",
+        "public-departments",
+        "public-health-packages"
+      ],
+      "points": [
+        "Open hospital website",
+        "View doctors listing",
+        "Explore departments",
+        "View health packages"
+      ],
+      "voice": [
+        "अस्पताल की वेबसाइट पर डॉक्टर और विभाग की जानकारी कैसे दिखती है?",
+        "साइट और डॉक्टर लिस्ट का वास्तविक डेमो देखिए।",
+        "हेल्थ पैकेज का पेज भी डेमो में उपलब्ध है।"
+      ],
+      "keywords": [
+        "public website",
+        "Hospital Care Pro",
+        "hospital management software",
+        "hospital management PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-16",
+      "style": "calm-editorial",
+      "hook": "Your hospital workflow? See the demo.",
+      "feature": "Self-hosted hospital management software",
+      "shots": [
+        "hospital-dashboard",
+        "setup",
+        "opd",
+        "billing"
+      ],
+      "points": [
+        "Review actual dashboard",
+        "Inspect setup profile",
+        "View OPD workspace",
+        "Review billing"
+      ],
+      "voice": [
+        "अपने सर्वर पर हॉस्पिटल मैनेजमेंट सॉफ्टवेयर देखना चाहते हैं?",
+        "हॉस्पिटल केयर प्रो का असली डैशबोर्ड और सेटअप प्रोफाइल देखें।",
+        "खरीदने से पहले डेमो, होस्टिंग और लाइसेंस की जानकारी जांचें।"
+      ],
+      "keywords": [
+        "self-hosted software",
+        "Hospital Care Pro",
+        "hospital management software",
+        "hospital management PHP script",
+        "GetXTRA"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "key": "post-01",
+      "style": "editorial",
+      "hook": "Hospital overview field guide",
+      "feature": "Hospital operations dashboard field guide",
+      "points": [
+        "Review hospital overview",
+        "Find patient register",
+        "Open OPD workspace",
+        "Review billing records",
+        "Explore the actual module before buying"
+      ],
+      "shots": [
+        "hospital-dashboard",
+        "patients",
+        "opd",
+        "billing"
+      ],
+      "keywords": [
+        "hospital overview",
+        "Hospital Care Pro",
+        "hospital management software",
+        "hospital management PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "hospital-dashboard",
+        "hospital-dashboard",
+        "patients",
+        "opd",
+        "billing",
+        "billing",
+        "billing"
+      ],
+      "slide_notes": [
+        "Review hospital overview. Actual fictional demo records only.",
+        "Find patient register. Actual fictional demo records only.",
+        "Open OPD workspace. Actual fictional demo records only.",
+        "Review billing records. Actual fictional demo records only.",
+        "Review the demo, hosting requirements and access controls before purchase."
+      ]
+    },
+    {
+      "key": "post-02",
+      "style": "blueprint",
+      "hook": "Patient registration field guide",
+      "feature": "Patient registration and records field guide",
+      "points": [
+        "Review patient list",
+        "Open registration form",
+        "Explore record workspace",
+        "Check department setup",
+        "Explore the actual module before buying"
+      ],
+      "shots": [
+        "patients",
+        "patients-new",
+        "records",
+        "org"
+      ],
+      "keywords": [
+        "patient registration",
+        "Hospital Care Pro",
+        "hospital management software",
+        "hospital management PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "patients",
+        "patients",
+        "patients-new",
+        "records",
+        "org",
+        "org",
+        "org"
+      ],
+      "slide_notes": [
+        "Review patient list. Actual fictional demo records only.",
+        "Open registration form. Actual fictional demo records only.",
+        "Explore record workspace. Actual fictional demo records only.",
+        "Check department setup. Actual fictional demo records only.",
+        "Review the demo, hosting requirements and access controls before purchase."
+      ]
+    },
+    {
+      "key": "post-03",
+      "style": "timeline",
+      "hook": "OPD desk field guide",
+      "feature": "OPD workspace and queue field guide",
+      "points": [
+        "Open OPD workspace",
+        "Review queue page",
+        "Inspect setup",
+        "View public health packages",
+        "Explore the actual module before buying"
+      ],
+      "shots": [
+        "opd",
+        "opd-queue",
+        "opd-setup",
+        "public-health-packages"
+      ],
+      "keywords": [
+        "opd desk",
+        "Hospital Care Pro",
+        "hospital management software",
+        "hospital management PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "opd",
+        "opd",
+        "opd-queue",
+        "opd-setup",
+        "public-health-packages",
+        "public-health-packages",
+        "public-health-packages"
+      ],
+      "slide_notes": [
+        "Open OPD workspace. Actual fictional demo records only.",
+        "Review queue page. Actual fictional demo records only.",
+        "Inspect setup. Actual fictional demo records only.",
+        "View public health packages. Actual fictional demo records only.",
+        "Review the demo, hosting requirements and access controls before purchase."
+      ]
+    },
+    {
+      "key": "post-04",
+      "style": "myth",
+      "hook": "Record workflow field guide",
+      "feature": "Clinical record workspace field guide",
+      "points": [
+        "Explore records workspace",
+        "Review unsigned record list",
+        "Inspect templates",
+        "Review patient register",
+        "Explore the actual module before buying"
+      ],
+      "shots": [
+        "records",
+        "emr-unsigned",
+        "emr-templates",
+        "patients"
+      ],
+      "keywords": [
+        "record workflow",
+        "Hospital Care Pro",
+        "hospital management software",
+        "hospital management PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "records",
+        "records",
+        "emr-unsigned",
+        "emr-templates",
+        "patients",
+        "patients",
+        "patients"
+      ],
+      "slide_notes": [
+        "Explore records workspace. Actual fictional demo records only.",
+        "Review unsigned record list. Actual fictional demo records only.",
+        "Inspect templates. Actual fictional demo records only.",
+        "Review patient register. Actual fictional demo records only.",
+        "Review the demo, hosting requirements and access controls before purchase."
+      ]
+    },
+    {
+      "key": "post-05",
+      "style": "showcase",
+      "hook": "Billing desk field guide",
+      "feature": "Hospital billing and registers field guide",
+      "points": [
+        "Open billing workspace",
+        "Review registers",
+        "Inspect shift records",
+        "View corporate billing",
+        "Explore the actual module before buying"
+      ],
+      "shots": [
+        "billing",
+        "billing-registers",
+        "billing-shift",
+        "billing-corporate"
+      ],
+      "keywords": [
+        "billing desk",
+        "Hospital Care Pro",
+        "hospital management software",
+        "hospital management PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "billing",
+        "billing",
+        "billing-registers",
+        "billing-shift",
+        "billing-corporate",
+        "billing-corporate",
+        "billing-corporate"
+      ],
+      "slide_notes": [
+        "Open billing workspace. Actual fictional demo records only.",
+        "Review registers. Actual fictional demo records only.",
+        "Inspect shift records. Actual fictional demo records only.",
+        "View corporate billing. Actual fictional demo records only.",
+        "Review the demo, hosting requirements and access controls before purchase."
+      ]
+    },
+    {
+      "key": "post-06",
+      "style": "brand",
+      "hook": "Ward and beds field guide",
+      "feature": "Inpatient and admission records field guide",
+      "points": [
+        "Review IPD workspace",
+        "Open admission form",
+        "Inspect consultations list",
+        "Review hospital dashboard",
+        "Explore the actual module before buying"
+      ],
+      "shots": [
+        "ipd",
+        "ipd-admit",
+        "ipd-consults",
+        "hospital-dashboard"
+      ],
+      "keywords": [
+        "ward and beds",
+        "Hospital Care Pro",
+        "hospital management software",
+        "hospital management PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "ipd",
+        "ipd",
+        "ipd-admit",
+        "ipd-consults",
+        "hospital-dashboard",
+        "hospital-dashboard",
+        "hospital-dashboard"
+      ],
+      "slide_notes": [
+        "Review IPD workspace. Actual fictional demo records only.",
+        "Open admission form. Actual fictional demo records only.",
+        "Inspect consultations list. Actual fictional demo records only.",
+        "Review hospital dashboard. Actual fictional demo records only.",
+        "Review the demo, hosting requirements and access controls before purchase."
+      ]
+    },
+    {
+      "key": "post-07",
+      "style": "data",
+      "hook": "Emergency desk field guide",
+      "feature": "Emergency and theatre workspaces field guide",
+      "points": [
+        "Inspect emergency workspace",
+        "Open OT workspace",
+        "Review planning page",
+        "Inspect hospital overview",
+        "Explore the actual module before buying"
+      ],
+      "shots": [
+        "er",
+        "ot",
+        "ot-planner",
+        "hospital-dashboard"
+      ],
+      "keywords": [
+        "emergency desk",
+        "Hospital Care Pro",
+        "hospital management software",
+        "hospital management PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "er",
+        "er",
+        "ot",
+        "ot-planner",
+        "hospital-dashboard",
+        "hospital-dashboard",
+        "hospital-dashboard"
+      ],
+      "slide_notes": [
+        "Inspect emergency workspace. Actual fictional demo records only.",
+        "Open OT workspace. Actual fictional demo records only.",
+        "Review planning page. Actual fictional demo records only.",
+        "Inspect hospital overview. Actual fictional demo records only.",
+        "Review the demo, hosting requirements and access controls before purchase."
+      ]
+    },
+    {
+      "key": "post-08",
+      "style": "calm",
+      "hook": "Lab worklist field guide",
+      "feature": "Laboratory records and list field guide",
+      "points": [
+        "Inspect lab workspace",
+        "Review test list",
+        "Open turnaround report",
+        "View quality control records",
+        "Explore the actual module before buying"
+      ],
+      "shots": [
+        "lab",
+        "lab-tests",
+        "lab-tat",
+        "lab-qc"
+      ],
+      "keywords": [
+        "lab worklist",
+        "Hospital Care Pro",
+        "hospital management software",
+        "hospital management PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "lab",
+        "lab",
+        "lab-tests",
+        "lab-tat",
+        "lab-qc",
+        "lab-qc",
+        "lab-qc"
+      ],
+      "slide_notes": [
+        "Inspect lab workspace. Actual fictional demo records only.",
+        "Review test list. Actual fictional demo records only.",
+        "Open turnaround report. Actual fictional demo records only.",
+        "View quality control records. Actual fictional demo records only.",
+        "Review the demo, hosting requirements and access controls before purchase."
+      ]
+    },
+    {
+      "key": "post-09",
+      "style": "campaign",
+      "hook": "Imaging records field guide",
+      "feature": "Radiology records field guide",
+      "points": [
+        "Review radiology workspace",
+        "Explore records page",
+        "Review lab workspace",
+        "Explore records",
+        "Explore the actual module before buying"
+      ],
+      "shots": [
+        "radiology",
+        "records",
+        "lab",
+        "hospital-dashboard"
+      ],
+      "keywords": [
+        "imaging records",
+        "Hospital Care Pro",
+        "hospital management software",
+        "hospital management PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "radiology",
+        "radiology",
+        "records",
+        "lab",
+        "hospital-dashboard",
+        "hospital-dashboard",
+        "hospital-dashboard"
+      ],
+      "slide_notes": [
+        "Review radiology workspace. Actual fictional demo records only.",
+        "Explore records page. Actual fictional demo records only.",
+        "Review lab workspace. Actual fictional demo records only.",
+        "Explore records. Actual fictional demo records only.",
+        "Review the demo, hosting requirements and access controls before purchase."
+      ]
+    },
+    {
+      "key": "post-10",
+      "style": "technical",
+      "hook": "Pharmacy records field guide",
+      "feature": "Pharmacy item register and counter field guide",
+      "points": [
+        "Review pharmacy workspace",
+        "Inspect item list",
+        "Open counter page",
+        "Review reports",
+        "Explore the actual module before buying"
+      ],
+      "shots": [
+        "pharmacy",
+        "pharmacy-items",
+        "pharmacy-counter",
+        "pharmacy-reports"
+      ],
+      "keywords": [
+        "pharmacy records",
+        "Hospital Care Pro",
+        "hospital management software",
+        "hospital management PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "pharmacy",
+        "pharmacy",
+        "pharmacy-items",
+        "pharmacy-counter",
+        "pharmacy-reports",
+        "pharmacy-reports",
+        "pharmacy-reports"
+      ],
+      "slide_notes": [
+        "Review pharmacy workspace. Actual fictional demo records only.",
+        "Inspect item list. Actual fictional demo records only.",
+        "Open counter page. Actual fictional demo records only.",
+        "Review reports. Actual fictional demo records only.",
+        "Review the demo, hosting requirements and access controls before purchase."
+      ]
+    },
+    {
+      "key": "post-11",
+      "style": "checklist",
+      "hook": "Insurance desk field guide",
+      "feature": "Insurance and claims field guide",
+      "points": [
+        "Review insurance workspace",
+        "Inspect claims list",
+        "Open billing record list",
+        "Review corporate billing",
+        "Explore the actual module before buying"
+      ],
+      "shots": [
+        "insurance",
+        "insurance-claims",
+        "billing",
+        "billing-corporate"
+      ],
+      "keywords": [
+        "insurance desk",
+        "Hospital Care Pro",
+        "hospital management software",
+        "hospital management PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "insurance",
+        "insurance",
+        "insurance-claims",
+        "billing",
+        "billing-corporate",
+        "billing-corporate",
+        "billing-corporate"
+      ],
+      "slide_notes": [
+        "Review insurance workspace. Actual fictional demo records only.",
+        "Inspect claims list. Actual fictional demo records only.",
+        "Open billing record list. Actual fictional demo records only.",
+        "Review corporate billing. Actual fictional demo records only.",
+        "Review the demo, hosting requirements and access controls before purchase."
+      ]
+    },
+    {
+      "key": "post-12",
+      "style": "faq",
+      "hook": "Staff and shifts field guide",
+      "feature": "Staff and roster records field guide",
+      "points": [
+        "Open staff list",
+        "Review roster workspace",
+        "Inspect organisation",
+        "View dashboard",
+        "Explore the actual module before buying"
+      ],
+      "shots": [
+        "staff",
+        "rosters",
+        "org",
+        "hospital-dashboard"
+      ],
+      "keywords": [
+        "staff and shifts",
+        "Hospital Care Pro",
+        "hospital management software",
+        "hospital management PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "staff",
+        "staff",
+        "rosters",
+        "org",
+        "hospital-dashboard",
+        "hospital-dashboard",
+        "hospital-dashboard"
+      ],
+      "slide_notes": [
+        "Open staff list. Actual fictional demo records only.",
+        "Review roster workspace. Actual fictional demo records only.",
+        "Inspect organisation. Actual fictional demo records only.",
+        "View dashboard. Actual fictional demo records only.",
+        "Review the demo, hosting requirements and access controls before purchase."
+      ]
+    },
+    {
+      "key": "post-13",
+      "style": "tour",
+      "hook": "Quality records field guide",
+      "feature": "Quality and operations field guide",
+      "points": [
+        "Review quality workspace",
+        "Inspect indicators",
+        "View system health",
+        "Inspect setup profile",
+        "Explore the actual module before buying"
+      ],
+      "shots": [
+        "quality",
+        "quality-indicators",
+        "health",
+        "setup"
+      ],
+      "keywords": [
+        "quality records",
+        "Hospital Care Pro",
+        "hospital management software",
+        "hospital management PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "quality",
+        "quality",
+        "quality-indicators",
+        "health",
+        "setup",
+        "setup",
+        "setup"
+      ],
+      "slide_notes": [
+        "Review quality workspace. Actual fictional demo records only.",
+        "Inspect indicators. Actual fictional demo records only.",
+        "View system health. Actual fictional demo records only.",
+        "Inspect setup profile. Actual fictional demo records only.",
+        "Review the demo, hosting requirements and access controls before purchase."
+      ]
+    },
+    {
+      "key": "post-14",
+      "style": "tips",
+      "hook": "Privacy workflow field guide",
+      "feature": "Privacy and access review field guide",
+      "points": [
+        "Review privacy workspace",
+        "Inspect access log page",
+        "Explore record workspace",
+        "Review hospital setup",
+        "Explore the actual module before buying"
+      ],
+      "shots": [
+        "privacy",
+        "access-log",
+        "records",
+        "setup"
+      ],
+      "keywords": [
+        "privacy workflow",
+        "Hospital Care Pro",
+        "hospital management software",
+        "hospital management PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "privacy",
+        "privacy",
+        "access-log",
+        "records",
+        "setup",
+        "setup",
+        "setup"
+      ],
+      "slide_notes": [
+        "Review privacy workspace. Actual fictional demo records only.",
+        "Inspect access log page. Actual fictional demo records only.",
+        "Explore record workspace. Actual fictional demo records only.",
+        "Review hospital setup. Actual fictional demo records only.",
+        "Review the demo, hosting requirements and access controls before purchase."
+      ]
+    },
+    {
+      "key": "post-15",
+      "style": "decision",
+      "hook": "Public website field guide",
+      "feature": "Hospital website and public pages field guide",
+      "points": [
+        "Open hospital website",
+        "View doctors listing",
+        "Explore departments",
+        "View health packages",
+        "Explore the actual module before buying"
+      ],
+      "shots": [
+        "home",
+        "public-doctors",
+        "public-departments",
+        "public-health-packages"
+      ],
+      "keywords": [
+        "public website",
+        "Hospital Care Pro",
+        "hospital management software",
+        "hospital management PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "home",
+        "home",
+        "public-doctors",
+        "public-departments",
+        "public-health-packages",
+        "public-health-packages",
+        "public-health-packages"
+      ],
+      "slide_notes": [
+        "Open hospital website. Actual fictional demo records only.",
+        "View doctors listing. Actual fictional demo records only.",
+        "Explore departments. Actual fictional demo records only.",
+        "View health packages. Actual fictional demo records only.",
+        "Review the demo, hosting requirements and access controls before purchase."
+      ]
+    },
+    {
+      "key": "post-16",
+      "style": "people",
+      "hook": "Self-hosted software field guide",
+      "feature": "Self-hosted hospital management software field guide",
+      "points": [
+        "Review actual dashboard",
+        "Inspect setup profile",
+        "View OPD workspace",
+        "Review billing",
+        "Explore the actual module before buying"
+      ],
+      "shots": [
+        "hospital-dashboard",
+        "setup",
+        "opd",
+        "billing"
+      ],
+      "keywords": [
+        "self-hosted software",
+        "Hospital Care Pro",
+        "hospital management software",
+        "hospital management PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "hospital-dashboard",
+        "hospital-dashboard",
+        "setup",
+        "opd",
+        "billing",
+        "billing",
+        "billing"
+      ],
+      "slide_notes": [
+        "Review actual dashboard. Actual fictional demo records only.",
+        "Inspect setup profile. Actual fictional demo records only.",
+        "View OPD workspace. Actual fictional demo records only.",
+        "Review billing. Actual fictional demo records only.",
+        "Review the demo, hosting requirements and access controls before purchase."
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "key": "short-01",
+      "style": "fast-kinetic",
+      "hook": "Hospital workflow? Explore the actual dashboard.",
+      "feature": "Hospital operations dashboard",
+      "shots": [
+        "hospital-dashboard",
+        "patients",
+        "opd",
+        "billing"
+      ],
+      "points": [
+        "Review hospital overview",
+        "Find patient register",
+        "Open OPD workspace",
+        "Review billing records"
+      ],
+      "voice": [
+        "अस्पताल की अलग अलग डेस्क का रिकॉर्ड कहां देखें?",
+        "हॉस्पिटल के ऑपरेशनल डैशबोर्ड और पेशेंट रजिस्टर का असली डेमो देखिए।",
+        "ओ पी डी और बिलिंग मॉड्यूल भी अलग पेज पर उपलब्ध हैं।"
+      ],
+      "keywords": [
+        "Hospital Care Pro",
+        "Hospital overview",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "short-02",
+      "style": "sales-journey",
+      "hook": "Billing records? Review the actual interface.",
+      "feature": "Hospital billing and registers",
+      "shots": [
+        "billing",
+        "billing-registers",
+        "billing-shift",
+        "billing-corporate"
+      ],
+      "points": [
+        "Open billing workspace",
+        "Review registers",
+        "Inspect shift records",
+        "View corporate billing"
+      ],
+      "voice": [
+        "अस्पताल में बिलिंग और रजिस्टर की समीक्षा करनी है?",
+        "बिलिंग पेज और रजिस्टर का वास्तविक डेमो देखिए।",
+        "शिफ्ट और कॉर्पोरेट बिलिंग के विकल्प भी दिखते हैं।"
+      ],
+      "keywords": [
+        "Hospital Care Pro",
+        "Billing desk",
+        "GetXTRA"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "key": "story-01",
+      "style": "urgent-story",
+      "hook": "OPD queue? See it clearly.",
+      "feature": "OPD workspace and queue",
+      "shots": [
+        "opd",
+        "opd-queue"
+      ],
+      "points": [
+        "Open OPD workspace",
+        "Review queue page"
+      ],
+      "voice": [
+        "ओ पी डी की कतार और विजिट का रिकॉर्ड कहां दिखता है?",
+        "ओ पी डी वर्कस्पेस और क्यू पेज का असली डेमो देखिए।"
+      ],
+      "keywords": [
+        "Hospital Care Pro",
+        "OPD desk"
+      ]
+    },
+    {
+      "key": "story-02",
+      "style": "technical-story",
+      "hook": "Hospital online? Show the pages.",
+      "feature": "Hospital website and public pages",
+      "shots": [
+        "home",
+        "public-doctors"
+      ],
+      "points": [
+        "Open hospital website",
+        "View doctors listing"
+      ],
+      "voice": [
+        "अस्पताल की वेबसाइट पर डॉक्टर और विभाग की जानकारी कैसे दिखती है?",
+        "साइट और डॉक्टर लिस्ट का वास्तविक डेमो देखिए।"
+      ],
+      "keywords": [
+        "Hospital Care Pro",
+        "Public website"
+      ]
+    }
+  ],
+  "long": [
+    {
+      "key": "video",
+      "title": "Hospital Care Pro v10.0.0 Hindi Features Demo | OPD, IPD, Billing, Lab and Hospital Management",
+      "description": "Genuine browser screen recording of released Hospital Care Pro v10.0.0 in an isolated fictional hospital demo. Explore patient registration, OPD, records, wards, billing, lab, radiology, pharmacy, insurance and access controls. Software demo only, not clinical advice or a certification claim.",
+      "keywords": [
+        "Hospital Care Pro",
+        "Hospital management software",
+        "Hospital PHP script",
+        "OPD IPD billing",
+        "GetXTRA"
+      ],
+      "chapters": [
+        [
+          "hospital-dashboard",
+          "Hospital overview",
+          "हॉस्पिटल के ऑपरेशनल डैशबोर्ड और पेशेंट रजिस्टर का असली डेमो देखिए।"
+        ],
+        [
+          "patients",
+          "Find patient register",
+          "ओ पी डी और बिलिंग मॉड्यूल भी अलग पेज पर उपलब्ध हैं।"
+        ],
+        [
+          "patients-new",
+          "Open registration form",
+          "मरीज के वास्तविक दस्तावेज केवल अधिकृत स्टाफ के लिए होने चाहिए।"
+        ],
+        [
+          "opd",
+          "OPD desk",
+          "ओ पी डी वर्कस्पेस और क्यू पेज का असली डेमो देखिए।"
+        ],
+        [
+          "opd-queue",
+          "Review queue page",
+          "पब्लिक हेल्थ पैकेज का पेज भी देख सकते हैं।"
+        ],
+        [
+          "records",
+          "Record workflow",
+          "रिकॉर्ड वर्कस्पेस, अनसाइन्ड लिस्ट और टेम्पलेट का डेमो देखें।"
+        ],
+        [
+          "emr-unsigned",
+          "Review unsigned record list",
+          "यह सॉफ्टवेयर प्रदर्शन है, चिकित्सकीय सलाह नहीं।"
+        ],
+        [
+          "billing",
+          "Billing desk",
+          "बिलिंग पेज और रजिस्टर का वास्तविक डेमो देखिए।"
+        ],
+        [
+          "billing-registers",
+          "Review registers",
+          "शिफ्ट और कॉर्पोरेट बिलिंग के विकल्प भी दिखते हैं।"
+        ],
+        [
+          "ipd",
+          "Ward and beds",
+          "आई पी डी और एडमिशन फॉर्म के पेज देखिए।"
+        ],
+        [
+          "ipd-admit",
+          "Open admission form",
+          "प्रवेश फॉर्म और परामर्श सूची का डेमो भी उपलब्ध है।"
+        ],
+        [
+          "er",
+          "Emergency desk",
+          "असली इमरजेंसी वर्कस्पेस और ओ टी पेज का डेमो देखें।"
+        ],
+        [
+          "ot",
+          "Open OT workspace",
+          "यह उपचार का निर्देश नहीं, केवल सॉफ्टवेयर का प्रदर्शन है।"
+        ],
+        [
+          "lab",
+          "Lab worklist",
+          "लैब वर्कस्पेस, टेस्ट लिस्ट और रिपोर्ट का असली डेमो मौजूद है।"
+        ],
+        [
+          "lab-tests",
+          "Review test list",
+          "टेस्ट परिणाम की व्याख्या योग्य चिकित्सा विशेषज्ञ ही करें।"
+        ],
+        [
+          "radiology",
+          "Imaging records",
+          "रेडियोलॉजी और रिकॉर्ड के पेज का असली डेमो देखिए।"
+        ],
+        [
+          "pharmacy",
+          "Pharmacy records",
+          "आइटम लिस्ट और काउंटर वर्कस्पेस का डेमो देखें।"
+        ],
+        [
+          "pharmacy-items",
+          "Inspect item list",
+          "दवा संबंधी निर्णय योग्य चिकित्सा स्टाफ के लिए हैं।"
+        ],
+        [
+          "insurance",
+          "Insurance desk",
+          "इंश्योरेंस और क्लेम लिस्ट का वास्तविक डेमो देखिए।"
+        ],
+        [
+          "insurance-claims",
+          "Inspect claims list",
+          "यह क्लेम मंजूरी की गारंटी नहीं देता।"
+        ],
+        [
+          "staff",
+          "Staff and shifts",
+          "स्टाफ लिस्ट और रोस्टर पेज का वास्तविक डेमो उपलब्ध है।"
+        ],
+        [
+          "rosters",
+          "Review roster workspace",
+          "ऑर्गेनाइजेशन और डैशबोर्ड में संबंधित रिकॉर्ड देख सकते हैं।"
+        ],
+        [
+          "quality",
+          "Quality records",
+          "क्वालिटी और इंडिकेटर पेज का असली डेमो देखिए।"
+        ],
+        [
+          "quality-indicators",
+          "Inspect indicators",
+          "यह प्रमाणन का दावा नहीं, केवल रिकॉर्ड समीक्षा का इंटरफेस है।"
+        ],
+        [
+          "privacy",
+          "Privacy workflow",
+          "प्राइवेसी वर्कस्पेस और एक्सेस लॉग का डेमो देखें।"
+        ],
+        [
+          "access-log",
+          "Inspect access log page",
+          "अपने संस्थान में उचित सुरक्षा और कानून का पालन सुनिश्चित करें।"
+        ],
+        [
+          "home",
+          "Public website",
+          "साइट और डॉक्टर लिस्ट का वास्तविक डेमो देखिए।"
+        ],
+        [
+          "public-doctors",
+          "View doctors listing",
+          "हेल्थ पैकेज का पेज भी डेमो में उपलब्ध है।"
+        ],
+        [
+          "setup",
+          "Inspect setup profile",
+          "खरीदने से पहले डेमो, होस्टिंग और लाइसेंस की जानकारी जांचें।"
+        ],
+        [
+          "org",
+          "Organisation",
+          "ऑर्गेनाइजेशन पेज पर विभागों का सेटअप देखें।"
+        ],
+        [
+          "catalog",
+          "Catalogue",
+          "कैटलॉग पेज पर रिकॉर्ड की समीक्षा करें।"
+        ],
+        [
+          "opd-setup",
+          "OPD setup",
+          "ओ पी डी सेटअप के विकल्प देखें।"
+        ],
+        [
+          "emr-templates",
+          "Record templates",
+          "रिकॉर्ड टेम्पलेट का डेमो देखें।"
+        ],
+        [
+          "billing-shift",
+          "Billing shift",
+          "बिलिंग शिफ्ट पेज के रिकॉर्ड देखें।"
+        ],
+        [
+          "ot-planner",
+          "OT planner",
+          "ओ टी प्लानिंग पेज का इंटरफेस देखें।"
+        ],
+        [
+          "lab-qc",
+          "Lab quality records",
+          "लैब क्वालिटी रिकॉर्ड पेज की समीक्षा करें।"
+        ],
+        [
+          "pharmacy-counter",
+          "Pharmacy counter",
+          "काउंटर का वास्तविक इंटरफेस देखें।"
+        ],
+        [
+          "public-departments",
+          "Public departments",
+          "पब्लिक विभाग लिस्ट का डेमो देखें।"
+        ]
+      ],
+      "intro_voice": "अस्पताल की ओ पी डी, वार्ड, बिलिंग और लैब के रिकॉर्ड कैसे दिखते हैं? हॉस्पिटल केयर प्रो का वास्तविक सॉफ्टवेयर डेमो देखिए।",
+      "outro_voice": "हॉस्पिटल केयर प्रो, बाय गेट एक्स्ट्रा। खरीदने से पहले वास्तविक डेमो, लाइसेंस और होस्टिंग की जानकारी देखें।"
+    },
+    {
+      "key": "video-02",
+      "title": "Hospital Care Pro v10.0.0 Hindi Fresh Installation | PHP, Database, Licence, Hospital Dashboard",
+      "description": "Genuine isolated fresh installation of released Hospital Care Pro on PHP 8.4 and MariaDB. Requirements, database, setup profile and demo mode, optional mail, licence, completion, login and hospital dashboard. Production requires valid purchased licence and appropriate security for sensitive data.",
+      "keywords": [
+        "Hospital Care Pro",
+        "Hospital PHP installation",
+        "MariaDB",
+        "GetXTRA"
+      ],
+      "intro_voice": "अपने सर्वर पर हॉस्पिटल मैनेजमेंट सॉफ्टवेयर कैसे सेट अप करें? हॉस्पिटल केयर प्रो की वास्तविक इंस्टॉलेशन प्रक्रिया देखते हैं।",
+      "outro_voice": "गेट एक्स्ट्रा पर हॉस्पिटल केयर प्रो का लाइव डेमो और खरीदार गाइड देखें।",
+      "chapters": [
+        [
+          "install-requirements",
+          "Hosting requirements",
+          "पी एच पी और जरूरी एक्सटेंशन की जांच करें।"
+        ],
+        [
+          "install-database",
+          "Database connection",
+          "यह डेमो अलग नए डेटाबेस में इंस्टॉल किया जा रहा है।"
+        ],
+        [
+          "install-site",
+          "Site and hospital profile",
+          "साइट की जानकारी और हॉस्पिटल प्रोफाइल चुनें।"
+        ],
+        [
+          "install-mail",
+          "Optional email",
+          "मेल सर्वर बाद में भी सेट किया जा सकता है।"
+        ],
+        [
+          "install-licence",
+          "Licence setup",
+          "लाइव साइट के लिए वैध खरीदा हुआ लाइसेंस इस्तेमाल करें।"
+        ],
+        [
+          "install-done",
+          "Installation complete",
+          "इंस्टॉलेशन पूरा होने का वास्तविक पेज देखें।"
+        ],
+        [
+          "install-login",
+          "Admin sign-in",
+          "अपने अधिकृत एडमिन अकाउंट से लॉग इन करें।"
+        ],
+        [
+          "install-first-dashboard",
+          "First hospital dashboard",
+          "अब वास्तविक हॉस्पिटल डैशबोर्ड खुल गया है।"
+        ]
+      ]
+    }
+  ],
+  "pack": {
+    "version": 1,
+    "folder": "hospital-management-system",
+    "items": [
+      {
+        "no": 1,
+        "key": "video",
+        "kind": "video",
+        "feature": "Actual native hospital features walkthrough"
+      },
+      {
+        "no": 2,
+        "key": "short-01",
+        "kind": "short",
+        "feature": "Hospital operations dashboard"
+      },
+      {
+        "no": 3,
+        "key": "short-02",
+        "kind": "short",
+        "feature": "Hospital billing and registers"
+      },
+      {
+        "no": 4,
+        "key": "reel-01",
+        "kind": "reel",
+        "feature": "Hospital operations dashboard"
+      },
+      {
+        "no": 5,
+        "key": "reel-02",
+        "kind": "reel",
+        "feature": "Patient registration and records"
+      },
+      {
+        "no": 6,
+        "key": "reel-03",
+        "kind": "reel",
+        "feature": "OPD workspace and queue"
+      },
+      {
+        "no": 7,
+        "key": "reel-04",
+        "kind": "reel",
+        "feature": "Clinical record workspace"
+      },
+      {
+        "no": 8,
+        "key": "reel-05",
+        "kind": "reel",
+        "feature": "Hospital billing and registers"
+      },
+      {
+        "no": 9,
+        "key": "reel-06",
+        "kind": "reel",
+        "feature": "Inpatient and admission records"
+      },
+      {
+        "no": 10,
+        "key": "reel-07",
+        "kind": "reel",
+        "feature": "Emergency and theatre workspaces"
+      },
+      {
+        "no": 11,
+        "key": "reel-08",
+        "kind": "reel",
+        "feature": "Laboratory records and list"
+      },
+      {
+        "no": 12,
+        "key": "post-01",
+        "kind": "post",
+        "feature": "Hospital operations dashboard field guide"
+      },
+      {
+        "no": 13,
+        "key": "post-02",
+        "kind": "post",
+        "feature": "Patient registration and records field guide"
+      },
+      {
+        "no": 14,
+        "key": "post-03",
+        "kind": "post",
+        "feature": "OPD workspace and queue field guide"
+      },
+      {
+        "no": 15,
+        "key": "post-04",
+        "kind": "post",
+        "feature": "Clinical record workspace field guide"
+      },
+      {
+        "no": 16,
+        "key": "post-05",
+        "kind": "post",
+        "feature": "Hospital billing and registers field guide"
+      },
+      {
+        "no": 17,
+        "key": "post-06",
+        "kind": "post",
+        "feature": "Inpatient and admission records field guide"
+      },
+      {
+        "no": 18,
+        "key": "post-07",
+        "kind": "post",
+        "feature": "Emergency and theatre workspaces field guide"
+      },
+      {
+        "no": 19,
+        "key": "post-08",
+        "kind": "post",
+        "feature": "Laboratory records and list field guide"
+      },
+      {
+        "no": 20,
+        "key": "video-02",
+        "kind": "video",
+        "feature": "Fresh native hospital installation recording"
+      },
+      {
+        "no": 21,
+        "key": "reel-09",
+        "kind": "reel",
+        "feature": "Radiology records"
+      },
+      {
+        "no": 22,
+        "key": "reel-10",
+        "kind": "reel",
+        "feature": "Pharmacy item register and counter"
+      },
+      {
+        "no": 23,
+        "key": "reel-11",
+        "kind": "reel",
+        "feature": "Insurance and claims"
+      },
+      {
+        "no": 24,
+        "key": "reel-12",
+        "kind": "reel",
+        "feature": "Staff and roster records"
+      },
+      {
+        "no": 25,
+        "key": "reel-13",
+        "kind": "reel",
+        "feature": "Quality and operations"
+      },
+      {
+        "no": 26,
+        "key": "reel-14",
+        "kind": "reel",
+        "feature": "Privacy and access review"
+      },
+      {
+        "no": 27,
+        "key": "reel-15",
+        "kind": "reel",
+        "feature": "Hospital website and public pages"
+      },
+      {
+        "no": 28,
+        "key": "reel-16",
+        "kind": "reel",
+        "feature": "Self-hosted hospital management software"
+      },
+      {
+        "no": 29,
+        "key": "post-09",
+        "kind": "post",
+        "feature": "Radiology records field guide"
+      },
+      {
+        "no": 30,
+        "key": "post-10",
+        "kind": "post",
+        "feature": "Pharmacy item register and counter field guide"
+      },
+      {
+        "no": 31,
+        "key": "post-11",
+        "kind": "post",
+        "feature": "Insurance and claims field guide"
+      },
+      {
+        "no": 32,
+        "key": "post-12",
+        "kind": "post",
+        "feature": "Staff and roster records field guide"
+      },
+      {
+        "no": 33,
+        "key": "post-13",
+        "kind": "post",
+        "feature": "Quality and operations field guide"
+      },
+      {
+        "no": 34,
+        "key": "post-14",
+        "kind": "post",
+        "feature": "Privacy and access review field guide"
+      },
+      {
+        "no": 35,
+        "key": "post-15",
+        "kind": "post",
+        "feature": "Hospital website and public pages field guide"
+      },
+      {
+        "no": 36,
+        "key": "post-16",
+        "kind": "post",
+        "feature": "Self-hosted hospital management software field guide"
+      },
+      {
+        "no": 37,
+        "key": "story-01",
+        "kind": "story",
+        "feature": "OPD workspace and queue"
+      },
+      {
+        "no": 38,
+        "key": "story-02",
+        "kind": "story",
+        "feature": "Hospital website and public pages"
+      }
+    ]
+  }
+}

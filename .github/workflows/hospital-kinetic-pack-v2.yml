@@ -1,0 +1,87 @@
+name: Hospital Care Pro 38-item clinical workflow kinetic marketing rebuild
+on:
+  push:
+    branches: [rebuild/hospital-care-pro-kinetic-20270102]
+    paths: ['.github/workflows/hospital-kinetic-pack-v2.yml']
+permissions:
+  contents: read
+jobs:
+  render:
+    if: github.repository == 'getxtra-checks/getxtra-marketing-kit'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        group: [reels-1, reels-2, reels-3, reels-4, shorts, stories, long-features, long-install, posts-1, posts-2, posts-3, posts-4]
+    env:
+      PACK_OUTPUT: staging-output
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore verified authorized capture bundles
+        working-directory: rebuild/hospital-care-pro
+        run: for f in input-bundle-*.zip; do unzip -oq "$f"; done
+      - name: Verify exact capture and logo hashes
+        run: |
+          python - <<'PY'
+          import json,pathlib,hashlib
+          q=pathlib.Path('rebuild/hospital-care-pro')
+          expected=json.loads((q/'input-manifest.json').read_text())
+          actual={p.relative_to(q).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in (q/'input').rglob('*') if p.is_file()}
+          assert actual==expected
+          assert actual['input/screens/brand-logo.png']=='7703f5c21b9274d0d2339ee6de080296e24eefb146d35e41d900c2af24d66ac7'
+          print('PASS exact source captures',len(actual))
+          PY
+      - name: Prepare native rendering tools
+        run: |
+          python -m pip install --quiet pillow numpy edge-tts
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-dejavu-core
+      - run: python rebuild/hospital-care-pro/kinetic.py "${{ matrix.group }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hospital-kinetic-${{ matrix.group }}
+          path: staging-output
+          if-no-files-found: error
+          retention-days: 7
+  verify:
+    needs: render
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      PACK_OUTPUT: staging-output
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - working-directory: rebuild/hospital-care-pro
+        run: for f in input-bundle-*.zip; do unzip -oq "$f"; done
+      - run: |
+          python -m pip install --quiet pillow numpy scipy
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: hospital-kinetic-*
+          merge-multiple: true
+          path: staging-output
+      - name: Add verified original nonmusical effects to all reels and shorts
+        run: |
+          python rebuild/shared/kinetic_sfx.py staging-output hospital-management-system sfx-patch
+          cp -a sfx-patch/instagram/. staging-output/instagram/
+          cp -a sfx-patch/yt-shorts/. staging-output/yt-shorts/
+      - run: python rebuild/hospital-care-pro/qa.py
+      - run: cp sfx-patch/sfx-qa.json staging-output/sfx-qa.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hospital-care-pro-kinetic-38-items-staging
+          path: staging-output
+          if-no-files-found: error
+          retention-days: 7
+
+
