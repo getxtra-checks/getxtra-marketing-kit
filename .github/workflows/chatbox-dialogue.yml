@@ -1,0 +1,23 @@
+name: ChatBox Pro two-character Hindi dialogue
+on:
+  push:
+    branches: ['concept/chatbox-dialogue-20270102']
+    paths: ['concept/chatbox-dialogue/**','.github/workflows/chatbox-dialogue.yml']
+permissions:
+  contents: read
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install edge-tts
+      - run: python concept/chatbox-dialogue/voice.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chatbox-dialogue-voice
+          path: out-dialogue/
+          retention-days: 7
