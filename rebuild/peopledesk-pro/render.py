@@ -382,7 +382,7 @@ def mmss(t):t=int(t);return f'{t//60}:{t%60:02d}'
 def render_long(item):
     key=item['key'];folder=OUT/'youtube-videos'/FOLDER;work=TMP/key;work.mkdir(exist_ok=True)
     filename=FOLDER if key=='video' else FOLDER+'-02';suffix='' if key=='video' else '-02'
-    head='Actual Features Walkthrough' if key=='video' else 'Fresh Installation Walkthrough'
+    head='HRMS: Full Hindi Demo' if key=='video' else 'Fresh HRMS Installation'
     thumbshot='dashboard' if key=='video' else 'install-requirements'
     welcome=long_art(head,'PeopleDesk Pro v10.0.0 • Genuine native screen recordings',thumbshot)
     welcome.resize((1280,720),Image.Resampling.LANCZOS).save(folder/f'thumbnail{suffix}.png')
