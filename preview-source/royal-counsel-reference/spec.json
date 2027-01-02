@@ -1,7 +1,47 @@
 [
-{"id":"01","speaker":"narrator","text":"क्लाइंट का कॉल आया। केस फाइल कहां है?","head":"Client is calling.","accent":"file kahan hai?","kicker":"STOP SCROLLING","scene":"hook"},
-{"id":"02","speaker":"narrator","text":"बिखरे रिकॉर्ड ढूंढने में वक्त लगता है।","head":"Scattered records,","accent":"lost time.","kicker":"THE REAL PROBLEM","scene":"messages"},
-{"id":"03","speaker":"narrator","text":"रॉयल काउंसल में मैटर, क्लाइंट और डॉक्यूमेंट का वर्कस्पेस देखो।","head":"One workspace,","accent":"clear records.","kicker":"MATTER MANAGEMENT","scene":"inbox"},
-{"id":"04","speaker":"narrator","text":"ऑफिस कैलेंडर, रिमाइंडर और टास्क का रिकॉर्ड देखो।","head":"Office ka kaam,","accent":"clear next steps.","kicker":"CALENDAR + TASKS","scene":"rule"},
-{"id":"05","speaker":"narrator","text":"सोर्स कोड के साथ असली डेमो देखना है? गेट एक्स्ट्रा कमेंट करो।","head":"Real demo","accent":"dekhna hai?","kicker":"TRY BEFORE YOU BUY","scene":"cta"}
+  {
+    "id": "01",
+    "speaker": "narrator",
+    "text": "क्लाइंट फोन पर है। जवाब चाहिए, फाइल नहीं मिल रही। कब तक?",
+    "head": "Client is waiting…",
+    "accent": "File nahi mil rahi?",
+    "kicker": "CLIENT WAITING  •  TIME TICKING",
+    "scene": "hook"
+  },
+  {
+    "id": "02",
+    "speaker": "narrator",
+    "text": "बिखरे रिकॉर्ड ढूंढने में वक्त लगता है।",
+    "head": "Scattered records,",
+    "accent": "lost time.",
+    "kicker": "THE REAL PROBLEM",
+    "scene": "messages"
+  },
+  {
+    "id": "03",
+    "speaker": "narrator",
+    "text": "रॉयल काउंसल में मैटर, क्लाइंट और डॉक्यूमेंट का वर्कस्पेस देखो।",
+    "head": "One workspace,",
+    "accent": "clear records.",
+    "kicker": "MATTER MANAGEMENT",
+    "scene": "inbox"
+  },
+  {
+    "id": "04",
+    "speaker": "narrator",
+    "text": "ऑफिस कैलेंडर, रिमाइंडर और टास्क का रिकॉर्ड देखो।",
+    "head": "Office ka kaam,",
+    "accent": "clear next steps.",
+    "kicker": "CALENDAR + TASKS",
+    "scene": "rule"
+  },
+  {
+    "id": "05",
+    "speaker": "narrator",
+    "text": "सोर्स कोड के साथ असली डेमो देखना है? गेट एक्स्ट्रा कमेंट करो।",
+    "head": "Real demo",
+    "accent": "dekhna hai?",
+    "kicker": "TRY BEFORE YOU BUY",
+    "scene": "cta"
+  }
 ]

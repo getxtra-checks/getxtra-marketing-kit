@@ -1,4 +1,4 @@
-name: Royal Counsel ChatBox-reference YouTube Short preview
+name: Royal Counsel stronger hook Shorts V2
 on:
   push:
     branches: [concept/royal-counsel-reference-short-20270102]
