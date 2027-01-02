@@ -1,0 +1,1808 @@
+{
+  "brand": "StockPilot Pro",
+  "by": "GetXTRA",
+  "version": "10.0.0",
+  "folder": "inventory-management-system",
+  "palette": {
+    "dark": "#0B1324",
+    "surface": "#131A26",
+    "mint": "#F4B84F",
+    "accent": "#245BDB",
+    "white": "#EDF0F5"
+  },
+  "voice": "hi-IN-MadhurNeural",
+  "source": {
+    "version": "10.0.0",
+    "archive_sha256": "daa4f4eb08be8afa98bd006f032d53ecb1558c47d55c5a8e8f65659a249face5",
+    "source_run": "Eyeeyenew/New 52959556453",
+    "local_runtime": "PHP 8.4.29 / MariaDB 11.8.9",
+    "synthetic_demo": true
+  },
+  "disclosure": {
+    "visible": "AI-ASSISTED / REAL PRODUCT UI",
+    "caption": "AI-generated narration; original conceptual motion graphics and actual software UI with fictional inventory demo records only where shown. No business outcome guarantee."
+  },
+  "reels": [
+    {
+      "key": "reel-01",
+      "style": "cinematic-urgency",
+      "hook": "Stock not clear? Review the command centre.",
+      "feature": "Inventory overview",
+      "shots": [
+        "inv-dashboard",
+        "inv-stock",
+        "inv-stock-check",
+        "inv-stock-valuation"
+      ],
+      "points": [
+        "Review inventory dashboard",
+        "Inspect stock workspace",
+        "Review stock check",
+        "Inspect valuation records"
+      ],
+      "voice": [
+        "स्टॉक का रिकॉर्ड कहां देखें?",
+        "स्टॉकपायलट प्रो में इन्वेंटरी डैशबोर्ड, स्टॉक चेक और वैल्यूएशन के वास्तविक पेज देखिए।",
+        "अपनी कंपनी की प्रक्रिया के अनुसार डेमो जांचें।"
+      ],
+      "keywords": [
+        "Inventory overview",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-02",
+      "style": "technical-blueprint",
+      "hook": "Multiple warehouses? Review the setup.",
+      "feature": "Warehouse and locations",
+      "shots": [
+        "inv-warehouses",
+        "inv-warehouses-new",
+        "inv-locations-new",
+        "inv-dock-appointments"
+      ],
+      "points": [
+        "Review warehouses",
+        "Inspect warehouse form",
+        "Review location setup",
+        "View dock appointments"
+      ],
+      "voice": [
+        "अलग अलग गोदाम का रिकॉर्ड कहां देखें?",
+        "वेयरहाउस, लोकेशन और डॉक अपॉइंटमेंट के वास्तविक पेज देखिए।",
+        "अपनी जरूरत के अनुसार सेटअप जांचें।"
+      ],
+      "keywords": [
+        "Warehouse and locations",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-03",
+      "style": "day-in-the-life",
+      "hook": "New product? Review item master.",
+      "feature": "Catalog and item records",
+      "shots": [
+        "inv-items",
+        "inv-items-new",
+        "inv-categories",
+        "inv-units"
+      ],
+      "points": [
+        "Review item list",
+        "Inspect item form",
+        "View categories",
+        "Review units"
+      ],
+      "voice": [
+        "नया आइटम आया तो रिकॉर्ड कहां देखें?",
+        "आइटम, कैटेगरी और यूनिट के वास्तविक पेज देखिए।",
+        "अपने प्रोडक्ट रिकॉर्ड की जरूरत जांचें।"
+      ],
+      "keywords": [
+        "Catalog and item records",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-04",
+      "style": "myth-reveal",
+      "hook": "Item attributes? Review the catalog setup.",
+      "feature": "Item attributes and classification",
+      "shots": [
+        "inv-attributes",
+        "inv-attributes-new",
+        "inv-categories",
+        "inv-item-classes"
+      ],
+      "points": [
+        "Review attributes",
+        "Inspect attribute form",
+        "View categories",
+        "See item classes"
+      ],
+      "voice": [
+        "आइटम एट्रिब्यूट और कैटेगरी कहां देखें?",
+        "एट्रिब्यूट, फॉर्म और कैटेगरी के वास्तविक डेमो पेज देखिए।",
+        "अपने आइटम सेटअप की जांच करें।"
+      ],
+      "keywords": [
+        "Item attributes and classification",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-05",
+      "style": "modular-mosaic",
+      "hook": "Purchase order? Review the buying desk.",
+      "feature": "Purchasing workspace",
+      "shots": [
+        "inv-requisitions",
+        "inv-rfqs",
+        "inv-purchase-orders",
+        "inv-purchase-orders-new"
+      ],
+      "points": [
+        "Review requisitions",
+        "Inspect RFQs",
+        "View purchase orders",
+        "Inspect order form"
+      ],
+      "voice": [
+        "खरीद की रिक्वेस्ट और ऑर्डर का रिकॉर्ड कहां देखें?",
+        "रिक्विजिशन, आर एफ क्यू और पर्चेज ऑर्डर के वास्तविक पेज देखिए।",
+        "खरीद प्रक्रिया का डेमो देखें।"
+      ],
+      "keywords": [
+        "Purchasing workspace",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-06",
+      "style": "brand-reveal",
+      "hook": "Goods received? Review receiving.",
+      "feature": "Inbound and quality checks",
+      "shots": [
+        "inv-inbound",
+        "inv-grns",
+        "inv-putaway-rules",
+        "inv-qc-plans"
+      ],
+      "points": [
+        "Review inbound workspace",
+        "Inspect GRN records",
+        "View putaway rules",
+        "Review quality plans"
+      ],
+      "voice": [
+        "माल आया तो इनवर्ड और जी आर एन रिकॉर्ड कहां देखें?",
+        "इनबाउंड, जी आर एन, पुटअवे नियम और क्वालिटी प्लान के वास्तविक पेज देखिए।",
+        "लाइव कॉन्फिगरेशन पहले जांचें।"
+      ],
+      "keywords": [
+        "Inbound and quality checks",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-07",
+      "style": "analytics-lens",
+      "hook": "Quote ready? Review sales documents.",
+      "feature": "Sales and quotations",
+      "shots": [
+        "inv-quotations",
+        "inv-sales-orders",
+        "inv-challans",
+        "inv-sales-invoices"
+      ],
+      "points": [
+        "Review quotations",
+        "Inspect sales orders",
+        "Review challans",
+        "View sales invoices"
+      ],
+      "voice": [
+        "कोटेशन और सेल्स ऑर्डर का रिकॉर्ड कहां देखें?",
+        "कोटेशन, ऑर्डर, चालान और इनवॉइस के वास्तविक पेज देखिए।",
+        "डेमो की राशि काल्पनिक है।"
+      ],
+      "keywords": [
+        "Sales and quotations",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-08",
+      "style": "people-first",
+      "hook": "Dispatch due? Review outbound.",
+      "feature": "Dispatch and carrier workspace",
+      "shots": [
+        "inv-outbound",
+        "inv-outbound-rules",
+        "inv-carriers",
+        "inv-reservations"
+      ],
+      "points": [
+        "Review outbound",
+        "Inspect outbound rules",
+        "View carriers",
+        "See reservations"
+      ],
+      "voice": [
+        "डिस्पैच और कैरियर के रिकॉर्ड कहां देखें?",
+        "आउटबाउंड, कैरियर, नियम और रिजर्वेशन के वास्तविक पेज देखिए।",
+        "अपनी डिलीवरी सेटअप जरूरत जांचें।"
+      ],
+      "keywords": [
+        "Dispatch and carrier workspace",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-09",
+      "style": "before-after",
+      "hook": "Stock move? Review transfers.",
+      "feature": "Transfers and stock adjustments",
+      "shots": [
+        "inv-transfers",
+        "inv-adjustments",
+        "inv-counts",
+        "inv-stock-as-on"
+      ],
+      "points": [
+        "Review transfers",
+        "Inspect adjustments",
+        "View stock counts",
+        "Review stock as-on"
+      ],
+      "voice": [
+        "स्टॉक ट्रांसफर और एडजस्टमेंट का रिकॉर्ड कहां देखें?",
+        "ट्रांसफर, एडजस्टमेंट, काउंट और स्टॉक एज ऑफ के वास्तविक पेज देखिए।",
+        "अपने वास्तविक स्टॉक रिकॉर्ड अलग से जांचें।"
+      ],
+      "keywords": [
+        "Transfers and stock adjustments",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-10",
+      "style": "developer-inspect",
+      "hook": "Batch record? Review product returns.",
+      "feature": "Batches and warranty",
+      "shots": [
+        "inv-batches",
+        "inv-rmas",
+        "inv-warranty",
+        "inv-qc-corrective-actions"
+      ],
+      "points": [
+        "Review batches",
+        "Inspect return records",
+        "View warranty records",
+        "Review QC corrective actions"
+      ],
+      "voice": [
+        "बैच, रिटर्न और वारंटी का रिकॉर्ड कहां देखें?",
+        "बैच, आर एम ए और वारंटी के वास्तविक पेज देखिए।",
+        "अपनी वारंटी शर्तों के अनुसार जांच करें।"
+      ],
+      "keywords": [
+        "Batches and warranty",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-11",
+      "style": "checklist-motion",
+      "hook": "Assembly order? Review job work.",
+      "feature": "Assembly and job work",
+      "shots": [
+        "inv-boms",
+        "inv-assembly",
+        "inv-job-work",
+        "inv-job-work-in"
+      ],
+      "points": [
+        "Review BOM records",
+        "Inspect assembly",
+        "View job work",
+        "Review inward job work"
+      ],
+      "voice": [
+        "असेंबली और जॉब वर्क का रिकॉर्ड कहां देखें?",
+        "बी ओ एम, असेंबली और इनवर्ड जॉब वर्क के वास्तविक पेज देखिए।",
+        "अपनी उत्पादन प्रक्रिया की जरूरत जांचें।"
+      ],
+      "keywords": [
+        "Assembly and job work",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-12",
+      "style": "buyer-question",
+      "hook": "Payment pending? Review the ledger.",
+      "feature": "Payments and accounting",
+      "shots": [
+        "inv-payments",
+        "inv-day-book",
+        "inv-bank-review",
+        "inv-cheques"
+      ],
+      "points": [
+        "Review payments",
+        "Inspect day book",
+        "View bank review",
+        "Review cheque records"
+      ],
+      "voice": [
+        "पेमेंट और डे बुक का रिकॉर्ड कहां देखें?",
+        "पेमेंट, डे बुक, बैंक रिव्यू और चेक के वास्तविक डेमो पेज देखिए।",
+        "डेमो के वित्तीय रिकॉर्ड काल्पनिक हैं।"
+      ],
+      "keywords": [
+        "Payments and accounting",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-13",
+      "style": "screen-tour",
+      "hook": "Price change? Review price records.",
+      "feature": "Parties and pricing",
+      "shots": [
+        "inv-parties",
+        "inv-parties-new",
+        "inv-price-lists",
+        "inv-price-check"
+      ],
+      "points": [
+        "Review parties",
+        "Inspect party form",
+        "View price lists",
+        "Review price check"
+      ],
+      "voice": [
+        "पार्टी और प्राइस लिस्ट का रिकॉर्ड कहां देखें?",
+        "पार्टी, प्राइस लिस्ट और प्राइस चेक के वास्तविक डेमो पेज देखिए।",
+        "अपनी मूल्य सूची की जरूरत जांचें।"
+      ],
+      "keywords": [
+        "Parties and pricing",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-14",
+      "style": "precision-zoom",
+      "hook": "Stock insight? Review stock analysis.",
+      "feature": "Inventory and stock analysis",
+      "shots": [
+        "inv-stock-valuation",
+        "inv-stock-value-bridge",
+        "inv-ageing",
+        "inv-forecasts"
+      ],
+      "points": [
+        "Review stock valuation",
+        "Inspect value bridge",
+        "View ageing workspace",
+        "Review forecasts"
+      ],
+      "voice": [
+        "स्टॉक वैल्यूएशन और एजिंग रिकॉर्ड कहां देखें?",
+        "वैल्यूएशन, वैल्यू ब्रिज, एजिंग और फोरकास्ट के वास्तविक पेज देखिए।",
+        "यह डेमो है, व्यापार परिणाम की गारंटी नहीं।"
+      ],
+      "keywords": [
+        "Inventory and stock analysis",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-15",
+      "style": "decision-matrix",
+      "hook": "Need reorder review? Inspect smart inventory.",
+      "feature": "Smart inventory and setup",
+      "shots": [
+        "inv-smart",
+        "inv-smart-settings",
+        "inv-setup",
+        "inv-starter-packs"
+      ],
+      "points": [
+        "Review smart inventory",
+        "Inspect smart settings",
+        "View setup checklist",
+        "Review starter packs"
+      ],
+      "voice": [
+        "स्मार्ट इन्वेंटरी और सेटअप के विकल्प कहां हैं?",
+        "स्मार्ट इन्वेंटरी, सेटिंग, चेकलिस्ट और स्टार्टर पैक के वास्तविक पेज देखिए।",
+        "अपनी जरूरत के अनुसार लाइव सेटअप जांचें।"
+      ],
+      "keywords": [
+        "Smart inventory and setup",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-16",
+      "style": "calm-editorial",
+      "hook": "Warehouse controls? Review settings.",
+      "feature": "Administration and controls",
+      "shots": [
+        "inv-approval-rules",
+        "inv-staff-workload",
+        "inv-discount-limits",
+        "inv-audit"
+      ],
+      "points": [
+        "Review approval rules",
+        "Inspect staff workload",
+        "View discount limits",
+        "Review audit records"
+      ],
+      "voice": [
+        "वेयरहाउस के कंट्रोल और ऑडिट रिकॉर्ड कहां देखें?",
+        "अप्रूवल नियम, स्टाफ वर्कलोड, डिस्काउंट लिमिट और ऑडिट के वास्तविक पेज देखिए।",
+        "लाइव अधिकार और नियम खरीदने से पहले जांचें।"
+      ],
+      "keywords": [
+        "Administration and controls",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "key": "post-01",
+      "style": "editorial",
+      "hook": "Inventory overview field guide",
+      "feature": "Inventory overview field guide",
+      "shots": [
+        "inv-dashboard",
+        "inv-stock",
+        "inv-stock-check",
+        "inv-stock-valuation"
+      ],
+      "points": [
+        "Review inventory dashboard",
+        "Inspect stock workspace",
+        "Review stock check",
+        "Inspect valuation records",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Inventory overview",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "inv-dashboard",
+        "inv-dashboard",
+        "inv-stock",
+        "inv-stock-check",
+        "inv-stock-valuation",
+        "inv-stock-valuation",
+        "inv-stock-valuation"
+      ],
+      "slide_notes": [
+        "Review inventory dashboard. Actual fictional inventory demo only.",
+        "Inspect stock workspace. Actual fictional inventory demo only.",
+        "Review stock check. Actual fictional inventory demo only.",
+        "Inspect valuation records. Actual fictional inventory demo only.",
+        "Review genuine demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-02",
+      "style": "blueprint",
+      "hook": "Warehouse and locations field guide",
+      "feature": "Warehouse and locations field guide",
+      "shots": [
+        "inv-warehouses",
+        "inv-warehouses-new",
+        "inv-locations-new",
+        "inv-dock-appointments"
+      ],
+      "points": [
+        "Review warehouses",
+        "Inspect warehouse form",
+        "Review location setup",
+        "View dock appointments",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Warehouse and locations",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "inv-warehouses",
+        "inv-warehouses",
+        "inv-warehouses-new",
+        "inv-locations-new",
+        "inv-dock-appointments",
+        "inv-dock-appointments",
+        "inv-dock-appointments"
+      ],
+      "slide_notes": [
+        "Review warehouses. Actual fictional inventory demo only.",
+        "Inspect warehouse form. Actual fictional inventory demo only.",
+        "Review location setup. Actual fictional inventory demo only.",
+        "View dock appointments. Actual fictional inventory demo only.",
+        "Review genuine demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-03",
+      "style": "timeline",
+      "hook": "Catalog and item records field guide",
+      "feature": "Catalog and item records field guide",
+      "shots": [
+        "inv-items",
+        "inv-items-new",
+        "inv-categories",
+        "inv-units"
+      ],
+      "points": [
+        "Review item list",
+        "Inspect item form",
+        "View categories",
+        "Review units",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Catalog and item records",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "inv-items",
+        "inv-items",
+        "inv-items-new",
+        "inv-categories",
+        "inv-units",
+        "inv-units",
+        "inv-units"
+      ],
+      "slide_notes": [
+        "Review item list. Actual fictional inventory demo only.",
+        "Inspect item form. Actual fictional inventory demo only.",
+        "View categories. Actual fictional inventory demo only.",
+        "Review units. Actual fictional inventory demo only.",
+        "Review genuine demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-04",
+      "style": "myth",
+      "hook": "Item attributes and classification field guide",
+      "feature": "Item attributes and classification field guide",
+      "shots": [
+        "inv-attributes",
+        "inv-attributes-new",
+        "inv-categories",
+        "inv-item-classes"
+      ],
+      "points": [
+        "Review attributes",
+        "Inspect attribute form",
+        "View categories",
+        "See item classes",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Item attributes and classification",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "inv-attributes",
+        "inv-attributes",
+        "inv-attributes-new",
+        "inv-categories",
+        "inv-item-classes",
+        "inv-item-classes",
+        "inv-item-classes"
+      ],
+      "slide_notes": [
+        "Review attributes. Actual fictional inventory demo only.",
+        "Inspect attribute form. Actual fictional inventory demo only.",
+        "View categories. Actual fictional inventory demo only.",
+        "See item classes. Actual fictional inventory demo only.",
+        "Review genuine demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-05",
+      "style": "showcase",
+      "hook": "Purchasing workspace field guide",
+      "feature": "Purchasing workspace field guide",
+      "shots": [
+        "inv-requisitions",
+        "inv-rfqs",
+        "inv-purchase-orders",
+        "inv-purchase-orders-new"
+      ],
+      "points": [
+        "Review requisitions",
+        "Inspect RFQs",
+        "View purchase orders",
+        "Inspect order form",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Purchasing workspace",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "inv-requisitions",
+        "inv-requisitions",
+        "inv-rfqs",
+        "inv-purchase-orders",
+        "inv-purchase-orders-new",
+        "inv-purchase-orders-new",
+        "inv-purchase-orders-new"
+      ],
+      "slide_notes": [
+        "Review requisitions. Actual fictional inventory demo only.",
+        "Inspect RFQs. Actual fictional inventory demo only.",
+        "View purchase orders. Actual fictional inventory demo only.",
+        "Inspect order form. Actual fictional inventory demo only.",
+        "Review genuine demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-06",
+      "style": "brand",
+      "hook": "Inbound and quality checks field guide",
+      "feature": "Inbound and quality checks field guide",
+      "shots": [
+        "inv-inbound",
+        "inv-grns",
+        "inv-putaway-rules",
+        "inv-qc-plans"
+      ],
+      "points": [
+        "Review inbound workspace",
+        "Inspect GRN records",
+        "View putaway rules",
+        "Review quality plans",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Inbound and quality checks",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "inv-inbound",
+        "inv-inbound",
+        "inv-grns",
+        "inv-putaway-rules",
+        "inv-qc-plans",
+        "inv-qc-plans",
+        "inv-qc-plans"
+      ],
+      "slide_notes": [
+        "Review inbound workspace. Actual fictional inventory demo only.",
+        "Inspect GRN records. Actual fictional inventory demo only.",
+        "View putaway rules. Actual fictional inventory demo only.",
+        "Review quality plans. Actual fictional inventory demo only.",
+        "Review genuine demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-07",
+      "style": "data",
+      "hook": "Sales and quotations field guide",
+      "feature": "Sales and quotations field guide",
+      "shots": [
+        "inv-quotations",
+        "inv-sales-orders",
+        "inv-challans",
+        "inv-sales-invoices"
+      ],
+      "points": [
+        "Review quotations",
+        "Inspect sales orders",
+        "Review challans",
+        "View sales invoices",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Sales and quotations",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "inv-quotations",
+        "inv-quotations",
+        "inv-sales-orders",
+        "inv-challans",
+        "inv-sales-invoices",
+        "inv-sales-invoices",
+        "inv-sales-invoices"
+      ],
+      "slide_notes": [
+        "Review quotations. Actual fictional inventory demo only.",
+        "Inspect sales orders. Actual fictional inventory demo only.",
+        "Review challans. Actual fictional inventory demo only.",
+        "View sales invoices. Actual fictional inventory demo only.",
+        "Review genuine demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-08",
+      "style": "calm",
+      "hook": "Dispatch and carrier workspace field guide",
+      "feature": "Dispatch and carrier workspace field guide",
+      "shots": [
+        "inv-outbound",
+        "inv-outbound-rules",
+        "inv-carriers",
+        "inv-reservations"
+      ],
+      "points": [
+        "Review outbound",
+        "Inspect outbound rules",
+        "View carriers",
+        "See reservations",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Dispatch and carrier workspace",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "inv-outbound",
+        "inv-outbound",
+        "inv-outbound-rules",
+        "inv-carriers",
+        "inv-reservations",
+        "inv-reservations",
+        "inv-reservations"
+      ],
+      "slide_notes": [
+        "Review outbound. Actual fictional inventory demo only.",
+        "Inspect outbound rules. Actual fictional inventory demo only.",
+        "View carriers. Actual fictional inventory demo only.",
+        "See reservations. Actual fictional inventory demo only.",
+        "Review genuine demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-09",
+      "style": "campaign",
+      "hook": "Transfers and stock adjustments field guide",
+      "feature": "Transfers and stock adjustments field guide",
+      "shots": [
+        "inv-transfers",
+        "inv-adjustments",
+        "inv-counts",
+        "inv-stock-as-on"
+      ],
+      "points": [
+        "Review transfers",
+        "Inspect adjustments",
+        "View stock counts",
+        "Review stock as-on",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Transfers and stock adjustments",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "inv-transfers",
+        "inv-transfers",
+        "inv-adjustments",
+        "inv-counts",
+        "inv-stock-as-on",
+        "inv-stock-as-on",
+        "inv-stock-as-on"
+      ],
+      "slide_notes": [
+        "Review transfers. Actual fictional inventory demo only.",
+        "Inspect adjustments. Actual fictional inventory demo only.",
+        "View stock counts. Actual fictional inventory demo only.",
+        "Review stock as-on. Actual fictional inventory demo only.",
+        "Review genuine demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-10",
+      "style": "technical",
+      "hook": "Batches and warranty field guide",
+      "feature": "Batches and warranty field guide",
+      "shots": [
+        "inv-batches",
+        "inv-rmas",
+        "inv-warranty",
+        "inv-qc-corrective-actions"
+      ],
+      "points": [
+        "Review batches",
+        "Inspect return records",
+        "View warranty records",
+        "Review QC corrective actions",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Batches and warranty",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "inv-batches",
+        "inv-batches",
+        "inv-rmas",
+        "inv-warranty",
+        "inv-qc-corrective-actions",
+        "inv-qc-corrective-actions",
+        "inv-qc-corrective-actions"
+      ],
+      "slide_notes": [
+        "Review batches. Actual fictional inventory demo only.",
+        "Inspect return records. Actual fictional inventory demo only.",
+        "View warranty records. Actual fictional inventory demo only.",
+        "Review QC corrective actions. Actual fictional inventory demo only.",
+        "Review genuine demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-11",
+      "style": "checklist",
+      "hook": "Assembly and job work field guide",
+      "feature": "Assembly and job work field guide",
+      "shots": [
+        "inv-boms",
+        "inv-assembly",
+        "inv-job-work",
+        "inv-job-work-in"
+      ],
+      "points": [
+        "Review BOM records",
+        "Inspect assembly",
+        "View job work",
+        "Review inward job work",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Assembly and job work",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "inv-boms",
+        "inv-boms",
+        "inv-assembly",
+        "inv-job-work",
+        "inv-job-work-in",
+        "inv-job-work-in",
+        "inv-job-work-in"
+      ],
+      "slide_notes": [
+        "Review BOM records. Actual fictional inventory demo only.",
+        "Inspect assembly. Actual fictional inventory demo only.",
+        "View job work. Actual fictional inventory demo only.",
+        "Review inward job work. Actual fictional inventory demo only.",
+        "Review genuine demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-12",
+      "style": "faq",
+      "hook": "Payments and accounting field guide",
+      "feature": "Payments and accounting field guide",
+      "shots": [
+        "inv-payments",
+        "inv-day-book",
+        "inv-bank-review",
+        "inv-cheques"
+      ],
+      "points": [
+        "Review payments",
+        "Inspect day book",
+        "View bank review",
+        "Review cheque records",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Payments and accounting",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "inv-payments",
+        "inv-payments",
+        "inv-day-book",
+        "inv-bank-review",
+        "inv-cheques",
+        "inv-cheques",
+        "inv-cheques"
+      ],
+      "slide_notes": [
+        "Review payments. Actual fictional inventory demo only.",
+        "Inspect day book. Actual fictional inventory demo only.",
+        "View bank review. Actual fictional inventory demo only.",
+        "Review cheque records. Actual fictional inventory demo only.",
+        "Review genuine demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-13",
+      "style": "tour",
+      "hook": "Parties and pricing field guide",
+      "feature": "Parties and pricing field guide",
+      "shots": [
+        "inv-parties",
+        "inv-parties-new",
+        "inv-price-lists",
+        "inv-price-check"
+      ],
+      "points": [
+        "Review parties",
+        "Inspect party form",
+        "View price lists",
+        "Review price check",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Parties and pricing",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "inv-parties",
+        "inv-parties",
+        "inv-parties-new",
+        "inv-price-lists",
+        "inv-price-check",
+        "inv-price-check",
+        "inv-price-check"
+      ],
+      "slide_notes": [
+        "Review parties. Actual fictional inventory demo only.",
+        "Inspect party form. Actual fictional inventory demo only.",
+        "View price lists. Actual fictional inventory demo only.",
+        "Review price check. Actual fictional inventory demo only.",
+        "Review genuine demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-14",
+      "style": "tips",
+      "hook": "Inventory and stock analysis field guide",
+      "feature": "Inventory and stock analysis field guide",
+      "shots": [
+        "inv-stock-valuation",
+        "inv-stock-value-bridge",
+        "inv-ageing",
+        "inv-forecasts"
+      ],
+      "points": [
+        "Review stock valuation",
+        "Inspect value bridge",
+        "View ageing workspace",
+        "Review forecasts",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Inventory and stock analysis",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "inv-stock-valuation",
+        "inv-stock-valuation",
+        "inv-stock-value-bridge",
+        "inv-ageing",
+        "inv-forecasts",
+        "inv-forecasts",
+        "inv-forecasts"
+      ],
+      "slide_notes": [
+        "Review stock valuation. Actual fictional inventory demo only.",
+        "Inspect value bridge. Actual fictional inventory demo only.",
+        "View ageing workspace. Actual fictional inventory demo only.",
+        "Review forecasts. Actual fictional inventory demo only.",
+        "Review genuine demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-15",
+      "style": "decision",
+      "hook": "Smart inventory and setup field guide",
+      "feature": "Smart inventory and setup field guide",
+      "shots": [
+        "inv-smart",
+        "inv-smart-settings",
+        "inv-setup",
+        "inv-starter-packs"
+      ],
+      "points": [
+        "Review smart inventory",
+        "Inspect smart settings",
+        "View setup checklist",
+        "Review starter packs",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Smart inventory and setup",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "inv-smart",
+        "inv-smart",
+        "inv-smart-settings",
+        "inv-setup",
+        "inv-starter-packs",
+        "inv-starter-packs",
+        "inv-starter-packs"
+      ],
+      "slide_notes": [
+        "Review smart inventory. Actual fictional inventory demo only.",
+        "Inspect smart settings. Actual fictional inventory demo only.",
+        "View setup checklist. Actual fictional inventory demo only.",
+        "Review starter packs. Actual fictional inventory demo only.",
+        "Review genuine demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-16",
+      "style": "people",
+      "hook": "Administration and controls field guide",
+      "feature": "Administration and controls field guide",
+      "shots": [
+        "inv-approval-rules",
+        "inv-staff-workload",
+        "inv-discount-limits",
+        "inv-audit"
+      ],
+      "points": [
+        "Review approval rules",
+        "Inspect staff workload",
+        "View discount limits",
+        "Review audit records",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Administration and controls",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "inv-approval-rules",
+        "inv-approval-rules",
+        "inv-staff-workload",
+        "inv-discount-limits",
+        "inv-audit",
+        "inv-audit",
+        "inv-audit"
+      ],
+      "slide_notes": [
+        "Review approval rules. Actual fictional inventory demo only.",
+        "Inspect staff workload. Actual fictional inventory demo only.",
+        "View discount limits. Actual fictional inventory demo only.",
+        "Review audit records. Actual fictional inventory demo only.",
+        "Review genuine demo, hosting, permissions and licence before purchase."
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "key": "short-01",
+      "style": "fast-kinetic",
+      "hook": "Stock not clear? Review the warehouse workspace.",
+      "feature": "Inventory overview",
+      "shots": [
+        "inv-dashboard",
+        "inv-stock",
+        "inv-stock-check",
+        "inv-stock-valuation"
+      ],
+      "points": [
+        "Review inventory dashboard",
+        "Inspect stock workspace",
+        "Review stock check",
+        "Inspect valuation records"
+      ],
+      "voice": [
+        "स्टॉक का रिकॉर्ड कहां देखें?",
+        "स्टॉकपायलट प्रो में इन्वेंटरी डैशबोर्ड, स्टॉक चेक और वैल्यूएशन के वास्तविक पेज देखिए।",
+        "अपनी कंपनी की प्रक्रिया के अनुसार डेमो जांचें।"
+      ],
+      "keywords": [
+        "Inventory overview",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "short-02",
+      "style": "sales-journey",
+      "hook": "Item record missing? Review the item list.",
+      "feature": "Catalog and item records",
+      "shots": [
+        "inv-items",
+        "inv-items-new",
+        "inv-categories",
+        "inv-units"
+      ],
+      "points": [
+        "Review item list",
+        "Inspect item form",
+        "View categories",
+        "Review units"
+      ],
+      "voice": [
+        "नया आइटम आया तो रिकॉर्ड कहां देखें?",
+        "आइटम, कैटेगरी और यूनिट के वास्तविक पेज देखिए।",
+        "अपने प्रोडक्ट रिकॉर्ड की जरूरत जांचें।"
+      ],
+      "keywords": [
+        "Catalog and item records",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "key": "story-01",
+      "style": "urgent-story",
+      "hook": "Purchase order? Review the buying desk.",
+      "feature": "Purchasing workspace",
+      "shots": [
+        "inv-requisitions",
+        "inv-rfqs"
+      ],
+      "points": [
+        "Review requisitions",
+        "Inspect RFQs"
+      ],
+      "voice": [
+        "खरीद की रिक्वेस्ट और ऑर्डर का रिकॉर्ड कहां देखें?",
+        "रिक्विजिशन, आर एफ क्यू और पर्चेज ऑर्डर के वास्तविक पेज देखिए।"
+      ],
+      "keywords": [
+        "Purchasing workspace",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "story-02",
+      "style": "technical-story",
+      "hook": "Batch record? Review product returns.",
+      "feature": "Batches and warranty",
+      "shots": [
+        "inv-batches",
+        "inv-rmas"
+      ],
+      "points": [
+        "Review batches",
+        "Inspect return records"
+      ],
+      "voice": [
+        "बैच, रिटर्न और वारंटी का रिकॉर्ड कहां देखें?",
+        "बैच, आर एम ए और वारंटी के वास्तविक पेज देखिए।"
+      ],
+      "keywords": [
+        "Batches and warranty",
+        "StockPilot Pro",
+        "Inventory warehouse management software",
+        "Inventory PHP script",
+        "GetXTRA"
+      ]
+    }
+  ],
+  "long": [
+    {
+      "key": "video",
+      "title": "StockPilot Pro v10.0.0 Hindi Features Demo | Inventory & Warehouse Management",
+      "description": "Actual native StockPilot Pro v10.0.0 web application screen recording from an isolated fictional demo. Explore inventory records, warehouse setup, items, purchasing, receiving, sales, dispatch and verified workspaces. Fictional demo records only, no business outcome guarantee. Review hosting and licence before purchase.",
+      "keywords": [
+        "StockPilot Pro",
+        "Inventory software",
+        "Warehouse management PHP script",
+        "Inventory operations",
+        "GetXTRA"
+      ],
+      "intro_voice": "स्टॉक, वेयरहाउस, खरीद और डिस्पैच का रिकॉर्ड कैसे दिखाई देता है? स्टॉकपायलट प्रो का वास्तविक वेब सॉफ्टवेयर डेमो देखिए।",
+      "outro_voice": "स्टॉकपायलट प्रो, बाय गेट एक्स्ट्रा। खरीदने से पहले वास्तविक डेमो, होस्टिंग और लाइसेंस की जानकारी देखें।",
+      "chapters": [
+        [
+          "inv-dashboard",
+          "Review inventory dashboard",
+          "स्टॉक का रिकॉर्ड कहां देखें?"
+        ],
+        [
+          "inv-warehouses",
+          "Review warehouses",
+          "अलग अलग गोदाम का रिकॉर्ड कहां देखें?"
+        ],
+        [
+          "inv-items",
+          "Review item list",
+          "नया आइटम आया तो रिकॉर्ड कहां देखें?"
+        ],
+        [
+          "inv-attributes",
+          "Review attributes",
+          "आइटम एट्रिब्यूट और कैटेगरी कहां देखें?"
+        ],
+        [
+          "inv-requisitions",
+          "Review requisitions",
+          "खरीद की रिक्वेस्ट और ऑर्डर का रिकॉर्ड कहां देखें?"
+        ],
+        [
+          "inv-inbound",
+          "Review inbound workspace",
+          "माल आया तो इनवर्ड और जी आर एन रिकॉर्ड कहां देखें?"
+        ],
+        [
+          "inv-quotations",
+          "Review quotations",
+          "कोटेशन और सेल्स ऑर्डर का रिकॉर्ड कहां देखें?"
+        ],
+        [
+          "inv-outbound",
+          "Review outbound",
+          "डिस्पैच और कैरियर के रिकॉर्ड कहां देखें?"
+        ],
+        [
+          "inv-transfers",
+          "Review transfers",
+          "स्टॉक ट्रांसफर और एडजस्टमेंट का रिकॉर्ड कहां देखें?"
+        ],
+        [
+          "inv-batches",
+          "Review batches",
+          "बैच, रिटर्न और वारंटी का रिकॉर्ड कहां देखें?"
+        ],
+        [
+          "inv-boms",
+          "Review BOM records",
+          "असेंबली और जॉब वर्क का रिकॉर्ड कहां देखें?"
+        ],
+        [
+          "inv-payments",
+          "Review payments",
+          "पेमेंट और डे बुक का रिकॉर्ड कहां देखें?"
+        ],
+        [
+          "inv-parties",
+          "Review parties",
+          "पार्टी और प्राइस लिस्ट का रिकॉर्ड कहां देखें?"
+        ],
+        [
+          "inv-stock-valuation",
+          "Inspect valuation records",
+          "स्टॉक का रिकॉर्ड कहां देखें?"
+        ],
+        [
+          "inv-smart",
+          "Review smart inventory",
+          "स्मार्ट इन्वेंटरी और सेटअप के विकल्प कहां हैं?"
+        ],
+        [
+          "inv-approval-rules",
+          "Review approval rules",
+          "वेयरहाउस के कंट्रोल और ऑडिट रिकॉर्ड कहां देखें?"
+        ],
+        [
+          "inv-stock",
+          "Inspect stock workspace",
+          "स्टॉकपायलट प्रो में इन्वेंटरी डैशबोर्ड, स्टॉक चेक और वैल्यूएशन के वास्तविक पेज देखिए।"
+        ],
+        [
+          "inv-warehouses-new",
+          "Inspect warehouse form",
+          "वेयरहाउस, लोकेशन और डॉक अपॉइंटमेंट के वास्तविक पेज देखिए।"
+        ],
+        [
+          "inv-items-new",
+          "Inspect item form",
+          "आइटम, कैटेगरी और यूनिट के वास्तविक पेज देखिए।"
+        ],
+        [
+          "inv-attributes-new",
+          "Inspect attribute form",
+          "एट्रिब्यूट, फॉर्म और कैटेगरी के वास्तविक डेमो पेज देखिए।"
+        ],
+        [
+          "inv-rfqs",
+          "Inspect RFQs",
+          "रिक्विजिशन, आर एफ क्यू और पर्चेज ऑर्डर के वास्तविक पेज देखिए।"
+        ],
+        [
+          "inv-grns",
+          "Inspect GRN records",
+          "इनबाउंड, जी आर एन, पुटअवे नियम और क्वालिटी प्लान के वास्तविक पेज देखिए।"
+        ],
+        [
+          "inv-sales-orders",
+          "Inspect sales orders",
+          "कोटेशन, ऑर्डर, चालान और इनवॉइस के वास्तविक पेज देखिए।"
+        ],
+        [
+          "inv-outbound-rules",
+          "Inspect outbound rules",
+          "आउटबाउंड, कैरियर, नियम और रिजर्वेशन के वास्तविक पेज देखिए।"
+        ],
+        [
+          "inv-adjustments",
+          "Inspect adjustments",
+          "ट्रांसफर, एडजस्टमेंट, काउंट और स्टॉक एज ऑफ के वास्तविक पेज देखिए।"
+        ],
+        [
+          "inv-rmas",
+          "Inspect return records",
+          "बैच, आर एम ए और वारंटी के वास्तविक पेज देखिए।"
+        ],
+        [
+          "inv-assembly",
+          "Inspect assembly",
+          "बी ओ एम, असेंबली और इनवर्ड जॉब वर्क के वास्तविक पेज देखिए।"
+        ],
+        [
+          "inv-day-book",
+          "Inspect day book",
+          "पेमेंट, डे बुक, बैंक रिव्यू और चेक के वास्तविक डेमो पेज देखिए।"
+        ],
+        [
+          "inv-parties-new",
+          "Inspect party form",
+          "पार्टी, प्राइस लिस्ट और प्राइस चेक के वास्तविक डेमो पेज देखिए।"
+        ],
+        [
+          "inv-stock-value-bridge",
+          "Inspect value bridge",
+          "वैल्यूएशन, वैल्यू ब्रिज, एजिंग और फोरकास्ट के वास्तविक पेज देखिए।"
+        ],
+        [
+          "inv-smart-settings",
+          "Inspect smart settings",
+          "स्मार्ट इन्वेंटरी, सेटिंग, चेकलिस्ट और स्टार्टर पैक के वास्तविक पेज देखिए।"
+        ],
+        [
+          "inv-staff-workload",
+          "Inspect staff workload",
+          "अप्रूवल नियम, स्टाफ वर्कलोड, डिस्काउंट लिमिट और ऑडिट के वास्तविक पेज देखिए।"
+        ],
+        [
+          "inv-stock-check",
+          "Review stock check",
+          "अपनी कंपनी की प्रक्रिया के अनुसार डेमो जांचें।"
+        ],
+        [
+          "inv-locations-new",
+          "Review location setup",
+          "अपनी जरूरत के अनुसार सेटअप जांचें।"
+        ],
+        [
+          "inv-categories",
+          "View categories",
+          "अपने प्रोडक्ट रिकॉर्ड की जरूरत जांचें।"
+        ],
+        [
+          "inv-purchase-orders",
+          "View purchase orders",
+          "खरीद प्रक्रिया का डेमो देखें।"
+        ],
+        [
+          "inv-putaway-rules",
+          "View putaway rules",
+          "लाइव कॉन्फिगरेशन पहले जांचें।"
+        ],
+        [
+          "inv-challans",
+          "Review challans",
+          "डेमो की राशि काल्पनिक है।"
+        ]
+      ]
+    },
+    {
+      "key": "video-02",
+      "title": "StockPilot Pro v10.0.0 Hindi Fresh Web Installation | PHP, MariaDB, Licence and Admin",
+      "description": "Actual fresh installation of released StockPilot Pro v10.0.0 web application on isolated local PHP and MariaDB demo. Requirements, database, site setup, email, licence, installation complete and real admin login. Production requires a valid purchased licence. ",
+      "keywords": [
+        "StockPilot Pro",
+        "Inventory PHP installation",
+        "MariaDB installation",
+        "GetXTRA"
+      ],
+      "intro_voice": "अपने वेब सर्वर पर इन्वेंटरी और वेयरहाउस मैनेजमेंट सॉफ्टवेयर कैसे इंस्टॉल करें? स्टॉकपायलट प्रो की वास्तविक वेब इंस्टॉलेशन प्रक्रिया देखते हैं।",
+      "outro_voice": "गेट एक्स्ट्रा पर स्टॉकपायलट प्रो का वास्तविक डेमो और खरीदार गाइड देखें।",
+      "chapters": [
+        [
+          "install-requirements",
+          "Hosting requirements",
+          "पी एच पी और जरूरी एक्सटेंशन की जांच करें।"
+        ],
+        [
+          "install-database",
+          "Database connection",
+          "इस डेमो के लिए अलग नया डेटाबेस कॉन्फिगर किया जा रहा है।"
+        ],
+        [
+          "install-site",
+          "Site and owner account",
+          "साइट की जानकारी और डेमो मोड चुनें।"
+        ],
+        [
+          "install-mail",
+          "Optional email",
+          "मेल सर्वर बाद में भी सेट किया जा सकता है।"
+        ],
+        [
+          "install-licence",
+          "Local demo licence",
+          "लाइव साइट के लिए वैध खरीदा हुआ लाइसेंस इस्तेमाल करें।"
+        ],
+        [
+          "install-done",
+          "Installation complete",
+          "इंस्टॉलेशन का वास्तविक पूरा होने वाला पेज देखें।"
+        ],
+        [
+          "install-login",
+          "Admin sign-in",
+          "अपने अधिकृत एडमिन अकाउंट से लॉग इन करें।"
+        ],
+        [
+          "install-first-dashboard",
+          "First dashboard",
+          "अब वास्तविक स्टॉकपायलट प्रो का डैशबोर्ड खुल गया है।"
+        ]
+      ]
+    }
+  ],
+  "pack": {
+    "version": 1,
+    "folder": "inventory-management-system",
+    "items": [
+      {
+        "no": 1,
+        "key": "video",
+        "kind": "video",
+        "feature": "StockPilot Pro v10.0.0 Hindi Features Demo | Inventory & Warehouse Management"
+      },
+      {
+        "no": 2,
+        "key": "short-01",
+        "kind": "short",
+        "feature": "Inventory overview"
+      },
+      {
+        "no": 3,
+        "key": "short-02",
+        "kind": "short",
+        "feature": "Catalog and item records"
+      },
+      {
+        "no": 4,
+        "key": "reel-01",
+        "kind": "reel",
+        "feature": "Inventory overview"
+      },
+      {
+        "no": 5,
+        "key": "reel-02",
+        "kind": "reel",
+        "feature": "Warehouse and locations"
+      },
+      {
+        "no": 6,
+        "key": "reel-03",
+        "kind": "reel",
+        "feature": "Catalog and item records"
+      },
+      {
+        "no": 7,
+        "key": "reel-04",
+        "kind": "reel",
+        "feature": "Item attributes and classification"
+      },
+      {
+        "no": 8,
+        "key": "reel-05",
+        "kind": "reel",
+        "feature": "Purchasing workspace"
+      },
+      {
+        "no": 9,
+        "key": "reel-06",
+        "kind": "reel",
+        "feature": "Inbound and quality checks"
+      },
+      {
+        "no": 10,
+        "key": "reel-07",
+        "kind": "reel",
+        "feature": "Sales and quotations"
+      },
+      {
+        "no": 11,
+        "key": "reel-08",
+        "kind": "reel",
+        "feature": "Dispatch and carrier workspace"
+      },
+      {
+        "no": 12,
+        "key": "post-01",
+        "kind": "post",
+        "feature": "Inventory overview field guide"
+      },
+      {
+        "no": 13,
+        "key": "post-02",
+        "kind": "post",
+        "feature": "Warehouse and locations field guide"
+      },
+      {
+        "no": 14,
+        "key": "post-03",
+        "kind": "post",
+        "feature": "Catalog and item records field guide"
+      },
+      {
+        "no": 15,
+        "key": "post-04",
+        "kind": "post",
+        "feature": "Item attributes and classification field guide"
+      },
+      {
+        "no": 16,
+        "key": "post-05",
+        "kind": "post",
+        "feature": "Purchasing workspace field guide"
+      },
+      {
+        "no": 17,
+        "key": "post-06",
+        "kind": "post",
+        "feature": "Inbound and quality checks field guide"
+      },
+      {
+        "no": 18,
+        "key": "post-07",
+        "kind": "post",
+        "feature": "Sales and quotations field guide"
+      },
+      {
+        "no": 19,
+        "key": "post-08",
+        "kind": "post",
+        "feature": "Dispatch and carrier workspace field guide"
+      },
+      {
+        "no": 20,
+        "key": "video-02",
+        "kind": "video",
+        "feature": "StockPilot Pro v10.0.0 Hindi Fresh Web Installation | PHP, MariaDB, Licence and Admin"
+      },
+      {
+        "no": 21,
+        "key": "reel-09",
+        "kind": "reel",
+        "feature": "Transfers and stock adjustments"
+      },
+      {
+        "no": 22,
+        "key": "reel-10",
+        "kind": "reel",
+        "feature": "Batches and warranty"
+      },
+      {
+        "no": 23,
+        "key": "reel-11",
+        "kind": "reel",
+        "feature": "Assembly and job work"
+      },
+      {
+        "no": 24,
+        "key": "reel-12",
+        "kind": "reel",
+        "feature": "Payments and accounting"
+      },
+      {
+        "no": 25,
+        "key": "reel-13",
+        "kind": "reel",
+        "feature": "Parties and pricing"
+      },
+      {
+        "no": 26,
+        "key": "reel-14",
+        "kind": "reel",
+        "feature": "Inventory and stock analysis"
+      },
+      {
+        "no": 27,
+        "key": "reel-15",
+        "kind": "reel",
+        "feature": "Smart inventory and setup"
+      },
+      {
+        "no": 28,
+        "key": "reel-16",
+        "kind": "reel",
+        "feature": "Administration and controls"
+      },
+      {
+        "no": 29,
+        "key": "post-09",
+        "kind": "post",
+        "feature": "Transfers and stock adjustments field guide"
+      },
+      {
+        "no": 30,
+        "key": "post-10",
+        "kind": "post",
+        "feature": "Batches and warranty field guide"
+      },
+      {
+        "no": 31,
+        "key": "post-11",
+        "kind": "post",
+        "feature": "Assembly and job work field guide"
+      },
+      {
+        "no": 32,
+        "key": "post-12",
+        "kind": "post",
+        "feature": "Payments and accounting field guide"
+      },
+      {
+        "no": 33,
+        "key": "post-13",
+        "kind": "post",
+        "feature": "Parties and pricing field guide"
+      },
+      {
+        "no": 34,
+        "key": "post-14",
+        "kind": "post",
+        "feature": "Inventory and stock analysis field guide"
+      },
+      {
+        "no": 35,
+        "key": "post-15",
+        "kind": "post",
+        "feature": "Smart inventory and setup field guide"
+      },
+      {
+        "no": 36,
+        "key": "post-16",
+        "kind": "post",
+        "feature": "Administration and controls field guide"
+      },
+      {
+        "no": 37,
+        "key": "story-01",
+        "kind": "story",
+        "feature": "Purchasing workspace"
+      },
+      {
+        "no": 38,
+        "key": "story-02",
+        "kind": "story",
+        "feature": "Batches and warranty"
+      }
+    ]
+  }
+}

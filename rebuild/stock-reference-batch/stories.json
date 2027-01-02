@@ -1,0 +1,704 @@
+[
+  {
+    "key": "reel-01",
+    "hook": [
+      "Order aa gaya…",
+      "Stock hai ya nahi?",
+      "ऑर्डर आ गया। स्टॉक है या नहीं? कब तक अंदाजा लगाओगे?",
+      "Order aa gaya. Stock hai ya nahi? Kab tak andaaza lagaoge?"
+    ],
+    "gap": [
+      "Stock unclear",
+      "Lost time.",
+      "बिखरे स्टॉक रिकॉर्ड समय लेते हैं।",
+      "Bikhre stock records waqt lete hain."
+    ],
+    "solution": [
+      "Inventory dashboard",
+      "Stock check.",
+      "स्टॉकपायलट प्रो में डैशबोर्ड और स्टॉक चेक देखो।",
+      "StockPilot Pro mein dashboard aur stock check dekho."
+    ],
+    "detail": [
+      "Stock valuation",
+      "Review inventory.",
+      "स्टॉक और वैल्यूएशन रिकॉर्ड देखो।",
+      "Stock aur valuation records dekho."
+    ],
+    "icons": [
+      "box",
+      "warehouse",
+      "check"
+    ],
+    "cards": [
+      "Inventory dashboard",
+      "Stock workspace",
+      "Stock check"
+    ],
+    "feature": "Inventory overview",
+    "variant": "cards"
+  },
+  {
+    "key": "reel-02",
+    "hook": [
+      "Do warehouses?",
+      "Stock kahan rakha?",
+      "दो गोदाम हैं। माल कहां रखा है?",
+      "Do godaam hain. Maal kahan rakha hai?"
+    ],
+    "gap": [
+      "Warehouse records",
+      "Need a view.",
+      "अलग गोदाम रिकॉर्ड समय लेते हैं।",
+      "Alag godaam records waqt lete hain."
+    ],
+    "solution": [
+      "Warehouse setup",
+      "Location records.",
+      "स्टॉकपायलट प्रो में वेयरहाउस और लोकेशन देखो।",
+      "StockPilot Pro mein warehouse aur location dekho."
+    ],
+    "detail": [
+      "Dock appointments",
+      "Review the setup.",
+      "डॉक अपॉइंटमेंट का रिकॉर्ड देखो।",
+      "Dock appointment records dekho."
+    ],
+    "icons": [
+      "warehouse",
+      "box",
+      "calendar"
+    ],
+    "cards": [
+      "Warehouses",
+      "Locations",
+      "Dock appointments"
+    ],
+    "feature": "Warehouse and locations",
+    "variant": "timeline"
+  },
+  {
+    "key": "reel-03",
+    "hook": [
+      "New item aaya?",
+      "Master kahan hai?",
+      "नया प्रोडक्ट आया। आइटम रिकॉर्ड कहां है?",
+      "Naya product aaya. Item record kahan hai?"
+    ],
+    "gap": [
+      "Item records",
+      "Need organisation.",
+      "बिखरी आइटम लिस्ट समय लेती है।",
+      "Bikhri item list waqt leti hai."
+    ],
+    "solution": [
+      "Item master",
+      "Category and units.",
+      "स्टॉकपायलट प्रो में आइटम, कैटेगरी और यूनिट देखो।",
+      "StockPilot Pro mein item, category aur unit dekho."
+    ],
+    "detail": [
+      "New item form",
+      "Inspect fields.",
+      "नया आइटम फॉर्म देखो।",
+      "New item form dekho."
+    ],
+    "icons": [
+      "box",
+      "file",
+      "inbox"
+    ],
+    "cards": [
+      "Item list",
+      "Categories",
+      "Units"
+    ],
+    "feature": "Catalog and item records",
+    "variant": "form"
+  },
+  {
+    "key": "reel-04",
+    "hook": [
+      "Same item?",
+      "Attributes kahan hain?",
+      "एक जैसा आइटम दिखा। एट्रिब्यूट कहां हैं?",
+      "Ek jaisa item dikha. Attributes kahan hain?"
+    ],
+    "gap": [
+      "Catalog detail",
+      "Review first.",
+      "आइटम की जानकारी जांचना जरूरी है।",
+      "Item ki jaankari check karo."
+    ],
+    "solution": [
+      "Catalog setup",
+      "Item attributes.",
+      "स्टॉकपायलट प्रो में एट्रिब्यूट और कैटेगरी देखो।",
+      "StockPilot Pro mein attributes aur categories dekho."
+    ],
+    "detail": [
+      "Attribute form",
+      "Review setting.",
+      "एट्रिब्यूट फॉर्म और सेटिंग देखो।",
+      "Attribute form aur setting dekho."
+    ],
+    "icons": [
+      "box",
+      "file",
+      "check"
+    ],
+    "cards": [
+      "Attributes",
+      "Attribute form",
+      "Categories"
+    ],
+    "feature": "Item attributes and classification",
+    "variant": "checklist"
+  },
+  {
+    "key": "reel-05",
+    "hook": [
+      "Purchase due?",
+      "Order record kahan?",
+      "खरीद करनी है। पर्चेज ऑर्डर कहां है?",
+      "Kharid karni hai. Purchase order kahan hai?"
+    ],
+    "gap": [
+      "Buying desk",
+      "Review the record.",
+      "अलग खरीद रिकॉर्ड समय लेते हैं।",
+      "Alag purchase records waqt lete hain."
+    ],
+    "solution": [
+      "Purchasing workspace",
+      "Requisitions and RFQs.",
+      "स्टॉकपायलट प्रो में पर्चेज ऑर्डर और आर एफ क्यू देखो।",
+      "StockPilot Pro mein purchase order aur RFQ dekho."
+    ],
+    "detail": [
+      "Purchase order",
+      "Inspect the form.",
+      "पर्चेज ऑर्डर फॉर्म की समीक्षा करो।",
+      "Purchase order form review karo."
+    ],
+    "icons": [
+      "receipt",
+      "file",
+      "box"
+    ],
+    "cards": [
+      "Requisitions",
+      "RFQs",
+      "Purchase orders"
+    ],
+    "feature": "Purchasing workspace",
+    "variant": "form"
+  },
+  {
+    "key": "reel-06",
+    "hook": [
+      "Truck aa gaya?",
+      "Receiving record kahan?",
+      "ट्रक आ गया। इनवर्ड रिकॉर्ड कहां है?",
+      "Truck aa gaya. Inward record kahan hai?"
+    ],
+    "gap": [
+      "Receiving desk",
+      "Need a record.",
+      "माल की एंट्री समीक्षा जरूरी है।",
+      "Maal ki entry review zaroori hai."
+    ],
+    "solution": [
+      "Receiving board",
+      "GRN and quality.",
+      "स्टॉकपायलट प्रो में इनबाउंड और जी आर एन देखो।",
+      "StockPilot Pro mein inbound aur GRN dekho."
+    ],
+    "detail": [
+      "Quality plans",
+      "Review putaway.",
+      "क्वालिटी प्लान और पुटअवे नियम देखो।",
+      "QC plans aur putaway rules dekho."
+    ],
+    "icons": [
+      "truck",
+      "box",
+      "check"
+    ],
+    "cards": [
+      "Inbound",
+      "GRN records",
+      "QC plans"
+    ],
+    "feature": "Inbound and quality checks",
+    "variant": "timeline"
+  },
+  {
+    "key": "reel-07",
+    "hook": [
+      "Customer quote?",
+      "Sales order kahan?",
+      "कस्टमर को कोटेशन चाहिए। सेल्स ऑर्डर कहां है?",
+      "Customer ko quotation chahiye. Order kahan hai?"
+    ],
+    "gap": [
+      "Sales documents",
+      "Review before sending.",
+      "बिखरे सेल्स दस्तावेज समय लेते हैं।",
+      "Bikhre sales documents waqt lete hain."
+    ],
+    "solution": [
+      "Sales workspace",
+      "Quotations and orders.",
+      "स्टॉकपायलट प्रो में कोटेशन और सेल्स ऑर्डर देखो।",
+      "StockPilot Pro mein quotation aur order dekho."
+    ],
+    "detail": [
+      "Sales invoices",
+      "Review challans.",
+      "चालान और सेल्स इनवॉइस देखो।",
+      "Challan aur sales invoice dekho."
+    ],
+    "icons": [
+      "file",
+      "receipt",
+      "box"
+    ],
+    "cards": [
+      "Quotations",
+      "Sales orders",
+      "Sales invoices"
+    ],
+    "feature": "Sales and quotations",
+    "variant": "cards"
+  },
+  {
+    "key": "reel-08",
+    "hook": [
+      "Dispatch ready?",
+      "Carrier kahan hai?",
+      "डिस्पैच तैयार है। कैरियर रिकॉर्ड कहां है?",
+      "Dispatch ready hai. Carrier record kahan hai?"
+    ],
+    "gap": [
+      "Outbound operations",
+      "Need a view.",
+      "डिस्पैच रिकॉर्ड समीक्षा जरूरी है।",
+      "Dispatch records ka review zaroori hai."
+    ],
+    "solution": [
+      "Dispatch board",
+      "Carrier records.",
+      "स्टॉकपायलट प्रो में आउटबाउंड और कैरियर देखो।",
+      "StockPilot Pro mein outbound aur carriers dekho."
+    ],
+    "detail": [
+      "Reservations",
+      "Review dispatch rules.",
+      "रिजर्वेशन और नियम देखो।",
+      "Reservations aur rules dekho."
+    ],
+    "icons": [
+      "truck",
+      "warehouse",
+      "check"
+    ],
+    "cards": [
+      "Outbound",
+      "Carriers",
+      "Reservations"
+    ],
+    "feature": "Dispatch and carrier workspace",
+    "variant": "timeline"
+  },
+  {
+    "key": "reel-09",
+    "hook": [
+      "Stock transfer hua?",
+      "Record kahan hai?",
+      "स्टॉक ट्रांसफर हुआ। उसका रिकॉर्ड कहां है?",
+      "Stock transfer hua. Record kahan hai?"
+    ],
+    "gap": [
+      "Inventory movement",
+      "Review the count.",
+      "अलग स्टॉक रिकॉर्ड समय लेते हैं।",
+      "Alag stock records waqt lete hain."
+    ],
+    "solution": [
+      "Stock movement",
+      "Transfers and counts.",
+      "स्टॉकपायलट प्रो में ट्रांसफर और काउंट देखो।",
+      "StockPilot Pro mein transfers aur counts dekho."
+    ],
+    "detail": [
+      "Adjustments",
+      "Review stock as-on.",
+      "एडजस्टमेंट और स्टॉक रिकॉर्ड देखो।",
+      "Adjustments aur stock records dekho."
+    ],
+    "icons": [
+      "box",
+      "truck",
+      "check"
+    ],
+    "cards": [
+      "Transfers",
+      "Adjustments",
+      "Counts"
+    ],
+    "feature": "Transfers and stock adjustments",
+    "variant": "timeline"
+  },
+  {
+    "key": "reel-10",
+    "hook": [
+      "Return aa gaya?",
+      "Batch kahan hai?",
+      "रिटर्न आया। बैच और वारंटी रिकॉर्ड कहां है?",
+      "Return aaya. Batch aur warranty kahan hai?"
+    ],
+    "gap": [
+      "Return records",
+      "Review before processing.",
+      "रिटर्न रिकॉर्ड जांचना जरूरी है।",
+      "Return records check karo."
+    ],
+    "solution": [
+      "Batch and service",
+      "RMA records.",
+      "स्टॉकपायलट प्रो में बैच और आर एम ए देखो।",
+      "StockPilot Pro mein batches aur RMA dekho."
+    ],
+    "detail": [
+      "Warranty lookup",
+      "Inspect the record.",
+      "वारंटी लुकअप देखो।",
+      "Warranty lookup dekho."
+    ],
+    "icons": [
+      "box",
+      "file",
+      "check"
+    ],
+    "cards": [
+      "Batches",
+      "RMA service",
+      "Warranty"
+    ],
+    "feature": "Batches and warranty",
+    "variant": "checklist"
+  },
+  {
+    "key": "reel-11",
+    "hook": [
+      "Assembly pending?",
+      "BOM kahan hai?",
+      "असेंबली शुरू करनी है। बी ओ एम कहां है?",
+      "Assembly shuru karni hai. BOM kahan hai?"
+    ],
+    "gap": [
+      "Assembly records",
+      "Need a view.",
+      "अलग असेंबली रिकॉर्ड समय लेते हैं।",
+      "Alag assembly records waqt lete hain."
+    ],
+    "solution": [
+      "Assembly workspace",
+      "BOM and job work.",
+      "स्टॉकपायलट प्रो में असेंबली और जॉब वर्क देखो।",
+      "StockPilot Pro mein assembly aur job work dekho."
+    ],
+    "detail": [
+      "Inward job work",
+      "Review records.",
+      "इनवर्ड जॉब वर्क रिकॉर्ड देखो।",
+      "Inward job work records dekho."
+    ],
+    "icons": [
+      "box",
+      "inbox",
+      "file"
+    ],
+    "cards": [
+      "BOM records",
+      "Assembly",
+      "Job work"
+    ],
+    "feature": "Assembly and job work",
+    "variant": "cards"
+  },
+  {
+    "key": "reel-12",
+    "hook": [
+      "Payment aaya?",
+      "Entry kahan hai?",
+      "पेमेंट आया। एंट्री कहां देखोगे?",
+      "Payment aaya. Entry kahan dekhoge?"
+    ],
+    "gap": [
+      "Payment records",
+      "Need review.",
+      "पैसे का रिकॉर्ड जांचना जरूरी है।",
+      "Payment record check karo."
+    ],
+    "solution": [
+      "Payments workspace",
+      "Day book records.",
+      "स्टॉकपायलट प्रो में पेमेंट और डे बुक देखो।",
+      "StockPilot Pro mein payments aur day book dekho."
+    ],
+    "detail": [
+      "Bank review",
+      "Review cheques.",
+      "बैंक रिव्यू और चेक रिकॉर्ड देखो।",
+      "Bank review aur cheques dekho."
+    ],
+    "icons": [
+      "receipt",
+      "file",
+      "check"
+    ],
+    "cards": [
+      "Payments",
+      "Day book",
+      "Bank review"
+    ],
+    "feature": "Payments and accounting",
+    "variant": "cards"
+  },
+  {
+    "key": "reel-13",
+    "hook": [
+      "Price poocha?",
+      "List kahan hai?",
+      "प्राइस पूछा। सही लिस्ट कहां है?",
+      "Price poocha. Sahi list kahan hai?"
+    ],
+    "gap": [
+      "Pricing records",
+      "Review first.",
+      "अलग मूल्य लिस्ट समय लेती है।",
+      "Alag price list waqt leti hai."
+    ],
+    "solution": [
+      "Pricing workspace",
+      "Price-list records.",
+      "स्टॉकपायलट प्रो में पार्टी और प्राइस लिस्ट देखो।",
+      "StockPilot Pro mein parties aur price lists dekho."
+    ],
+    "detail": [
+      "Price check",
+      "Inspect the record.",
+      "प्राइस चेक का रिकॉर्ड देखो।",
+      "Price check record dekho."
+    ],
+    "icons": [
+      "receipt",
+      "file",
+      "person"
+    ],
+    "cards": [
+      "Parties",
+      "Price lists",
+      "Price check"
+    ],
+    "feature": "Parties and pricing",
+    "variant": "form"
+  },
+  {
+    "key": "reel-14",
+    "hook": [
+      "Inventory value?",
+      "Report kahan hai?",
+      "इन्वेंटरी की वैल्यू क्या है? रिकॉर्ड कहां है?",
+      "Inventory ki value kya hai? Record kahan hai?"
+    ],
+    "gap": [
+      "Valuation records",
+      "Review data.",
+      "स्टॉक वैल्यूएशन की समीक्षा जरूरी है।",
+      "Stock valuation ka review karo."
+    ],
+    "solution": [
+      "Stock analysis",
+      "Valuation and ageing.",
+      "स्टॉकपायलट प्रो में वैल्यूएशन और एजिंग देखो।",
+      "StockPilot Pro mein valuation aur ageing dekho."
+    ],
+    "detail": [
+      "Value bridge",
+      "Review forecasts.",
+      "वैल्यू ब्रिज और फोरकास्ट देखो।",
+      "Value bridge aur forecast dekho."
+    ],
+    "icons": [
+      "box",
+      "receipt",
+      "calendar"
+    ],
+    "cards": [
+      "Valuation",
+      "Value bridge",
+      "Ageing"
+    ],
+    "feature": "Inventory and stock analysis",
+    "variant": "cards"
+  },
+  {
+    "key": "reel-15",
+    "hook": [
+      "Inventory setup?",
+      "Smart view kahan hai?",
+      "इन्वेंटरी सेटअप करना है। स्मार्ट व्यू कहां है?",
+      "Inventory setup karna hai. Smart view kahan hai?"
+    ],
+    "gap": [
+      "Setup options",
+      "Review before use.",
+      "सेटअप रिकॉर्ड जांचना जरूरी है।",
+      "Setup record check karo."
+    ],
+    "solution": [
+      "Smart inventory",
+      "Setup checklist.",
+      "स्टॉकपायलट प्रो में स्मार्ट इन्वेंटरी और चेकलिस्ट देखो।",
+      "StockPilot Pro mein smart inventory aur checklist dekho."
+    ],
+    "detail": [
+      "Starter packs",
+      "Review settings.",
+      "स्टार्टर पैक और सेटिंग देखो।",
+      "Starter packs aur settings dekho."
+    ],
+    "icons": [
+      "bolt",
+      "check",
+      "box"
+    ],
+    "cards": [
+      "Smart inventory",
+      "Setup",
+      "Starter packs"
+    ],
+    "feature": "Smart inventory and setup",
+    "variant": "checklist"
+  },
+  {
+    "key": "reel-16",
+    "hook": [
+      "Warehouse approval?",
+      "Rule kahan hai?",
+      "वेयरहाउस अप्रूवल चाहिए। नियम कहां है?",
+      "Warehouse approval chahiye. Rule kahan hai?"
+    ],
+    "gap": [
+      "Control records",
+      "Need review.",
+      "कंट्रोल नियम जांचना जरूरी है।",
+      "Control rules check karo."
+    ],
+    "solution": [
+      "Admin controls",
+      "Approval rules.",
+      "स्टॉकपायलट प्रो में अप्रूवल और स्टाफ वर्कलोड देखो।",
+      "StockPilot Pro mein approvals aur staff workload dekho."
+    ],
+    "detail": [
+      "Audit workspace",
+      "Review actual records.",
+      "ऑडिट और डिस्काउंट लिमिट देखो।",
+      "Audit aur discount limits dekho."
+    ],
+    "icons": [
+      "check",
+      "person",
+      "file"
+    ],
+    "cards": [
+      "Approval rules",
+      "Staff workload",
+      "Audit"
+    ],
+    "feature": "Administration and controls",
+    "variant": "checklist"
+  },
+  {
+    "key": "short-01",
+    "hook": [
+      "Order ka time…",
+      "Stock kahan hai?",
+      "ऑर्डर आया। स्टॉक है या नहीं? कब तक?",
+      "Order aaya. Stock hai ya nahi? Kab tak?"
+    ],
+    "gap": [
+      "Stock unclear",
+      "Lost time.",
+      "बिखरे स्टॉक रिकॉर्ड समय लेते हैं।",
+      "Bikhre stock records waqt lete hain."
+    ],
+    "solution": [
+      "Inventory dashboard",
+      "Review stock check.",
+      "स्टॉकपायलट प्रो में डैशबोर्ड और स्टॉक चेक देखो।",
+      "StockPilot Pro mein dashboard aur stock check dekho."
+    ],
+    "detail": [
+      "Stock valuation",
+      "Review records.",
+      "स्टॉक वैल्यूएशन का रिकॉर्ड देखो।",
+      "Stock valuation record dekho."
+    ],
+    "icons": [
+      "box",
+      "warehouse",
+      "check"
+    ],
+    "cards": [
+      "Dashboard",
+      "Stock workspace",
+      "Stock check"
+    ],
+    "feature": "Inventory overview",
+    "variant": "timeline"
+  },
+  {
+    "key": "short-02",
+    "hook": [
+      "Item missing?",
+      "Master kahan hai?",
+      "आइटम ढूंढ रहे हो? मास्टर रिकॉर्ड कहां है?",
+      "Item dhoondh rahe ho? Master kahan hai?"
+    ],
+    "gap": [
+      "Catalog records",
+      "Lost time.",
+      "बिखरी आइटम लिस्ट समय लेती है।",
+      "Bikhri item list waqt leti hai."
+    ],
+    "solution": [
+      "Item master",
+      "Category and units.",
+      "स्टॉकपायलट प्रो में आइटम और कैटेगरी देखो।",
+      "StockPilot Pro mein item aur category dekho."
+    ],
+    "detail": [
+      "Item form",
+      "Inspect units.",
+      "आइटम फॉर्म और यूनिट देखो।",
+      "Item form aur unit dekho."
+    ],
+    "icons": [
+      "box",
+      "file",
+      "check"
+    ],
+    "cards": [
+      "Item list",
+      "Categories",
+      "Units"
+    ],
+    "feature": "Catalog and item records",
+    "variant": "form"
+  }
+]
