@@ -276,7 +276,7 @@ def concat_video(paths,out):
 def textwrite(p,s):p.write_text(s.strip()+'\n',encoding='utf-8')
 def captions(item,kind,folder):
     k=item['key'];kw=', '.join(item['keywords']);tags='#HospitalCarePro #HospitalManagement #HealthcareSoftware #GetXTRA'
-    core=f"{item['hook']}\n\n"+'\n'.join('• '+p for p in item['points'] if p)+f"\n\nComment GETXTRA and explore the demo. Link in bio.\n{DISC}\n{tags}"
+    core=f"{item['hook']}\n\nHospital Care Pro — By GetXTRA\n\n"+'\n'.join('• '+p for p in item['points'] if p)+f"\n\nComment GETXTRA and explore the demo. Link in bio.\n{DISC}\n{tags}"
     if kind=='short':
         textwrite(folder/f'{k}.txt',f"TITLE: {item['hook']} | Hospital Care Pro #Shorts\nDESCRIPTION:\n{core}\n\nKeywords: {kw}")
         (folder/f'{k}-seo.json').write_text(json.dumps({'title':item['hook']+' | Hospital Care Pro #Shorts','description':core,'tags':item['keywords'],'keywords':item['keywords'],'caption':core,'ai_disclosure':True},ensure_ascii=False,indent=2))
