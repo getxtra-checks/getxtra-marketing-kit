@@ -1,0 +1,17 @@
+{
+  "file": "ChatBox-Pro-Reference-Style-Reel.mp4",
+  "duration_seconds": 44.966667,
+  "resolution": "1080x1920 native",
+  "fps": 30,
+  "bytes": 5129356,
+  "sha256": "725fab0014bfb7976cceec53e17b58abba55335cac41aed4870c1206e710bee1",
+  "audio_correlation": 0.9994121978439268,
+  "narrator": "Microsoft hi-IN-MadhurNeural",
+  "timing_alignment": 1.0,
+  "scene_count": 8,
+  "nonidentical_sampled_motion_frames": 432,
+  "motion_samples": 539,
+  "source_footage_used": false,
+  "source_music_used": false,
+  "preview_only": true
+}
