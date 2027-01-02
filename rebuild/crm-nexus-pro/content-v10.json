@@ -1,0 +1,1808 @@
+{
+  "brand": "CRM Nexus Pro",
+  "by": "GetXTRA",
+  "version": "10.1.2",
+  "folder": "crm-software-pro",
+  "palette": {
+    "dark": "#060B1A",
+    "surface": "#0E1730",
+    "mint": "#A5B4FC",
+    "accent": "#4F46E5",
+    "white": "#EEF2FB"
+  },
+  "voice": "hi-IN-MadhurNeural",
+  "source": {
+    "version": "10.1.2",
+    "archive_sha256": "5015adf084bbce439d2e3e19eadc5aa481c770ff60072b0a2a317440d4506050",
+    "source_run": "Newfresh0001/0001 53286067208",
+    "local_runtime": "PHP 8.4.29 / MariaDB 11.8.9",
+    "synthetic_demo": true
+  },
+  "disclosure": {
+    "visible": "AI-ASSISTED / REAL PRODUCT UI",
+    "caption": "AI-generated narration; original conceptual motion graphics and actual software UI with fictional CRM demo records only where shown. No sales outcome guarantee."
+  },
+  "reels": [
+    {
+      "key": "reel-01",
+      "style": "cinematic-urgency",
+      "hook": "New lead. Where is the follow-up?",
+      "feature": "Sales pipeline overview",
+      "shots": [
+        "crm-dashboard",
+        "crm-my-day",
+        "crm-leads",
+        "crm-deals-board"
+      ],
+      "points": [
+        "Open CRM dashboard",
+        "Review today's workspace",
+        "Inspect lead records",
+        "See deal board"
+      ],
+      "voice": [
+        "लीड आया, लेकिन अगला फॉलो अप कहां है?",
+        "सी आर एम नेक्सस प्रो में डैशबोर्ड, लीड रिकॉर्ड और डील बोर्ड का वास्तविक डेमो देखिए।",
+        "खरीदने से पहले अपनी सेल्स टीम की जरूरत के अनुसार डेमो देखें।"
+      ],
+      "keywords": [
+        "Sales pipeline overview",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-02",
+      "style": "technical-blueprint",
+      "hook": "Every lead deserves a next step.",
+      "feature": "Lead management",
+      "shots": [
+        "crm-leads",
+        "crm-leads-new",
+        "crm-leads-board",
+        "crm-leads-queue"
+      ],
+      "points": [
+        "Review leads",
+        "Inspect lead form",
+        "See lead board",
+        "View lead queue"
+      ],
+      "voice": [
+        "हर लीड का अगला स्टेप कहां दिखाई देता है?",
+        "लीड रजिस्टर, नया लीड फॉर्म, बोर्ड और क्यू के वास्तविक पेज देखिए।",
+        "अपने बिजनेस के लिए उपलब्ध विकल्पों की जांच करें।"
+      ],
+      "keywords": [
+        "Lead management",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-03",
+      "style": "day-in-the-life",
+      "hook": "Contacts scattered across lists?",
+      "feature": "Contacts and accounts",
+      "shots": [
+        "crm-contacts",
+        "crm-contacts-new",
+        "crm-accounts",
+        "crm-accounts-new"
+      ],
+      "points": [
+        "Explore contact list",
+        "Inspect new contact form",
+        "Review account records",
+        "Inspect account form"
+      ],
+      "voice": [
+        "कॉन्टैक्ट और अकाउंट के रिकॉर्ड अलग अलग पड़े हैं?",
+        "कॉन्टैक्ट और अकाउंट मैनेजमेंट के वास्तविक पेज देखिए।",
+        "यह सॉफ्टवेयर का डेमो है, रिकॉर्ड केवल काल्पनिक हैं।"
+      ],
+      "keywords": [
+        "Contacts and accounts",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-04",
+      "style": "myth-reveal",
+      "hook": "A deal needs a clear stage.",
+      "feature": "Deals and pipeline",
+      "shots": [
+        "crm-deals",
+        "crm-deals-board",
+        "crm-deals-new",
+        "crm-org-pipelines"
+      ],
+      "points": [
+        "Review deals",
+        "Open pipeline board",
+        "Inspect deal form",
+        "View pipeline settings"
+      ],
+      "voice": [
+        "डील अभी किस स्टेज पर है?",
+        "डील रजिस्टर, पाइपलाइन बोर्ड और सेटिंग के वास्तविक पेज देखिए।",
+        "आप अपने वर्कफ्लो के अनुसार सेटअप की जांच कर सकते हैं।"
+      ],
+      "keywords": [
+        "Deals and pipeline",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-05",
+      "style": "modular-mosaic",
+      "hook": "Too many follow-ups? See today's list.",
+      "feature": "Activities and calendar",
+      "shots": [
+        "crm-my-day",
+        "crm-activities",
+        "crm-activities-calendar",
+        "crm-activities-follow-ups"
+      ],
+      "points": [
+        "Review My Day",
+        "Inspect activities",
+        "View calendar",
+        "Review follow-ups"
+      ],
+      "voice": [
+        "फॉलो अप और एक्टिविटी का रिकॉर्ड कहां देखें?",
+        "माय डे, एक्टिविटी, कैलेंडर और फॉलो अप के वास्तविक डेमो पेज देखिए।",
+        "अपनी टीम की रोज की प्रक्रिया के अनुसार डेमो जांचें।"
+      ],
+      "keywords": [
+        "Activities and calendar",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-06",
+      "style": "brand-reveal",
+      "hook": "How will leads reach your team?",
+      "feature": "Intake and assignment",
+      "shots": [
+        "crm-intake",
+        "crm-intake-pages",
+        "crm-intake-sources-new",
+        "crm-assign"
+      ],
+      "points": [
+        "Review intake workspace",
+        "Inspect lead capture pages",
+        "See source setup",
+        "Review assignment"
+      ],
+      "voice": [
+        "लीड आपकी टीम तक कैसे पहुंचेगी?",
+        "इनटेक, कैप्चर पेज, सोर्स और असाइनमेंट के वास्तविक विकल्पों का डेमो देखिए।",
+        "कनेक्शन और नियम अपनी जरूरत के अनुसार कॉन्फिगर करें।"
+      ],
+      "keywords": [
+        "Intake and assignment",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-07",
+      "style": "analytics-lens",
+      "hook": "Sales team growing? Review its structure.",
+      "feature": "Organisation and teams",
+      "shots": [
+        "crm-org",
+        "crm-org-companies",
+        "crm-org-teams",
+        "crm-org-branches"
+      ],
+      "points": [
+        "Review organisation",
+        "See company records",
+        "Inspect team records",
+        "Review branches"
+      ],
+      "voice": [
+        "सेल्स टीम बढ़ रही है तो संगठन का रिकॉर्ड कहां देखें?",
+        "कंपनी, टीम और ब्रांच के वास्तविक पेज देखिए।",
+        "अधिकार और रोल अपनी कंपनी के अनुसार जांचें।"
+      ],
+      "keywords": [
+        "Organisation and teams",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-08",
+      "style": "people-first",
+      "hook": "Quote ready? Review the sales desk.",
+      "feature": "Products and quotations",
+      "shots": [
+        "crm-products",
+        "crm-price-books",
+        "crm-quotations",
+        "crm-sales-orders"
+      ],
+      "points": [
+        "Review products",
+        "Inspect price books",
+        "View quotations",
+        "See sales orders"
+      ],
+      "voice": [
+        "प्रोडक्ट और कोटेशन का रिकॉर्ड कहां दिखता है?",
+        "प्रोडक्ट, प्राइस बुक, कोटेशन और सेल्स ऑर्डर के वास्तविक डेमो पेज देखिए।",
+        "अपनी कंपनी की मूल्य सूची और टैक्स कॉन्फिगरेशन अलग से जांचें।"
+      ],
+      "keywords": [
+        "Products and quotations",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-09",
+      "style": "before-after",
+      "hook": "Invoice pending? See your records.",
+      "feature": "Invoice and collections",
+      "shots": [
+        "crm-invoices",
+        "crm-receivables",
+        "crm-payments",
+        "crm-collections"
+      ],
+      "points": [
+        "Review invoices",
+        "Inspect receivables",
+        "View payments",
+        "See collection records"
+      ],
+      "voice": [
+        "इनवॉइस और बकाया राशि कहां दिखाई देती है?",
+        "इनवॉइस, रिसीवेबल और पेमेंट के वास्तविक पेज देखिए।",
+        "डेमो की राशि काल्पनिक है, अपने अकाउंट रिकॉर्ड की जांच करें।"
+      ],
+      "keywords": [
+        "Invoice and collections",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-10",
+      "style": "developer-inspect",
+      "hook": "Stop guessing. Review your sales reports.",
+      "feature": "Targets and reports",
+      "shots": [
+        "crm-targets",
+        "crm-forecasts",
+        "crm-reports",
+        "crm-insights"
+      ],
+      "points": [
+        "Review targets",
+        "Inspect forecasts",
+        "Open reporting workspace",
+        "Explore insights"
+      ],
+      "voice": [
+        "सेल्स का टारगेट और रिपोर्ट कहां देखें?",
+        "टारगेट, फोरकास्ट, रिपोर्ट और इनसाइट के वास्तविक पेज का डेमो देखिए।",
+        "ये काल्पनिक उदाहरण हैं, बिक्री की गारंटी नहीं।"
+      ],
+      "keywords": [
+        "Targets and reports",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-11",
+      "style": "checklist-motion",
+      "hook": "Outside the office? See field records.",
+      "feature": "Field sales workspace",
+      "shots": [
+        "crm-field",
+        "crm-field-visits",
+        "crm-field-orders",
+        "crm-field-receipts"
+      ],
+      "points": [
+        "Open field sales",
+        "Review visit records",
+        "See order workspace",
+        "Inspect receipts"
+      ],
+      "voice": [
+        "फील्ड सेल्स की विजिट और ऑर्डर कहां दिखाई देते हैं?",
+        "फील्ड सेल्स, विजिट, ऑर्डर और रसीद के वास्तविक पेज देखिए।",
+        "अपनी टीम के लिए उपलब्ध सेटअप का डेमो जांचें।"
+      ],
+      "keywords": [
+        "Field sales workspace",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-12",
+      "style": "buyer-question",
+      "hook": "Customer ticket? Find its workspace.",
+      "feature": "Ticket management",
+      "shots": [
+        "crm-tickets",
+        "crm-tickets-new",
+        "crm-tickets-categories",
+        "crm-tickets-report"
+      ],
+      "points": [
+        "Review support tickets",
+        "Inspect ticket form",
+        "See category setup",
+        "Review reports"
+      ],
+      "voice": [
+        "कस्टमर टिकट और सपोर्ट रिकॉर्ड कहां देखें?",
+        "टिकट, टिकट फॉर्म, कैटेगरी और रिपोर्ट के वास्तविक डेमो पेज देखिए।",
+        "यह सॉफ्टवेयर के सपोर्ट विकल्पों का प्रदर्शन है।"
+      ],
+      "keywords": [
+        "Ticket management",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-13",
+      "style": "screen-tour",
+      "hook": "Review a repeatable workflow.",
+      "feature": "Workflow and sequences",
+      "shots": [
+        "crm-workflows",
+        "crm-workflows-new",
+        "crm-sequences",
+        "crm-sequences-new"
+      ],
+      "points": [
+        "Review workflows",
+        "Inspect workflow setup",
+        "See sequences",
+        "Inspect sequence form"
+      ],
+      "voice": [
+        "रोज के सेल्स वर्कफ्लो के विकल्प कहां मिलते हैं?",
+        "वर्कफ्लो और सीक्वेंस के वास्तविक पेज और फॉर्म देखिए।",
+        "लाइव ऑटोमेशन शुरू करने से पहले नियम और अनुमति जांचें।"
+      ],
+      "keywords": [
+        "Workflow and sequences",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-14",
+      "style": "precision-zoom",
+      "hook": "Assign leads with clear records.",
+      "feature": "Lead assignment and scoring",
+      "shots": [
+        "crm-assign",
+        "crm-assign-fairness",
+        "crm-assign-scoring",
+        "crm-leads-queue"
+      ],
+      "points": [
+        "Review assignment workspace",
+        "View fairness records",
+        "Inspect scoring settings",
+        "Review lead queue"
+      ],
+      "voice": [
+        "लीड असाइनमेंट और स्कोरिंग का रिकॉर्ड कहां देखें?",
+        "असाइनमेंट, फेयरनेस, स्कोरिंग और लीड क्यू के वास्तविक पेज देखिए।",
+        "लाइव नियम अपनी टीम की जरूरत के अनुसार जांचें।"
+      ],
+      "keywords": [
+        "Lead assignment and scoring",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-15",
+      "style": "decision-matrix",
+      "hook": "Contract records need a workspace.",
+      "feature": "Contracts and sales orders",
+      "shots": [
+        "crm-contracts",
+        "crm-contracts-new",
+        "crm-quotations",
+        "crm-sales-orders"
+      ],
+      "points": [
+        "Review contracts",
+        "Inspect contract form",
+        "View quotations",
+        "Review sales orders"
+      ],
+      "voice": [
+        "कॉन्ट्रैक्ट और सेल्स रिकॉर्ड कहां देखें?",
+        "कॉन्ट्रैक्ट, कोटेशन और सेल्स ऑर्डर के वास्तविक पेज देखिए।",
+        "अपनी व्यावसायिक प्रक्रिया के अनुसार विकल्प जांचें।"
+      ],
+      "keywords": [
+        "Contracts and sales orders",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-16",
+      "style": "calm-editorial",
+      "hook": "Review the lead sources.",
+      "feature": "Intake cost and data quality",
+      "shots": [
+        "crm-intake-costs",
+        "crm-intake-problems",
+        "crm-org-dedupe-rules",
+        "crm-org-lead-statuses"
+      ],
+      "points": [
+        "Review intake costs",
+        "Inspect intake problems",
+        "See duplicate rules",
+        "Review lead status setup"
+      ],
+      "voice": [
+        "लीड सोर्स और डेटा की समीक्षा कहां करें?",
+        "इनटेक कॉस्ट, प्रॉब्लम रिकॉर्ड, डुप्लीकेट नियम और लीड स्टेटस के वास्तविक पेज देखिए।",
+        "डेमो के रिकॉर्ड काल्पनिक हैं।"
+      ],
+      "keywords": [
+        "Intake cost and data quality",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "key": "post-01",
+      "style": "editorial",
+      "hook": "Sales pipeline overview field guide",
+      "feature": "Sales pipeline overview field guide",
+      "shots": [
+        "crm-dashboard",
+        "crm-my-day",
+        "crm-leads",
+        "crm-deals-board"
+      ],
+      "points": [
+        "Open CRM dashboard",
+        "Review today's workspace",
+        "Inspect lead records",
+        "See deal board",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Sales pipeline overview",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "crm-dashboard",
+        "crm-dashboard",
+        "crm-my-day",
+        "crm-leads",
+        "crm-deals-board",
+        "crm-deals-board",
+        "crm-deals-board"
+      ],
+      "slide_notes": [
+        "Open CRM dashboard. Actual fictional CRM demo only.",
+        "Review today's workspace. Actual fictional CRM demo only.",
+        "Inspect lead records. Actual fictional CRM demo only.",
+        "See deal board. Actual fictional CRM demo only.",
+        "Review genuine demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-02",
+      "style": "blueprint",
+      "hook": "Lead management field guide",
+      "feature": "Lead management field guide",
+      "shots": [
+        "crm-leads",
+        "crm-leads-new",
+        "crm-leads-board",
+        "crm-leads-queue"
+      ],
+      "points": [
+        "Review leads",
+        "Inspect lead form",
+        "See lead board",
+        "View lead queue",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Lead management",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "crm-leads",
+        "crm-leads",
+        "crm-leads-new",
+        "crm-leads-board",
+        "crm-leads-queue",
+        "crm-leads-queue",
+        "crm-leads-queue"
+      ],
+      "slide_notes": [
+        "Review leads. Actual fictional CRM demo only.",
+        "Inspect lead form. Actual fictional CRM demo only.",
+        "See lead board. Actual fictional CRM demo only.",
+        "View lead queue. Actual fictional CRM demo only.",
+        "Review genuine demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-03",
+      "style": "timeline",
+      "hook": "Contacts and accounts field guide",
+      "feature": "Contacts and accounts field guide",
+      "shots": [
+        "crm-contacts",
+        "crm-contacts-new",
+        "crm-accounts",
+        "crm-accounts-new"
+      ],
+      "points": [
+        "Explore contact list",
+        "Inspect new contact form",
+        "Review account records",
+        "Inspect account form",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Contacts and accounts",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "crm-contacts",
+        "crm-contacts",
+        "crm-contacts-new",
+        "crm-accounts",
+        "crm-accounts-new",
+        "crm-accounts-new",
+        "crm-accounts-new"
+      ],
+      "slide_notes": [
+        "Explore contact list. Actual fictional CRM demo only.",
+        "Inspect new contact form. Actual fictional CRM demo only.",
+        "Review account records. Actual fictional CRM demo only.",
+        "Inspect account form. Actual fictional CRM demo only.",
+        "Review genuine demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-04",
+      "style": "myth",
+      "hook": "Deals and pipeline field guide",
+      "feature": "Deals and pipeline field guide",
+      "shots": [
+        "crm-deals",
+        "crm-deals-board",
+        "crm-deals-new",
+        "crm-org-pipelines"
+      ],
+      "points": [
+        "Review deals",
+        "Open pipeline board",
+        "Inspect deal form",
+        "View pipeline settings",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Deals and pipeline",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "crm-deals",
+        "crm-deals",
+        "crm-deals-board",
+        "crm-deals-new",
+        "crm-org-pipelines",
+        "crm-org-pipelines",
+        "crm-org-pipelines"
+      ],
+      "slide_notes": [
+        "Review deals. Actual fictional CRM demo only.",
+        "Open pipeline board. Actual fictional CRM demo only.",
+        "Inspect deal form. Actual fictional CRM demo only.",
+        "View pipeline settings. Actual fictional CRM demo only.",
+        "Review genuine demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-05",
+      "style": "showcase",
+      "hook": "Activities and calendar field guide",
+      "feature": "Activities and calendar field guide",
+      "shots": [
+        "crm-my-day",
+        "crm-activities",
+        "crm-activities-calendar",
+        "crm-activities-follow-ups"
+      ],
+      "points": [
+        "Review My Day",
+        "Inspect activities",
+        "View calendar",
+        "Review follow-ups",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Activities and calendar",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "crm-my-day",
+        "crm-my-day",
+        "crm-activities",
+        "crm-activities-calendar",
+        "crm-activities-follow-ups",
+        "crm-activities-follow-ups",
+        "crm-activities-follow-ups"
+      ],
+      "slide_notes": [
+        "Review My Day. Actual fictional CRM demo only.",
+        "Inspect activities. Actual fictional CRM demo only.",
+        "View calendar. Actual fictional CRM demo only.",
+        "Review follow-ups. Actual fictional CRM demo only.",
+        "Review genuine demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-06",
+      "style": "brand",
+      "hook": "Intake and assignment field guide",
+      "feature": "Intake and assignment field guide",
+      "shots": [
+        "crm-intake",
+        "crm-intake-pages",
+        "crm-intake-sources-new",
+        "crm-assign"
+      ],
+      "points": [
+        "Review intake workspace",
+        "Inspect lead capture pages",
+        "See source setup",
+        "Review assignment",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Intake and assignment",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "crm-intake",
+        "crm-intake",
+        "crm-intake-pages",
+        "crm-intake-sources-new",
+        "crm-assign",
+        "crm-assign",
+        "crm-assign"
+      ],
+      "slide_notes": [
+        "Review intake workspace. Actual fictional CRM demo only.",
+        "Inspect lead capture pages. Actual fictional CRM demo only.",
+        "See source setup. Actual fictional CRM demo only.",
+        "Review assignment. Actual fictional CRM demo only.",
+        "Review genuine demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-07",
+      "style": "data",
+      "hook": "Organisation and teams field guide",
+      "feature": "Organisation and teams field guide",
+      "shots": [
+        "crm-org",
+        "crm-org-companies",
+        "crm-org-teams",
+        "crm-org-branches"
+      ],
+      "points": [
+        "Review organisation",
+        "See company records",
+        "Inspect team records",
+        "Review branches",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Organisation and teams",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "crm-org",
+        "crm-org",
+        "crm-org-companies",
+        "crm-org-teams",
+        "crm-org-branches",
+        "crm-org-branches",
+        "crm-org-branches"
+      ],
+      "slide_notes": [
+        "Review organisation. Actual fictional CRM demo only.",
+        "See company records. Actual fictional CRM demo only.",
+        "Inspect team records. Actual fictional CRM demo only.",
+        "Review branches. Actual fictional CRM demo only.",
+        "Review genuine demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-08",
+      "style": "calm",
+      "hook": "Products and quotations field guide",
+      "feature": "Products and quotations field guide",
+      "shots": [
+        "crm-products",
+        "crm-price-books",
+        "crm-quotations",
+        "crm-sales-orders"
+      ],
+      "points": [
+        "Review products",
+        "Inspect price books",
+        "View quotations",
+        "See sales orders",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Products and quotations",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "crm-products",
+        "crm-products",
+        "crm-price-books",
+        "crm-quotations",
+        "crm-sales-orders",
+        "crm-sales-orders",
+        "crm-sales-orders"
+      ],
+      "slide_notes": [
+        "Review products. Actual fictional CRM demo only.",
+        "Inspect price books. Actual fictional CRM demo only.",
+        "View quotations. Actual fictional CRM demo only.",
+        "See sales orders. Actual fictional CRM demo only.",
+        "Review genuine demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-09",
+      "style": "campaign",
+      "hook": "Invoice and collections field guide",
+      "feature": "Invoice and collections field guide",
+      "shots": [
+        "crm-invoices",
+        "crm-receivables",
+        "crm-payments",
+        "crm-collections"
+      ],
+      "points": [
+        "Review invoices",
+        "Inspect receivables",
+        "View payments",
+        "See collection records",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Invoice and collections",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "crm-invoices",
+        "crm-invoices",
+        "crm-receivables",
+        "crm-payments",
+        "crm-collections",
+        "crm-collections",
+        "crm-collections"
+      ],
+      "slide_notes": [
+        "Review invoices. Actual fictional CRM demo only.",
+        "Inspect receivables. Actual fictional CRM demo only.",
+        "View payments. Actual fictional CRM demo only.",
+        "See collection records. Actual fictional CRM demo only.",
+        "Review genuine demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-10",
+      "style": "technical",
+      "hook": "Targets and reports field guide",
+      "feature": "Targets and reports field guide",
+      "shots": [
+        "crm-targets",
+        "crm-forecasts",
+        "crm-reports",
+        "crm-insights"
+      ],
+      "points": [
+        "Review targets",
+        "Inspect forecasts",
+        "Open reporting workspace",
+        "Explore insights",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Targets and reports",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "crm-targets",
+        "crm-targets",
+        "crm-forecasts",
+        "crm-reports",
+        "crm-insights",
+        "crm-insights",
+        "crm-insights"
+      ],
+      "slide_notes": [
+        "Review targets. Actual fictional CRM demo only.",
+        "Inspect forecasts. Actual fictional CRM demo only.",
+        "Open reporting workspace. Actual fictional CRM demo only.",
+        "Explore insights. Actual fictional CRM demo only.",
+        "Review genuine demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-11",
+      "style": "checklist",
+      "hook": "Field sales workspace field guide",
+      "feature": "Field sales workspace field guide",
+      "shots": [
+        "crm-field",
+        "crm-field-visits",
+        "crm-field-orders",
+        "crm-field-receipts"
+      ],
+      "points": [
+        "Open field sales",
+        "Review visit records",
+        "See order workspace",
+        "Inspect receipts",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Field sales workspace",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "crm-field",
+        "crm-field",
+        "crm-field-visits",
+        "crm-field-orders",
+        "crm-field-receipts",
+        "crm-field-receipts",
+        "crm-field-receipts"
+      ],
+      "slide_notes": [
+        "Open field sales. Actual fictional CRM demo only.",
+        "Review visit records. Actual fictional CRM demo only.",
+        "See order workspace. Actual fictional CRM demo only.",
+        "Inspect receipts. Actual fictional CRM demo only.",
+        "Review genuine demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-12",
+      "style": "faq",
+      "hook": "Ticket management field guide",
+      "feature": "Ticket management field guide",
+      "shots": [
+        "crm-tickets",
+        "crm-tickets-new",
+        "crm-tickets-categories",
+        "crm-tickets-report"
+      ],
+      "points": [
+        "Review support tickets",
+        "Inspect ticket form",
+        "See category setup",
+        "Review reports",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Ticket management",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "crm-tickets",
+        "crm-tickets",
+        "crm-tickets-new",
+        "crm-tickets-categories",
+        "crm-tickets-report",
+        "crm-tickets-report",
+        "crm-tickets-report"
+      ],
+      "slide_notes": [
+        "Review support tickets. Actual fictional CRM demo only.",
+        "Inspect ticket form. Actual fictional CRM demo only.",
+        "See category setup. Actual fictional CRM demo only.",
+        "Review reports. Actual fictional CRM demo only.",
+        "Review genuine demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-13",
+      "style": "tour",
+      "hook": "Workflow and sequences field guide",
+      "feature": "Workflow and sequences field guide",
+      "shots": [
+        "crm-workflows",
+        "crm-workflows-new",
+        "crm-sequences",
+        "crm-sequences-new"
+      ],
+      "points": [
+        "Review workflows",
+        "Inspect workflow setup",
+        "See sequences",
+        "Inspect sequence form",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Workflow and sequences",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "crm-workflows",
+        "crm-workflows",
+        "crm-workflows-new",
+        "crm-sequences",
+        "crm-sequences-new",
+        "crm-sequences-new",
+        "crm-sequences-new"
+      ],
+      "slide_notes": [
+        "Review workflows. Actual fictional CRM demo only.",
+        "Inspect workflow setup. Actual fictional CRM demo only.",
+        "See sequences. Actual fictional CRM demo only.",
+        "Inspect sequence form. Actual fictional CRM demo only.",
+        "Review genuine demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-14",
+      "style": "tips",
+      "hook": "Lead assignment and scoring field guide",
+      "feature": "Lead assignment and scoring field guide",
+      "shots": [
+        "crm-assign",
+        "crm-assign-fairness",
+        "crm-assign-scoring",
+        "crm-leads-queue"
+      ],
+      "points": [
+        "Review assignment workspace",
+        "View fairness records",
+        "Inspect scoring settings",
+        "Review lead queue",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Lead assignment and scoring",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "crm-assign",
+        "crm-assign",
+        "crm-assign-fairness",
+        "crm-assign-scoring",
+        "crm-leads-queue",
+        "crm-leads-queue",
+        "crm-leads-queue"
+      ],
+      "slide_notes": [
+        "Review assignment workspace. Actual fictional CRM demo only.",
+        "View fairness records. Actual fictional CRM demo only.",
+        "Inspect scoring settings. Actual fictional CRM demo only.",
+        "Review lead queue. Actual fictional CRM demo only.",
+        "Review genuine demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-15",
+      "style": "decision",
+      "hook": "Contracts and sales orders field guide",
+      "feature": "Contracts and sales orders field guide",
+      "shots": [
+        "crm-contracts",
+        "crm-contracts-new",
+        "crm-quotations",
+        "crm-sales-orders"
+      ],
+      "points": [
+        "Review contracts",
+        "Inspect contract form",
+        "View quotations",
+        "Review sales orders",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Contracts and sales orders",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "crm-contracts",
+        "crm-contracts",
+        "crm-contracts-new",
+        "crm-quotations",
+        "crm-sales-orders",
+        "crm-sales-orders",
+        "crm-sales-orders"
+      ],
+      "slide_notes": [
+        "Review contracts. Actual fictional CRM demo only.",
+        "Inspect contract form. Actual fictional CRM demo only.",
+        "View quotations. Actual fictional CRM demo only.",
+        "Review sales orders. Actual fictional CRM demo only.",
+        "Review genuine demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-16",
+      "style": "people",
+      "hook": "Intake cost and data quality field guide",
+      "feature": "Intake cost and data quality field guide",
+      "shots": [
+        "crm-intake-costs",
+        "crm-intake-problems",
+        "crm-org-dedupe-rules",
+        "crm-org-lead-statuses"
+      ],
+      "points": [
+        "Review intake costs",
+        "Inspect intake problems",
+        "See duplicate rules",
+        "Review lead status setup",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Intake cost and data quality",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "crm-intake-costs",
+        "crm-intake-costs",
+        "crm-intake-problems",
+        "crm-org-dedupe-rules",
+        "crm-org-lead-statuses",
+        "crm-org-lead-statuses",
+        "crm-org-lead-statuses"
+      ],
+      "slide_notes": [
+        "Review intake costs. Actual fictional CRM demo only.",
+        "Inspect intake problems. Actual fictional CRM demo only.",
+        "See duplicate rules. Actual fictional CRM demo only.",
+        "Review lead status setup. Actual fictional CRM demo only.",
+        "Review genuine demo, hosting, permissions and licence before purchase."
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "key": "short-01",
+      "style": "fast-kinetic",
+      "hook": "Lost track of leads? Review the sales workspace.",
+      "feature": "Sales pipeline overview",
+      "shots": [
+        "crm-dashboard",
+        "crm-my-day",
+        "crm-leads",
+        "crm-deals-board"
+      ],
+      "points": [
+        "Open CRM dashboard",
+        "Review today's workspace",
+        "Inspect lead records",
+        "See deal board"
+      ],
+      "voice": [
+        "लीड आया, लेकिन अगला फॉलो अप कहां है?",
+        "सी आर एम नेक्सस प्रो में डैशबोर्ड, लीड रिकॉर्ड और डील बोर्ड का वास्तविक डेमो देखिए।",
+        "खरीदने से पहले अपनी सेल्स टीम की जरूरत के अनुसार डेमो देखें।"
+      ],
+      "keywords": [
+        "Sales pipeline overview",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "short-02",
+      "style": "sales-journey",
+      "hook": "What stage is your deal in?",
+      "feature": "Deals and pipeline",
+      "shots": [
+        "crm-deals",
+        "crm-deals-board",
+        "crm-deals-new",
+        "crm-org-pipelines"
+      ],
+      "points": [
+        "Review deals",
+        "Open pipeline board",
+        "Inspect deal form",
+        "View pipeline settings"
+      ],
+      "voice": [
+        "डील अभी किस स्टेज पर है?",
+        "डील रजिस्टर, पाइपलाइन बोर्ड और सेटिंग के वास्तविक पेज देखिए।",
+        "आप अपने वर्कफ्लो के अनुसार सेटअप की जांच कर सकते हैं।"
+      ],
+      "keywords": [
+        "Deals and pipeline",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "key": "story-01",
+      "style": "urgent-story",
+      "hook": "Too many follow-ups? See today's list.",
+      "feature": "Activities and calendar",
+      "shots": [
+        "crm-my-day",
+        "crm-activities"
+      ],
+      "points": [
+        "Review My Day",
+        "Inspect activities"
+      ],
+      "voice": [
+        "फॉलो अप और एक्टिविटी का रिकॉर्ड कहां देखें?",
+        "माय डे, एक्टिविटी, कैलेंडर और फॉलो अप के वास्तविक डेमो पेज देखिए।"
+      ],
+      "keywords": [
+        "Activities and calendar",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "story-02",
+      "style": "technical-story",
+      "hook": "Stop guessing. Review your sales reports.",
+      "feature": "Targets and reports",
+      "shots": [
+        "crm-targets",
+        "crm-forecasts"
+      ],
+      "points": [
+        "Review targets",
+        "Inspect forecasts"
+      ],
+      "voice": [
+        "सेल्स का टारगेट और रिपोर्ट कहां देखें?",
+        "टारगेट, फोरकास्ट, रिपोर्ट और इनसाइट के वास्तविक पेज का डेमो देखिए।"
+      ],
+      "keywords": [
+        "Targets and reports",
+        "CRM Nexus Pro",
+        "CRM sales lead management software",
+        "CRM PHP script",
+        "GetXTRA"
+      ]
+    }
+  ],
+  "long": [
+    {
+      "key": "video",
+      "title": "CRM Nexus Pro v10.1.2 Hindi Features Demo | CRM, Sales & Lead Management",
+      "description": "Actual native CRM Nexus Pro v10.1.2 web application screen recording from an isolated fictional demo. Explore leads, deals, activities, contacts, sales records, reporting and other verified workspaces. Fictional demo records only, no sales outcome guarantee. Review hosting and licence before purchase.",
+      "keywords": [
+        "CRM Nexus Pro",
+        "CRM sales software",
+        "Lead management PHP script",
+        "Sales pipeline",
+        "GetXTRA"
+      ],
+      "intro_voice": "लीड, डील, फॉलो अप और सेल्स टीम के रिकॉर्ड कैसे दिखाई देते हैं? सी आर एम नेक्सस प्रो का वास्तविक वेब सॉफ्टवेयर डेमो देखिए।",
+      "outro_voice": "सी आर एम नेक्सस प्रो, बाय गेट एक्स्ट्रा। खरीदने से पहले वास्तविक डेमो, होस्टिंग और लाइसेंस की जानकारी देखें।",
+      "chapters": [
+        [
+          "crm-dashboard",
+          "Open CRM dashboard",
+          "लीड आया, लेकिन अगला फॉलो अप कहां है?"
+        ],
+        [
+          "crm-leads",
+          "Inspect lead records",
+          "खरीदने से पहले अपनी सेल्स टीम की जरूरत के अनुसार डेमो देखें।"
+        ],
+        [
+          "crm-contacts",
+          "Explore contact list",
+          "कॉन्टैक्ट और अकाउंट के रिकॉर्ड अलग अलग पड़े हैं?"
+        ],
+        [
+          "crm-deals",
+          "Review deals",
+          "डील अभी किस स्टेज पर है?"
+        ],
+        [
+          "crm-my-day",
+          "Review today's workspace",
+          "सी आर एम नेक्सस प्रो में डैशबोर्ड, लीड रिकॉर्ड और डील बोर्ड का वास्तविक डेमो देखिए।"
+        ],
+        [
+          "crm-intake",
+          "Review intake workspace",
+          "लीड आपकी टीम तक कैसे पहुंचेगी?"
+        ],
+        [
+          "crm-org",
+          "Review organisation",
+          "सेल्स टीम बढ़ रही है तो संगठन का रिकॉर्ड कहां देखें?"
+        ],
+        [
+          "crm-products",
+          "Review products",
+          "प्रोडक्ट और कोटेशन का रिकॉर्ड कहां दिखता है?"
+        ],
+        [
+          "crm-invoices",
+          "Review invoices",
+          "इनवॉइस और बकाया राशि कहां दिखाई देती है?"
+        ],
+        [
+          "crm-targets",
+          "Review targets",
+          "सेल्स का टारगेट और रिपोर्ट कहां देखें?"
+        ],
+        [
+          "crm-field",
+          "Open field sales",
+          "फील्ड सेल्स की विजिट और ऑर्डर कहां दिखाई देते हैं?"
+        ],
+        [
+          "crm-tickets",
+          "Review support tickets",
+          "कस्टमर टिकट और सपोर्ट रिकॉर्ड कहां देखें?"
+        ],
+        [
+          "crm-workflows",
+          "Review workflows",
+          "रोज के सेल्स वर्कफ्लो के विकल्प कहां मिलते हैं?"
+        ],
+        [
+          "crm-assign",
+          "Review assignment",
+          "लीड आपकी टीम तक कैसे पहुंचेगी?"
+        ],
+        [
+          "crm-contracts",
+          "Review contracts",
+          "कॉन्ट्रैक्ट और सेल्स रिकॉर्ड कहां देखें?"
+        ],
+        [
+          "crm-intake-costs",
+          "Review intake costs",
+          "लीड सोर्स और डेटा की समीक्षा कहां करें?"
+        ],
+        [
+          "crm-leads-new",
+          "Inspect lead form",
+          "लीड रजिस्टर, नया लीड फॉर्म, बोर्ड और क्यू के वास्तविक पेज देखिए।"
+        ],
+        [
+          "crm-contacts-new",
+          "Inspect new contact form",
+          "कॉन्टैक्ट और अकाउंट मैनेजमेंट के वास्तविक पेज देखिए।"
+        ],
+        [
+          "crm-deals-board",
+          "See deal board",
+          "लीड आया, लेकिन अगला फॉलो अप कहां है?"
+        ],
+        [
+          "crm-activities",
+          "Inspect activities",
+          "माय डे, एक्टिविटी, कैलेंडर और फॉलो अप के वास्तविक डेमो पेज देखिए।"
+        ],
+        [
+          "crm-intake-pages",
+          "Inspect lead capture pages",
+          "इनटेक, कैप्चर पेज, सोर्स और असाइनमेंट के वास्तविक विकल्पों का डेमो देखिए।"
+        ],
+        [
+          "crm-org-companies",
+          "See company records",
+          "कंपनी, टीम और ब्रांच के वास्तविक पेज देखिए।"
+        ],
+        [
+          "crm-price-books",
+          "Inspect price books",
+          "प्रोडक्ट, प्राइस बुक, कोटेशन और सेल्स ऑर्डर के वास्तविक डेमो पेज देखिए।"
+        ],
+        [
+          "crm-receivables",
+          "Inspect receivables",
+          "इनवॉइस, रिसीवेबल और पेमेंट के वास्तविक पेज देखिए।"
+        ],
+        [
+          "crm-forecasts",
+          "Inspect forecasts",
+          "टारगेट, फोरकास्ट, रिपोर्ट और इनसाइट के वास्तविक पेज का डेमो देखिए।"
+        ],
+        [
+          "crm-field-visits",
+          "Review visit records",
+          "फील्ड सेल्स, विजिट, ऑर्डर और रसीद के वास्तविक पेज देखिए।"
+        ],
+        [
+          "crm-tickets-new",
+          "Inspect ticket form",
+          "टिकट, टिकट फॉर्म, कैटेगरी और रिपोर्ट के वास्तविक डेमो पेज देखिए।"
+        ],
+        [
+          "crm-workflows-new",
+          "Inspect workflow setup",
+          "वर्कफ्लो और सीक्वेंस के वास्तविक पेज और फॉर्म देखिए।"
+        ],
+        [
+          "crm-assign-fairness",
+          "View fairness records",
+          "असाइनमेंट, फेयरनेस, स्कोरिंग और लीड क्यू के वास्तविक पेज देखिए।"
+        ],
+        [
+          "crm-contracts-new",
+          "Inspect contract form",
+          "कॉन्ट्रैक्ट, कोटेशन और सेल्स ऑर्डर के वास्तविक पेज देखिए।"
+        ],
+        [
+          "crm-intake-problems",
+          "Inspect intake problems",
+          "इनटेक कॉस्ट, प्रॉब्लम रिकॉर्ड, डुप्लीकेट नियम और लीड स्टेटस के वास्तविक पेज देखिए।"
+        ],
+        [
+          "crm-leads-board",
+          "See lead board",
+          "अपने बिजनेस के लिए उपलब्ध विकल्पों की जांच करें।"
+        ],
+        [
+          "crm-accounts",
+          "Review account records",
+          "यह सॉफ्टवेयर का डेमो है, रिकॉर्ड केवल काल्पनिक हैं।"
+        ],
+        [
+          "crm-deals-new",
+          "Inspect deal form",
+          "आप अपने वर्कफ्लो के अनुसार सेटअप की जांच कर सकते हैं।"
+        ],
+        [
+          "crm-activities-calendar",
+          "View calendar",
+          "अपनी टीम की रोज की प्रक्रिया के अनुसार डेमो जांचें।"
+        ],
+        [
+          "crm-intake-sources-new",
+          "See source setup",
+          "कनेक्शन और नियम अपनी जरूरत के अनुसार कॉन्फिगर करें।"
+        ],
+        [
+          "crm-org-teams",
+          "Inspect team records",
+          "अधिकार और रोल अपनी कंपनी के अनुसार जांचें।"
+        ],
+        [
+          "crm-quotations",
+          "View quotations",
+          "अपनी कंपनी की मूल्य सूची और टैक्स कॉन्फिगरेशन अलग से जांचें।"
+        ]
+      ]
+    },
+    {
+      "key": "video-02",
+      "title": "CRM Nexus Pro v10.1.2 Hindi Fresh Web Installation | PHP, MariaDB, Licence and Admin",
+      "description": "Actual fresh installation of released CRM Nexus Pro v10.1.2 web application on isolated local PHP and MariaDB demo. Requirements, database, site setup, email, licence, installation complete and real admin login. Production requires a valid purchased licence. Windows evaluation is a separate package and not shown here.",
+      "keywords": [
+        "CRM Nexus Pro",
+        "CRM PHP installation",
+        "MariaDB installation",
+        "GetXTRA"
+      ],
+      "intro_voice": "अपने वेब सर्वर पर सेल्स और लीड मैनेजमेंट सॉफ्टवेयर कैसे इंस्टॉल करें? सी आर एम नेक्सस प्रो की वास्तविक वेब इंस्टॉलेशन प्रक्रिया देखते हैं।",
+      "outro_voice": "गेट एक्स्ट्रा पर सी आर एम नेक्सस प्रो का वास्तविक डेमो और खरीदार गाइड देखें।",
+      "chapters": [
+        [
+          "install-requirements",
+          "Hosting requirements",
+          "पी एच पी और जरूरी एक्सटेंशन की जांच करें।"
+        ],
+        [
+          "install-database",
+          "Database connection",
+          "इस डेमो के लिए अलग नया डेटाबेस कॉन्फिगर किया जा रहा है।"
+        ],
+        [
+          "install-site",
+          "Site and owner account",
+          "साइट की जानकारी और डेमो मोड चुनें।"
+        ],
+        [
+          "install-mail",
+          "Optional email",
+          "मेल सर्वर बाद में भी सेट किया जा सकता है।"
+        ],
+        [
+          "install-licence",
+          "Local demo licence",
+          "लाइव साइट के लिए वैध खरीदा हुआ लाइसेंस इस्तेमाल करें।"
+        ],
+        [
+          "install-done",
+          "Installation complete",
+          "इंस्टॉलेशन का वास्तविक पूरा होने वाला पेज देखें।"
+        ],
+        [
+          "install-login",
+          "Admin sign-in",
+          "अपने अधिकृत एडमिन अकाउंट से लॉग इन करें।"
+        ],
+        [
+          "install-first-dashboard",
+          "First dashboard",
+          "अब वास्तविक सी आर एम नेक्सस प्रो का डैशबोर्ड खुल गया है।"
+        ]
+      ]
+    }
+  ],
+  "pack": {
+    "version": 1,
+    "folder": "crm-software-pro",
+    "items": [
+      {
+        "no": 1,
+        "key": "video",
+        "kind": "video",
+        "feature": "CRM Nexus Pro v10.1.2 Hindi Features Demo | CRM, Sales & Lead Management"
+      },
+      {
+        "no": 2,
+        "key": "short-01",
+        "kind": "short",
+        "feature": "Sales pipeline overview"
+      },
+      {
+        "no": 3,
+        "key": "short-02",
+        "kind": "short",
+        "feature": "Deals and pipeline"
+      },
+      {
+        "no": 4,
+        "key": "reel-01",
+        "kind": "reel",
+        "feature": "Sales pipeline overview"
+      },
+      {
+        "no": 5,
+        "key": "reel-02",
+        "kind": "reel",
+        "feature": "Lead management"
+      },
+      {
+        "no": 6,
+        "key": "reel-03",
+        "kind": "reel",
+        "feature": "Contacts and accounts"
+      },
+      {
+        "no": 7,
+        "key": "reel-04",
+        "kind": "reel",
+        "feature": "Deals and pipeline"
+      },
+      {
+        "no": 8,
+        "key": "reel-05",
+        "kind": "reel",
+        "feature": "Activities and calendar"
+      },
+      {
+        "no": 9,
+        "key": "reel-06",
+        "kind": "reel",
+        "feature": "Intake and assignment"
+      },
+      {
+        "no": 10,
+        "key": "reel-07",
+        "kind": "reel",
+        "feature": "Organisation and teams"
+      },
+      {
+        "no": 11,
+        "key": "reel-08",
+        "kind": "reel",
+        "feature": "Products and quotations"
+      },
+      {
+        "no": 12,
+        "key": "post-01",
+        "kind": "post",
+        "feature": "Sales pipeline overview field guide"
+      },
+      {
+        "no": 13,
+        "key": "post-02",
+        "kind": "post",
+        "feature": "Lead management field guide"
+      },
+      {
+        "no": 14,
+        "key": "post-03",
+        "kind": "post",
+        "feature": "Contacts and accounts field guide"
+      },
+      {
+        "no": 15,
+        "key": "post-04",
+        "kind": "post",
+        "feature": "Deals and pipeline field guide"
+      },
+      {
+        "no": 16,
+        "key": "post-05",
+        "kind": "post",
+        "feature": "Activities and calendar field guide"
+      },
+      {
+        "no": 17,
+        "key": "post-06",
+        "kind": "post",
+        "feature": "Intake and assignment field guide"
+      },
+      {
+        "no": 18,
+        "key": "post-07",
+        "kind": "post",
+        "feature": "Organisation and teams field guide"
+      },
+      {
+        "no": 19,
+        "key": "post-08",
+        "kind": "post",
+        "feature": "Products and quotations field guide"
+      },
+      {
+        "no": 20,
+        "key": "video-02",
+        "kind": "video",
+        "feature": "CRM Nexus Pro v10.1.2 Hindi Fresh Web Installation | PHP, MariaDB, Licence and Admin"
+      },
+      {
+        "no": 21,
+        "key": "reel-09",
+        "kind": "reel",
+        "feature": "Invoice and collections"
+      },
+      {
+        "no": 22,
+        "key": "reel-10",
+        "kind": "reel",
+        "feature": "Targets and reports"
+      },
+      {
+        "no": 23,
+        "key": "reel-11",
+        "kind": "reel",
+        "feature": "Field sales workspace"
+      },
+      {
+        "no": 24,
+        "key": "reel-12",
+        "kind": "reel",
+        "feature": "Ticket management"
+      },
+      {
+        "no": 25,
+        "key": "reel-13",
+        "kind": "reel",
+        "feature": "Workflow and sequences"
+      },
+      {
+        "no": 26,
+        "key": "reel-14",
+        "kind": "reel",
+        "feature": "Lead assignment and scoring"
+      },
+      {
+        "no": 27,
+        "key": "reel-15",
+        "kind": "reel",
+        "feature": "Contracts and sales orders"
+      },
+      {
+        "no": 28,
+        "key": "reel-16",
+        "kind": "reel",
+        "feature": "Intake cost and data quality"
+      },
+      {
+        "no": 29,
+        "key": "post-09",
+        "kind": "post",
+        "feature": "Invoice and collections field guide"
+      },
+      {
+        "no": 30,
+        "key": "post-10",
+        "kind": "post",
+        "feature": "Targets and reports field guide"
+      },
+      {
+        "no": 31,
+        "key": "post-11",
+        "kind": "post",
+        "feature": "Field sales workspace field guide"
+      },
+      {
+        "no": 32,
+        "key": "post-12",
+        "kind": "post",
+        "feature": "Ticket management field guide"
+      },
+      {
+        "no": 33,
+        "key": "post-13",
+        "kind": "post",
+        "feature": "Workflow and sequences field guide"
+      },
+      {
+        "no": 34,
+        "key": "post-14",
+        "kind": "post",
+        "feature": "Lead assignment and scoring field guide"
+      },
+      {
+        "no": 35,
+        "key": "post-15",
+        "kind": "post",
+        "feature": "Contracts and sales orders field guide"
+      },
+      {
+        "no": 36,
+        "key": "post-16",
+        "kind": "post",
+        "feature": "Intake cost and data quality field guide"
+      },
+      {
+        "no": 37,
+        "key": "story-01",
+        "kind": "story",
+        "feature": "Activities and calendar"
+      },
+      {
+        "no": 38,
+        "key": "story-02",
+        "kind": "story",
+        "feature": "Targets and reports"
+      }
+    ]
+  }
+}
