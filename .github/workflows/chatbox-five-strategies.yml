@@ -1,0 +1,23 @@
+name: ChatBox Pro five independent strategy voiceovers
+on:
+  push:
+    branches: ['concept/chatbox-five-strategies-20270102']
+    paths: ['concept/chatbox-five-strategies/**','.github/workflows/chatbox-five-strategies.yml']
+permissions:
+  contents: read
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install edge-tts==7.2.7
+      - run: python concept/chatbox-five-strategies/voice.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chatbox-five-strategy-madhur
+          path: out-voice/
+          retention-days: 7
