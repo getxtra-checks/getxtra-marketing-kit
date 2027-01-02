@@ -305,7 +305,7 @@ def mmss(t):t=int(t);return f'{t//60}:{t%60:02d}'
 def render_long(item):
     key=item['key'];folder=OUT/'youtube-videos'/FOLDER;work=TMP/key;work.mkdir(exist_ok=True)
     filename='chatbox' if key=='video' else 'chatbox-02';suffix='' if key=='video' else '-02'
-    head='Actual Features Walkthrough' if key=='video' else 'Fresh Installation Walkthrough'
+    head='WhatsApp CRM: Full Hindi Demo' if key=='video' else 'Fresh Install in Hindi'
     thumbshot='workspace-dashboard' if key=='video' else 'install-requirements'
     welcome=long_art(head,'ChatBox Pro v10.0.0 • Genuine native screen recordings',thumbshot)
     welcome.resize((1280,720),Image.Resampling.LANCZOS).save(folder/f'thumbnail{suffix}.png')
@@ -314,7 +314,7 @@ def render_long(item):
     closing.resize((1280,720),Image.Resampling.LANCZOS).save(folder/f'thumbnail-ending{suffix}.png')
     voices=[];paths=[];t=0;chapters=[]
     # Welcome/ending cards bookend an otherwise genuine screen-recorded presentation.
-    v=work/'00-welcome.mp4';long_card(welcome,4,v);paths.append(v);chapters.append((0,'Introduction'));t=4
+    intro=work/'00-intro.mp3';tts('चैटबॉक्स प्रो, बाय गेट एक्स्ट्रा। आज देखिए असली सॉफ्टवेयर का यह डेमो।',intro,rate='+5%');welcome_dur=math.ceil(max(4.0,duration(intro)+.30)*30)/30;v=work/'00-welcome.mp4';long_card(welcome,welcome_dur,v);paths.append(v);voices.append((0,intro));chapters.append((0,'Introduction'));t=welcome_dur
     install=json.loads((INPUT/'install-markers.json').read_text()) if key!='video' else None
     if install:
         markers={x['step']:x['seconds'] for x in install['events']};ordered=install['events'];full=duration(INPUT/'videos/install-native.webm')
@@ -326,7 +326,7 @@ def render_long(item):
             src=INPUT/'videos'/f'{ident.removeprefix("setup:")}.webm';assert src.is_file(),ident;start=0;end=duration(src)
         dur=math.ceil(max(10.0,end-start,duration(audio)+.40)*30)/30
         v=work/f'{i:02d}.mp4';long_scene(src,start,end,dur,label,v);paths.append(v);voices.append((t,audio));chapters.append((t,label));t+=dur
-    v=work/'99-ending.mp4';long_card(closing,5,v);paths.append(v);t+=5
+    ending_audio=work/'99-outro.mp3';tts('चैटबॉक्स प्रो का पूरा सोर्स कोड और डेमो गेट एक्स्ट्रा पर देखें।',ending_audio,rate='+5%');ending_dur=math.ceil(max(5.0,duration(ending_audio)+.30)*30)/30;v=work/'99-ending.mp4';long_card(closing,ending_dur,v);paths.append(v);voices.append((t,ending_audio));t+=ending_dur
     silent=work/'silent.mp4';concat_video(paths,silent);snd=work/'mix.wav';soundmix(voices,t,snd,sum(map(ord,key)))
     cmd('ffmpeg','-v','error','-y','-i',silent,'-i',snd,'-c:v','copy','-c:a','aac','-b:a','128k','-t',f'{t:.3f}','-metadata','comment='+DISC,'-movflags','+faststart',folder/f'{filename}.mp4')
     chaptertext='\n'.join(f'{mmss(s)} {l}' for s,l in chapters);textwrite(folder/f'youtube-metadata{suffix}.txt',f"TITLE\n{item['title']}\n\nDESCRIPTION\n{item['description']}\n{DISC}\nComment GETXTRA. Link in bio.\n\nCHAPTERS\n{chaptertext}\n\nTAGS\n{', '.join(item['keywords'])}\n\nHASHTAGS\n#ChatBoxPro #WhatsAppCRM #GetXTRA\n\nTHUMBNAIL TEXT\n{head}\n\nPINNED COMMENT\nSee the actual demo and installation guide. Comment GETXTRA for the product link.")
