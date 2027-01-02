@@ -1,0 +1,1808 @@
+{
+  "brand": "DineDesk POS",
+  "by": "GetXTRA",
+  "version": "10.0.0",
+  "folder": "restaurant-pos-system",
+  "palette": {
+    "dark": "#1C0F0A",
+    "surface": "#2B140C",
+    "mint": "#F59E0B",
+    "accent": "#C2261D",
+    "white": "#FFF8EE"
+  },
+  "voice": "hi-IN-MadhurNeural",
+  "source": {
+    "version": "10.0.0",
+    "archive_sha256": "edd02e817a0bf14c947021dd99f149f9e98722f34a0cfc6548629f67addde3db",
+    "source_run": "Eyeeyenew/New 52948614633",
+    "local_runtime": "PHP 8.4.29 / MariaDB 11.8.9",
+    "synthetic_demo": true
+  },
+  "disclosure": {
+    "visible": "AI-ASSISTED / REAL PRODUCT UI",
+    "caption": "AI-generated narration; original conceptual motion graphics and real software UI with fictional restaurant demo records only where shown."
+  },
+  "reels": [
+    {
+      "key": "reel-01",
+      "style": "cinematic-urgency",
+      "hook": "Rush hour? Start at the dashboard.",
+      "feature": "Restaurant operations",
+      "shots": [
+        "rpos-dashboard",
+        "rpos-outlets",
+        "rpos-brands",
+        "rpos-orders"
+      ],
+      "points": [
+        "Open restaurant overview",
+        "Review outlet list",
+        "Explore brand records",
+        "Inspect order register"
+      ],
+      "voice": [
+        "रेस्टोरेंट में रश आवर शुरू होने वाला है, सबसे पहले क्या देखें?",
+        "डाइनडेस्क के रेस्टोरेंट डैशबोर्ड और आउटलेट पेज का असली डेमो देखिए।",
+        "ऑर्डर रजिस्टर और ब्रांड रिकॉर्ड अलग पेजों पर देख सकते हैं।"
+      ],
+      "keywords": [
+        "Restaurant operations",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-02",
+      "style": "technical-blueprint",
+      "hook": "Table busy? See the floor.",
+      "feature": "Tables and reservations",
+      "shots": [
+        "rpos-floor",
+        "rpos-floor-plan",
+        "rpos-floor-reservations",
+        "rpos-orders"
+      ],
+      "points": [
+        "Open floor overview",
+        "Inspect table plan",
+        "Review reservations",
+        "See order register"
+      ],
+      "voice": [
+        "टेबल खाली है या व्यस्त, उसका रिकॉर्ड कहां मिले?",
+        "फ्लोर प्लान और रिजर्वेशन पेज का वास्तविक डेमो देखिए।",
+        "ऑर्डर रजिस्टर में संबंधित रिकॉर्ड की समीक्षा की जा सकती है।"
+      ],
+      "keywords": [
+        "Tables and reservations",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-03",
+      "style": "day-in-the-life",
+      "hook": "Kitchen ticket late? Check the queue.",
+      "feature": "Kitchen order workflow",
+      "shots": [
+        "rpos-kitchen",
+        "rpos-kitchen-kots",
+        "rpos-kitchen-expo",
+        "rpos-kitchen-timings"
+      ],
+      "points": [
+        "Open kitchen workspace",
+        "Review kitchen order tickets",
+        "Inspect expo workspace",
+        "Check kitchen timings"
+      ],
+      "voice": [
+        "किचन में टिकट कहां अटका, यह जानना है?",
+        "किचन ऑर्डर टिकट और एक्सपो का वास्तविक इंटरफेस देखिए।",
+        "टाइमिंग रिकॉर्ड भी अलग से समीक्षा के लिए उपलब्ध हैं।"
+      ],
+      "keywords": [
+        "Kitchen order workflow",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-04",
+      "style": "myth-reveal",
+      "hook": "Menu change? Check the item list.",
+      "feature": "Menu and availability",
+      "shots": [
+        "rpos-menu",
+        "rpos-menu-addons",
+        "rpos-menu-menus",
+        "rpos-menu-86"
+      ],
+      "points": [
+        "Open menu catalogue",
+        "Review add-on options",
+        "Inspect menu groups",
+        "See availability page"
+      ],
+      "voice": [
+        "मेन्यू बदलने पर पहले आइटम और ऐड ऑन की सूची देखें।",
+        "डाइनडेस्क में मेन्यू ग्रुप और उपलब्धता पेज का असली डेमो मौजूद है।",
+        "खरीद से पहले वास्तविक सेटअप विकल्पों की जांच जरूर करें।"
+      ],
+      "keywords": [
+        "Menu and availability",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-05",
+      "style": "modular-mosaic",
+      "hook": "Bill ready? Inspect the records.",
+      "feature": "Bills and payments",
+      "shots": [
+        "rpos-bills",
+        "rpos-payments",
+        "rpos-cash",
+        "rpos-accounts"
+      ],
+      "points": [
+        "Review bills list",
+        "Inspect payment records",
+        "Open cash workspace",
+        "View account records"
+      ],
+      "voice": [
+        "बिल बन गया, लेकिन पेमेंट और कैश का रिकॉर्ड कहां देखेंगे?",
+        "बिल और पेमेंट की वास्तविक लिस्ट का डेमो देखिए।",
+        "कैश और अकाउंट रिकॉर्ड के पेज भी अलग से उपलब्ध हैं।"
+      ],
+      "keywords": [
+        "Bills and payments",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-06",
+      "style": "brand-reveal",
+      "hook": "Price changed? Review the price book.",
+      "feature": "Pricing and tax",
+      "shots": [
+        "rpos-pricing-books",
+        "rpos-pricing-check",
+        "rpos-tax",
+        "rpos-tax-returns"
+      ],
+      "points": [
+        "Open price books",
+        "Check pricing workspace",
+        "Inspect tax setup",
+        "Explore returns page"
+      ],
+      "voice": [
+        "मेन्यू की कीमत बदली, तो प्राइस बुक कहां देखें?",
+        "प्राइस बुक और प्राइसिंग चेक का वास्तविक डेमो देखिए।",
+        "टैक्स के विकल्प अपनी व्यावसायिक जरूरत के अनुसार जांचें।"
+      ],
+      "keywords": [
+        "Pricing and tax",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-07",
+      "style": "analytics-lens",
+      "hook": "Ingredients missing? Inspect stock.",
+      "feature": "Ingredients and inventory",
+      "shots": [
+        "rpos-stock",
+        "rpos-stock-ingredients",
+        "rpos-stock-counts",
+        "rpos-stock-variance"
+      ],
+      "points": [
+        "Open stock overview",
+        "Review ingredient list",
+        "Show stock counts",
+        "Inspect variance records"
+      ],
+      "voice": [
+        "किचन में सामग्री कम है या ज्यादा, रिकॉर्ड कहां देखें?",
+        "स्टॉक और इंग्रीडिएंट की वास्तविक लिस्ट का डेमो देखिए।",
+        "काउंट और वैरिएंस रिकॉर्ड का अलग इंटरफेस भी मौजूद है।"
+      ],
+      "keywords": [
+        "Ingredients and inventory",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-08",
+      "style": "people-first",
+      "hook": "Recipe costs? Check the numbers.",
+      "feature": "Recipe and food costing",
+      "shots": [
+        "rpos-stock-recipes",
+        "rpos-stock-costing",
+        "rpos-stock-ingredients",
+        "rpos-smart-menu"
+      ],
+      "points": [
+        "Open recipe workspace",
+        "Inspect food costing",
+        "Review ingredients",
+        "Explore menu analysis"
+      ],
+      "voice": [
+        "रेसिपी और फूड कॉस्ट का रिकॉर्ड अलग अलग क्यों ढूंढना?",
+        "रेसिपी और कॉस्टिंग के असली पेज डेमो में देखें।",
+        "इंग्रीडिएंट लिस्ट देखकर अपने सेटअप की जरूरत समझ सकते हैं।"
+      ],
+      "keywords": [
+        "Recipe and food costing",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-09",
+      "style": "before-after",
+      "hook": "Supplier invoice? Trace purchases.",
+      "feature": "Purchasing and suppliers",
+      "shots": [
+        "rpos-stock-suppliers",
+        "rpos-stock-purchases",
+        "rpos-stock-payables",
+        "rpos-stock-transfers"
+      ],
+      "points": [
+        "Inspect supplier directory",
+        "Open purchases",
+        "Review payables",
+        "Check central kitchen transfers"
+      ],
+      "voice": [
+        "सप्लायर और खरीद का रिकॉर्ड ढूंढने में समय लग रहा है?",
+        "सप्लायर लिस्ट और परचेज पेज का वास्तविक डेमो देखिए।",
+        "पेएबल और स्टॉक ट्रांसफर के रिकॉर्ड भी समीक्षा कर सकते हैं।"
+      ],
+      "keywords": [
+        "Purchasing and suppliers",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-10",
+      "style": "developer-inspect",
+      "hook": "Repeat guest? See customer records.",
+      "feature": "Customers and loyalty",
+      "shots": [
+        "rpos-customers",
+        "rpos-loyalty",
+        "rpos-campaigns",
+        "rpos-work-performance"
+      ],
+      "points": [
+        "Open customer directory",
+        "Inspect loyalty workspace",
+        "Review campaigns",
+        "Explore staff performance"
+      ],
+      "voice": [
+        "बार बार आने वाले ग्राहक की जानकारी कहां देखें?",
+        "कस्टमर और लॉयल्टी पेज का असली डेमो देखिए।",
+        "कैम्पेन रिकॉर्ड के विकल्प भी खरीदने से पहले जांचें।"
+      ],
+      "keywords": [
+        "Customers and loyalty",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-11",
+      "style": "checklist-motion",
+      "hook": "Shift handover? Review the team.",
+      "feature": "Staff and shift records",
+      "shots": [
+        "rpos-staff",
+        "rpos-counter-roles",
+        "rpos-work-attendance",
+        "rpos-work-tips"
+      ],
+      "points": [
+        "Review staff directory",
+        "Inspect counter roles",
+        "Open attendance page",
+        "Explore tip records"
+      ],
+      "voice": [
+        "शिफ्ट बदलते समय स्टाफ का रिकॉर्ड कौन देखेगा?",
+        "स्टाफ लिस्ट, काउंटर रोल और अटेंडेंस पेज का डेमो देखिए।",
+        "टिप रिकॉर्ड की समीक्षा का इंटरफेस भी उपलब्ध है।"
+      ],
+      "keywords": [
+        "Staff and shift records",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-12",
+      "style": "buyer-question",
+      "hook": "Offline device? See sync status.",
+      "feature": "Devices and offline records",
+      "shots": [
+        "rpos-devices",
+        "rpos-offline",
+        "rpos-counter-roles",
+        "rpos-dashboard"
+      ],
+      "points": [
+        "Open device list",
+        "Inspect offline sync page",
+        "Review counter roles",
+        "Review restaurant overview"
+      ],
+      "voice": [
+        "काउंटर डिवाइस का सिंक रिकॉर्ड कहां दिखता है?",
+        "डिवाइस लिस्ट और ऑफलाइन सिंक पेज का वास्तविक डेमो देखिए।",
+        "अपने नेटवर्क और डिवाइस की जरूरत खरीदने से पहले जांचें।"
+      ],
+      "keywords": [
+        "Devices and offline records",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-13",
+      "style": "screen-tour",
+      "hook": "Online order? Follow the channel.",
+      "feature": "Delivery and order channels",
+      "shots": [
+        "rpos-channels",
+        "rpos-deliveries",
+        "rpos-channels-payouts",
+        "rpos-channels-payouts"
+      ],
+      "points": [
+        "Open channel list",
+        "View delivery records",
+        "Review payout workspace",
+        "Review payout workspace"
+      ],
+      "voice": [
+        "ऑनलाइन ऑर्डर आया, किस चैनल से आया यह कहां देखें?",
+        "डाइनडेस्क पी ओ एस में यह वास्तविक रेस्टोरेंट वर्कस्पेस देखिए।",
+        "खरीदने से पहले इन वास्तविक पेजों, सेटअप विकल्पों और होस्टिंग की जानकारी जरूर जांचें।"
+      ],
+      "keywords": [
+        "Delivery and order channels",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-14",
+      "style": "precision-zoom",
+      "hook": "QR menu? See the guest journey.",
+      "feature": "Guest and public menu",
+      "shots": [
+        "rpos-guest",
+        "public-home",
+        "menu-card",
+        "menu"
+      ],
+      "points": [
+        "Inspect guest ordering setup",
+        "Open restaurant website",
+        "View menu card",
+        "Explore public menu"
+      ],
+      "voice": [
+        "ग्राहक को मेन्यू कैसे दिखेगा, पहले असली डेमो देखें।",
+        "गेस्ट ऑर्डरिंग सेटअप और रेस्टोरेंट वेबसाइट के पेज उपलब्ध हैं।",
+        "अपना मेन्यू और क्यू आर सेटअप खरीद से पहले जांचें।"
+      ],
+      "keywords": [
+        "Guest and public menu",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-15",
+      "style": "decision-matrix",
+      "hook": "End of day? Read the reports.",
+      "feature": "Restaurant reporting",
+      "shots": [
+        "rpos-reports",
+        "rpos-reports-short",
+        "rpos-cash",
+        "rpos-channels-report"
+      ],
+      "points": [
+        "Open reports workspace",
+        "Inspect item-sales print view",
+        "Review cash records",
+        "Explore channel reports"
+      ],
+      "voice": [
+        "दिन खत्म हुआ, अब रेस्टोरेंट रिपोर्ट कहां देखें?",
+        "रिपोर्ट और कैश रिकॉर्ड का वास्तविक डेमो देखिए।",
+        "चैनल रिपोर्ट का इंटरफेस भी खरीदने से पहले देख सकते हैं।"
+      ],
+      "keywords": [
+        "Restaurant reporting",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-16",
+      "style": "calm-editorial",
+      "hook": "Tomorrow's prep? Review the tools.",
+      "feature": "Prep and planning",
+      "shots": [
+        "rpos-smart",
+        "rpos-smart-forecast",
+        "rpos-smart-prep",
+        "rpos-smart-purchase"
+      ],
+      "points": [
+        "Open planning dashboard",
+        "Review forecast page",
+        "Inspect prep workspace",
+        "Explore purchase planning"
+      ],
+      "voice": [
+        "कल की तैयारी का रिकॉर्ड पहले से देखना है?",
+        "प्लानिंग, फोरकास्ट और प्रेप पेज का वास्तविक डेमो देखिए।",
+        "ये सॉफ्टवेयर के इंटरफेस हैं, परिणाम की गारंटी नहीं।"
+      ],
+      "keywords": [
+        "Prep and planning",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "key": "post-01",
+      "style": "editorial",
+      "hook": "Restaurant operations field guide",
+      "feature": "Restaurant operations field guide",
+      "points": [
+        "Open restaurant overview",
+        "Review outlet list",
+        "Explore brand records",
+        "Inspect order register",
+        "Explore the genuine demo before buying"
+      ],
+      "shots": [
+        "rpos-dashboard",
+        "rpos-outlets",
+        "rpos-brands",
+        "rpos-orders"
+      ],
+      "keywords": [
+        "Restaurant operations",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "rpos-dashboard",
+        "rpos-dashboard",
+        "rpos-outlets",
+        "rpos-brands",
+        "rpos-orders",
+        "rpos-orders",
+        "rpos-orders"
+      ],
+      "slide_notes": [
+        "Open restaurant overview. Actual fictional restaurant demo only.",
+        "Review outlet list. Actual fictional restaurant demo only.",
+        "Explore brand records. Actual fictional restaurant demo only.",
+        "Inspect order register. Actual fictional restaurant demo only.",
+        "Review the demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-02",
+      "style": "blueprint",
+      "hook": "Tables and reservations field guide",
+      "feature": "Tables and reservations field guide",
+      "points": [
+        "Open floor overview",
+        "Inspect table plan",
+        "Review reservations",
+        "See order register",
+        "Explore the genuine demo before buying"
+      ],
+      "shots": [
+        "rpos-floor",
+        "rpos-floor-plan",
+        "rpos-floor-reservations",
+        "rpos-orders"
+      ],
+      "keywords": [
+        "Tables and reservations",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "rpos-floor",
+        "rpos-floor",
+        "rpos-floor-plan",
+        "rpos-floor-reservations",
+        "rpos-orders",
+        "rpos-orders",
+        "rpos-orders"
+      ],
+      "slide_notes": [
+        "Open floor overview. Actual fictional restaurant demo only.",
+        "Inspect table plan. Actual fictional restaurant demo only.",
+        "Review reservations. Actual fictional restaurant demo only.",
+        "See order register. Actual fictional restaurant demo only.",
+        "Review the demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-03",
+      "style": "timeline",
+      "hook": "Kitchen order workflow field guide",
+      "feature": "Kitchen order workflow field guide",
+      "points": [
+        "Open kitchen workspace",
+        "Review kitchen order tickets",
+        "Inspect expo workspace",
+        "Check kitchen timings",
+        "Explore the genuine demo before buying"
+      ],
+      "shots": [
+        "rpos-kitchen",
+        "rpos-kitchen-kots",
+        "rpos-kitchen-expo",
+        "rpos-kitchen-timings"
+      ],
+      "keywords": [
+        "Kitchen order workflow",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "rpos-kitchen",
+        "rpos-kitchen",
+        "rpos-kitchen-kots",
+        "rpos-kitchen-expo",
+        "rpos-kitchen-timings",
+        "rpos-kitchen-timings",
+        "rpos-kitchen-timings"
+      ],
+      "slide_notes": [
+        "Open kitchen workspace. Actual fictional restaurant demo only.",
+        "Review kitchen order tickets. Actual fictional restaurant demo only.",
+        "Inspect expo workspace. Actual fictional restaurant demo only.",
+        "Check kitchen timings. Actual fictional restaurant demo only.",
+        "Review the demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-04",
+      "style": "myth",
+      "hook": "Menu and availability field guide",
+      "feature": "Menu and availability field guide",
+      "points": [
+        "Open menu catalogue",
+        "Review add-on options",
+        "Inspect menu groups",
+        "See availability page",
+        "Explore the genuine demo before buying"
+      ],
+      "shots": [
+        "rpos-menu",
+        "rpos-menu-addons",
+        "rpos-menu-menus",
+        "rpos-menu-86"
+      ],
+      "keywords": [
+        "Menu and availability",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "rpos-menu",
+        "rpos-menu",
+        "rpos-menu-addons",
+        "rpos-menu-menus",
+        "rpos-menu-86",
+        "rpos-menu-86",
+        "rpos-menu-86"
+      ],
+      "slide_notes": [
+        "Open menu catalogue. Actual fictional restaurant demo only.",
+        "Review add-on options. Actual fictional restaurant demo only.",
+        "Inspect menu groups. Actual fictional restaurant demo only.",
+        "See availability page. Actual fictional restaurant demo only.",
+        "Review the demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-05",
+      "style": "showcase",
+      "hook": "Bills and payments field guide",
+      "feature": "Bills and payments field guide",
+      "points": [
+        "Review bills list",
+        "Inspect payment records",
+        "Open cash workspace",
+        "View account records",
+        "Explore the genuine demo before buying"
+      ],
+      "shots": [
+        "rpos-bills",
+        "rpos-payments",
+        "rpos-cash",
+        "rpos-accounts"
+      ],
+      "keywords": [
+        "Bills and payments",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "rpos-bills",
+        "rpos-bills",
+        "rpos-payments",
+        "rpos-cash",
+        "rpos-accounts",
+        "rpos-accounts",
+        "rpos-accounts"
+      ],
+      "slide_notes": [
+        "Review bills list. Actual fictional restaurant demo only.",
+        "Inspect payment records. Actual fictional restaurant demo only.",
+        "Open cash workspace. Actual fictional restaurant demo only.",
+        "View account records. Actual fictional restaurant demo only.",
+        "Review the demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-06",
+      "style": "brand",
+      "hook": "Pricing and tax field guide",
+      "feature": "Pricing and tax field guide",
+      "points": [
+        "Open price books",
+        "Check pricing workspace",
+        "Inspect tax setup",
+        "Explore returns page",
+        "Explore the genuine demo before buying"
+      ],
+      "shots": [
+        "rpos-pricing-books",
+        "rpos-pricing-check",
+        "rpos-tax",
+        "rpos-tax-returns"
+      ],
+      "keywords": [
+        "Pricing and tax",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "rpos-pricing-books",
+        "rpos-pricing-books",
+        "rpos-pricing-check",
+        "rpos-tax",
+        "rpos-tax-returns",
+        "rpos-tax-returns",
+        "rpos-tax-returns"
+      ],
+      "slide_notes": [
+        "Open price books. Actual fictional restaurant demo only.",
+        "Check pricing workspace. Actual fictional restaurant demo only.",
+        "Inspect tax setup. Actual fictional restaurant demo only.",
+        "Explore returns page. Actual fictional restaurant demo only.",
+        "Review the demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-07",
+      "style": "data",
+      "hook": "Ingredients and inventory field guide",
+      "feature": "Ingredients and inventory field guide",
+      "points": [
+        "Open stock overview",
+        "Review ingredient list",
+        "Show stock counts",
+        "Inspect variance records",
+        "Explore the genuine demo before buying"
+      ],
+      "shots": [
+        "rpos-stock",
+        "rpos-stock-ingredients",
+        "rpos-stock-counts",
+        "rpos-stock-variance"
+      ],
+      "keywords": [
+        "Ingredients and inventory",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "rpos-stock",
+        "rpos-stock",
+        "rpos-stock-ingredients",
+        "rpos-stock-counts",
+        "rpos-stock-variance",
+        "rpos-stock-variance",
+        "rpos-stock-variance"
+      ],
+      "slide_notes": [
+        "Open stock overview. Actual fictional restaurant demo only.",
+        "Review ingredient list. Actual fictional restaurant demo only.",
+        "Show stock counts. Actual fictional restaurant demo only.",
+        "Inspect variance records. Actual fictional restaurant demo only.",
+        "Review the demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-08",
+      "style": "calm",
+      "hook": "Recipe and food costing field guide",
+      "feature": "Recipe and food costing field guide",
+      "points": [
+        "Open recipe workspace",
+        "Inspect food costing",
+        "Review ingredients",
+        "Explore menu analysis",
+        "Explore the genuine demo before buying"
+      ],
+      "shots": [
+        "rpos-stock-recipes",
+        "rpos-stock-costing",
+        "rpos-stock-ingredients",
+        "rpos-smart-menu"
+      ],
+      "keywords": [
+        "Recipe and food costing",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "rpos-stock-recipes",
+        "rpos-stock-recipes",
+        "rpos-stock-costing",
+        "rpos-stock-ingredients",
+        "rpos-smart-menu",
+        "rpos-smart-menu",
+        "rpos-smart-menu"
+      ],
+      "slide_notes": [
+        "Open recipe workspace. Actual fictional restaurant demo only.",
+        "Inspect food costing. Actual fictional restaurant demo only.",
+        "Review ingredients. Actual fictional restaurant demo only.",
+        "Explore menu analysis. Actual fictional restaurant demo only.",
+        "Review the demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-09",
+      "style": "campaign",
+      "hook": "Purchasing and suppliers field guide",
+      "feature": "Purchasing and suppliers field guide",
+      "points": [
+        "Inspect supplier directory",
+        "Open purchases",
+        "Review payables",
+        "Check central kitchen transfers",
+        "Explore the genuine demo before buying"
+      ],
+      "shots": [
+        "rpos-stock-suppliers",
+        "rpos-stock-purchases",
+        "rpos-stock-payables",
+        "rpos-stock-transfers"
+      ],
+      "keywords": [
+        "Purchasing and suppliers",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "rpos-stock-suppliers",
+        "rpos-stock-suppliers",
+        "rpos-stock-purchases",
+        "rpos-stock-payables",
+        "rpos-stock-transfers",
+        "rpos-stock-transfers",
+        "rpos-stock-transfers"
+      ],
+      "slide_notes": [
+        "Inspect supplier directory. Actual fictional restaurant demo only.",
+        "Open purchases. Actual fictional restaurant demo only.",
+        "Review payables. Actual fictional restaurant demo only.",
+        "Check central kitchen transfers. Actual fictional restaurant demo only.",
+        "Review the demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-10",
+      "style": "technical",
+      "hook": "Customers and loyalty field guide",
+      "feature": "Customers and loyalty field guide",
+      "points": [
+        "Open customer directory",
+        "Inspect loyalty workspace",
+        "Review campaigns",
+        "Explore staff performance",
+        "Explore the genuine demo before buying"
+      ],
+      "shots": [
+        "rpos-customers",
+        "rpos-loyalty",
+        "rpos-campaigns",
+        "rpos-work-performance"
+      ],
+      "keywords": [
+        "Customers and loyalty",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "rpos-customers",
+        "rpos-customers",
+        "rpos-loyalty",
+        "rpos-campaigns",
+        "rpos-work-performance",
+        "rpos-work-performance",
+        "rpos-work-performance"
+      ],
+      "slide_notes": [
+        "Open customer directory. Actual fictional restaurant demo only.",
+        "Inspect loyalty workspace. Actual fictional restaurant demo only.",
+        "Review campaigns. Actual fictional restaurant demo only.",
+        "Explore staff performance. Actual fictional restaurant demo only.",
+        "Review the demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-11",
+      "style": "checklist",
+      "hook": "Staff and shift records field guide",
+      "feature": "Staff and shift records field guide",
+      "points": [
+        "Review staff directory",
+        "Inspect counter roles",
+        "Open attendance page",
+        "Explore tip records",
+        "Explore the genuine demo before buying"
+      ],
+      "shots": [
+        "rpos-staff",
+        "rpos-counter-roles",
+        "rpos-work-attendance",
+        "rpos-work-tips"
+      ],
+      "keywords": [
+        "Staff and shift records",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "rpos-staff",
+        "rpos-staff",
+        "rpos-counter-roles",
+        "rpos-work-attendance",
+        "rpos-work-tips",
+        "rpos-work-tips",
+        "rpos-work-tips"
+      ],
+      "slide_notes": [
+        "Review staff directory. Actual fictional restaurant demo only.",
+        "Inspect counter roles. Actual fictional restaurant demo only.",
+        "Open attendance page. Actual fictional restaurant demo only.",
+        "Explore tip records. Actual fictional restaurant demo only.",
+        "Review the demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-12",
+      "style": "faq",
+      "hook": "Devices and offline records field guide",
+      "feature": "Devices and offline records field guide",
+      "points": [
+        "Open device list",
+        "Inspect offline sync page",
+        "Review counter roles",
+        "Review restaurant overview",
+        "Explore the genuine demo before buying"
+      ],
+      "shots": [
+        "rpos-devices",
+        "rpos-offline",
+        "rpos-counter-roles",
+        "rpos-dashboard"
+      ],
+      "keywords": [
+        "Devices and offline records",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "rpos-devices",
+        "rpos-devices",
+        "rpos-offline",
+        "rpos-counter-roles",
+        "rpos-dashboard",
+        "rpos-dashboard",
+        "rpos-dashboard"
+      ],
+      "slide_notes": [
+        "Open device list. Actual fictional restaurant demo only.",
+        "Inspect offline sync page. Actual fictional restaurant demo only.",
+        "Review counter roles. Actual fictional restaurant demo only.",
+        "Review restaurant overview. Actual fictional restaurant demo only.",
+        "Review the demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-13",
+      "style": "tour",
+      "hook": "Delivery and order channels field guide",
+      "feature": "Delivery and order channels field guide",
+      "points": [
+        "Open channel list",
+        "View delivery records",
+        "Review payout workspace",
+        "Review payout workspace",
+        "Explore the genuine demo before buying"
+      ],
+      "shots": [
+        "rpos-channels",
+        "rpos-deliveries",
+        "rpos-channels-payouts",
+        "rpos-channels-payouts"
+      ],
+      "keywords": [
+        "Delivery and order channels",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "rpos-channels",
+        "rpos-channels",
+        "rpos-deliveries",
+        "rpos-channels-payouts",
+        "rpos-channels-payouts",
+        "rpos-channels-payouts",
+        "rpos-channels-payouts"
+      ],
+      "slide_notes": [
+        "Open channel list. Actual fictional restaurant demo only.",
+        "View delivery records. Actual fictional restaurant demo only.",
+        "Review payout workspace. Actual fictional restaurant demo only.",
+        "Review payout workspace. Actual fictional restaurant demo only.",
+        "Review the demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-14",
+      "style": "tips",
+      "hook": "Guest and public menu field guide",
+      "feature": "Guest and public menu field guide",
+      "points": [
+        "Inspect guest ordering setup",
+        "Open restaurant website",
+        "View menu card",
+        "Explore public menu",
+        "Explore the genuine demo before buying"
+      ],
+      "shots": [
+        "rpos-guest",
+        "public-home",
+        "menu-card",
+        "menu"
+      ],
+      "keywords": [
+        "Guest and public menu",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "rpos-guest",
+        "rpos-guest",
+        "public-home",
+        "menu-card",
+        "menu",
+        "menu",
+        "menu"
+      ],
+      "slide_notes": [
+        "Inspect guest ordering setup. Actual fictional restaurant demo only.",
+        "Open restaurant website. Actual fictional restaurant demo only.",
+        "View menu card. Actual fictional restaurant demo only.",
+        "Explore public menu. Actual fictional restaurant demo only.",
+        "Review the demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-15",
+      "style": "decision",
+      "hook": "Restaurant reporting field guide",
+      "feature": "Restaurant reporting field guide",
+      "points": [
+        "Open reports workspace",
+        "Inspect item-sales print view",
+        "Review cash records",
+        "Explore channel reports",
+        "Explore the genuine demo before buying"
+      ],
+      "shots": [
+        "rpos-reports",
+        "rpos-reports-short",
+        "rpos-cash",
+        "rpos-channels-report"
+      ],
+      "keywords": [
+        "Restaurant reporting",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "rpos-reports",
+        "rpos-reports",
+        "rpos-reports-short",
+        "rpos-cash",
+        "rpos-channels-report",
+        "rpos-channels-report",
+        "rpos-channels-report"
+      ],
+      "slide_notes": [
+        "Open reports workspace. Actual fictional restaurant demo only.",
+        "Inspect item-sales print view. Actual fictional restaurant demo only.",
+        "Review cash records. Actual fictional restaurant demo only.",
+        "Explore channel reports. Actual fictional restaurant demo only.",
+        "Review the demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-16",
+      "style": "people",
+      "hook": "Prep and planning field guide",
+      "feature": "Prep and planning field guide",
+      "points": [
+        "Open planning dashboard",
+        "Review forecast page",
+        "Inspect prep workspace",
+        "Explore purchase planning",
+        "Explore the genuine demo before buying"
+      ],
+      "shots": [
+        "rpos-smart",
+        "rpos-smart-forecast",
+        "rpos-smart-prep",
+        "rpos-smart-purchase"
+      ],
+      "keywords": [
+        "Prep and planning",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "rpos-smart",
+        "rpos-smart",
+        "rpos-smart-forecast",
+        "rpos-smart-prep",
+        "rpos-smart-purchase",
+        "rpos-smart-purchase",
+        "rpos-smart-purchase"
+      ],
+      "slide_notes": [
+        "Open planning dashboard. Actual fictional restaurant demo only.",
+        "Review forecast page. Actual fictional restaurant demo only.",
+        "Inspect prep workspace. Actual fictional restaurant demo only.",
+        "Explore purchase planning. Actual fictional restaurant demo only.",
+        "Review the demo, hosting, permissions and licence before purchase."
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "key": "short-01",
+      "style": "fast-kinetic",
+      "hook": "Restaurant rush? See the whole shift.",
+      "feature": "Restaurant operations",
+      "shots": [
+        "rpos-dashboard",
+        "rpos-outlets",
+        "rpos-brands",
+        "rpos-orders"
+      ],
+      "points": [
+        "Open restaurant overview",
+        "Review outlet list",
+        "Explore brand records",
+        "Inspect order register"
+      ],
+      "voice": [
+        "रेस्टोरेंट में रश आवर शुरू होने वाला है, सबसे पहले क्या देखें?",
+        "डाइनडेस्क के रेस्टोरेंट डैशबोर्ड और आउटलेट पेज का असली डेमो देखिए।",
+        "ऑर्डर रजिस्टर और ब्रांड रिकॉर्ड अलग पेजों पर देख सकते हैं।"
+      ],
+      "keywords": [
+        "Restaurant operations",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "short-02",
+      "style": "sales-journey",
+      "hook": "Bill paid? Review the cash register.",
+      "feature": "Bills and payments",
+      "shots": [
+        "rpos-bills",
+        "rpos-payments",
+        "rpos-cash",
+        "rpos-accounts"
+      ],
+      "points": [
+        "Review bills list",
+        "Inspect payment records",
+        "Open cash workspace",
+        "View account records"
+      ],
+      "voice": [
+        "बिल बन गया, लेकिन पेमेंट और कैश का रिकॉर्ड कहां देखेंगे?",
+        "बिल और पेमेंट की वास्तविक लिस्ट का डेमो देखिए।",
+        "कैश और अकाउंट रिकॉर्ड के पेज भी अलग से उपलब्ध हैं।"
+      ],
+      "keywords": [
+        "Bills and payments",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "key": "story-01",
+      "style": "urgent-story",
+      "hook": "Kitchen ticket late? Check the queue.",
+      "feature": "Kitchen order workflow",
+      "shots": [
+        "rpos-kitchen",
+        "rpos-kitchen-kots"
+      ],
+      "points": [
+        "Open kitchen workspace",
+        "Review kitchen order tickets"
+      ],
+      "voice": [
+        "किचन में टिकट कहां अटका, यह जानना है?",
+        "किचन ऑर्डर टिकट और एक्सपो का वास्तविक इंटरफेस देखिए।"
+      ],
+      "keywords": [
+        "Kitchen order workflow",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "story-02",
+      "style": "technical-story",
+      "hook": "QR menu? See the guest journey.",
+      "feature": "Guest and public menu",
+      "shots": [
+        "rpos-guest",
+        "public-home"
+      ],
+      "points": [
+        "Inspect guest ordering setup",
+        "Open restaurant website"
+      ],
+      "voice": [
+        "ग्राहक को मेन्यू कैसे दिखेगा, पहले असली डेमो देखें।",
+        "गेस्ट ऑर्डरिंग सेटअप और रेस्टोरेंट वेबसाइट के पेज उपलब्ध हैं।"
+      ],
+      "keywords": [
+        "Guest and public menu",
+        "DineDesk POS",
+        "restaurant POS billing software",
+        "restaurant management PHP script",
+        "GetXTRA"
+      ]
+    }
+  ],
+  "long": [
+    {
+      "key": "video",
+      "title": "DineDesk POS v10.0.0 Hindi Full Demo | Restaurant Billing, Kitchen KOT, Menu, Stock and Reports",
+      "description": "Genuine native DineDesk POS v10.0.0 screen recording in an isolated fictional restaurant demo: actual restaurant operations, floor, KOT, pricing, billing, inventory and staff pages. Review the hosting, licence and authorized deployment requirements before purchase.",
+      "keywords": [
+        "DineDesk POS",
+        "Restaurant POS software",
+        "Restaurant billing PHP script",
+        "KOT kitchen order",
+        "GetXTRA"
+      ],
+      "intro_voice": "रेस्टोरेंट की टेबल, किचन टिकट, बिलिंग और स्टॉक का रिकॉर्ड कैसे दिखता है? डाइनडेस्क पी ओ एस का वास्तविक सॉफ्टवेयर डेमो देखिए।",
+      "outro_voice": "डाइनडेस्क पी ओ एस, बाय गेट एक्स्ट्रा। खरीदने से पहले वास्तविक डेमो, होस्टिंग और लाइसेंस की जानकारी जरूर देखें।",
+      "chapters": [
+        [
+          "rpos-dashboard",
+          "Open restaurant overview",
+          "रेस्टोरेंट डैशबोर्ड में संचालन की झलक, संबंधित मॉड्यूल और रिकॉर्ड की समीक्षा की जा सकती है।"
+        ],
+        [
+          "rpos-outlets",
+          "Review outlet list",
+          "आउटलेट की सूची में अलग अलग स्थानों के रिकॉर्ड देखिए।"
+        ],
+        [
+          "rpos-brands",
+          "Explore brand records",
+          "ब्रांड के नाम और सेटअप रिकॉर्ड की समीक्षा इस पेज पर करें।"
+        ],
+        [
+          "rpos-orders",
+          "Inspect order register",
+          "ऑर्डर रजिस्टर में दर्ज ऑर्डर और उनकी स्थिति का इंटरफेस देखें।"
+        ],
+        [
+          "rpos-floor",
+          "Open floor overview",
+          "फ्लोर वर्कस्पेस पर रेस्टोरेंट की टेबल का रिकॉर्ड और टेबल स्थिति देख सकते हैं।"
+        ],
+        [
+          "rpos-floor-plan",
+          "Inspect table plan",
+          "टेबल प्लान में बैठने की व्यवस्था का वास्तविक इंटरफेस दिखाई देता है।"
+        ],
+        [
+          "rpos-floor-reservations",
+          "Review reservations",
+          "रिजर्वेशन पेज पर बुकिंग रिकॉर्ड की समीक्षा करें।"
+        ],
+        [
+          "rpos-kitchen",
+          "Open kitchen workspace",
+          "किचन वर्कस्पेस में खाना तैयार करने वाले संचालन से जुड़े रिकॉर्ड देखें।"
+        ],
+        [
+          "rpos-kitchen-kots",
+          "Review kitchen order tickets",
+          "किचन ऑर्डर टिकट की सूची से टिकट के रिकॉर्ड की समीक्षा कीजिए।"
+        ],
+        [
+          "rpos-kitchen-expo",
+          "Inspect expo workspace",
+          "एक्सपो या पास का इंटरफेस किचन वर्कफ्लो देखने के लिए है।"
+        ],
+        [
+          "rpos-kitchen-timings",
+          "Check kitchen timings",
+          "किचन टाइमिंग पेज पर तैयारी के समय से जुड़े रिकॉर्ड दिखाई देते हैं।"
+        ],
+        [
+          "rpos-menu",
+          "Open menu catalogue",
+          "मेन्यू कैटलॉग पर खाने के आइटम की वास्तविक सूची का डेमो है।"
+        ],
+        [
+          "rpos-menu-addons",
+          "Review add-on options",
+          "ऐड ऑन और निर्देश वाले पेज पर मेन्यू के अतिरिक्त विकल्प देखें।"
+        ],
+        [
+          "rpos-menu-menus",
+          "Inspect menu groups",
+          "मेन्यू ग्रुप और समय के विकल्प की समीक्षा इस वर्कस्पेस में करें।"
+        ],
+        [
+          "rpos-menu-86",
+          "See availability page",
+          "आइटम उपलब्धता या आउट ऑफ स्टॉक रिकॉर्ड का पेज यहां है।"
+        ],
+        [
+          "rpos-bills",
+          "Review bills list",
+          "बिलों की सूची में दर्ज बिल और संबंधित रिकॉर्ड की समीक्षा करें।"
+        ],
+        [
+          "rpos-payments",
+          "Inspect payment records",
+          "पेमेंट रिकॉर्ड का वास्तविक इंटरफेस है, लाइव भुगतान इस डेमो में नहीं होता।"
+        ],
+        [
+          "rpos-cash",
+          "Open cash workspace",
+          "कैश और डे एंड पेज पर कैश वर्कस्पेस के रिकॉर्ड देखिए।"
+        ],
+        [
+          "rpos-accounts",
+          "View account records",
+          "अकाउंट और गिफ्ट कार्ड के पेज में उपलब्ध रिकॉर्ड का वास्तविक डेमो देखें।"
+        ],
+        [
+          "rpos-pricing-books",
+          "Open price books",
+          "प्राइस बुक में मेन्यू की कीमतों से संबंधित कॉन्फिगरेशन दिखाई देती है।"
+        ],
+        [
+          "rpos-pricing-check",
+          "Check pricing workspace",
+          "प्राइसिंग चेक पेज की मदद से उपलब्ध सेटअप विकल्प देखें।"
+        ],
+        [
+          "rpos-tax",
+          "Inspect tax setup",
+          "जी एस टी सेटअप पेज का डेमो है, अपनी टैक्स जरूरत विशेषज्ञ से जांचें।"
+        ],
+        [
+          "rpos-tax-returns",
+          "Explore returns page",
+          "टैक्स रिटर्न वर्कस्पेस के रिकॉर्ड यहां दिखते हैं, यह टैक्स सलाह नहीं है।"
+        ],
+        [
+          "rpos-stock",
+          "Open stock overview",
+          "स्टॉक डैशबोर्ड पर सामग्री और स्टॉक रिकॉर्ड की झलक दिखाई देती है।"
+        ],
+        [
+          "rpos-stock-ingredients",
+          "Review ingredient list",
+          "इंग्रीडिएंट पेज में रेस्टोरेंट की सामग्री की सूची देखिए।"
+        ],
+        [
+          "rpos-stock-counts",
+          "Show stock counts",
+          "स्टॉक काउंट पेज पर दर्ज गिनती के रिकॉर्ड की समीक्षा करें।"
+        ],
+        [
+          "rpos-stock-variance",
+          "Inspect variance records",
+          "स्टॉक वैरिएंस रिपोर्ट का यह वास्तविक इंटरफेस है।"
+        ],
+        [
+          "rpos-stock-recipes",
+          "Open recipe workspace",
+          "रेसिपी पेज पर व्यंजन से जुड़े सामग्री रिकॉर्ड देखें।"
+        ],
+        [
+          "rpos-stock-costing",
+          "Inspect food costing",
+          "फूड कॉस्टिंग पेज की वास्तविक रिपोर्ट और रिकॉर्ड दिखाई देते हैं।"
+        ],
+        [
+          "rpos-smart-menu",
+          "Explore menu analysis",
+          "मेन्यू एनालिसिस का डेमो देखें, इसे वास्तविक परिणाम की गारंटी न समझें।"
+        ],
+        [
+          "rpos-stock-suppliers",
+          "Inspect supplier directory",
+          "सप्लायर डायरेक्टरी में विक्रेताओं के सैंपल रिकॉर्ड देख सकते हैं।"
+        ],
+        [
+          "rpos-stock-purchases",
+          "Open purchases",
+          "परचेज वर्कस्पेस में खरीद से जुड़े दर्ज रिकॉर्ड देखें।"
+        ],
+        [
+          "rpos-stock-payables",
+          "Review payables",
+          "पेएबल रिकॉर्ड के लिए अलग सूची और वर्कस्पेस दिया गया है।"
+        ],
+        [
+          "rpos-stock-transfers",
+          "Check central kitchen transfers",
+          "स्टॉक ट्रांसफर के दर्ज रिकॉर्ड की समीक्षा का वास्तविक पेज है।"
+        ],
+        [
+          "rpos-customers",
+          "Open customer directory",
+          "कस्टमर डायरेक्टरी में केवल काल्पनिक डेमो ग्राहक रिकॉर्ड दिख रहे हैं।"
+        ],
+        [
+          "rpos-loyalty",
+          "Inspect loyalty workspace",
+          "लॉयल्टी वर्कस्पेस के विकल्प और सैंपल रिकॉर्ड इस पेज पर हैं।"
+        ],
+        [
+          "rpos-campaigns",
+          "Review campaigns",
+          "कैम्पेन रिकॉर्ड का वास्तविक पेज, डेमो कोई संदेश नहीं भेजता।"
+        ],
+        [
+          "rpos-work-performance",
+          "Explore staff performance",
+          "स्टाफ परफॉर्मेंस के सैंपल रिकॉर्ड की समीक्षा करें।"
+        ]
+      ]
+    },
+    {
+      "key": "video-02",
+      "title": "DineDesk POS v10.0.0 Hindi Fresh Installation | PHP, MySQL, Licence and Admin Dashboard",
+      "description": "Actual fresh installation in an isolated local DineDesk POS v10.0.0 demo. PHP requirements, MariaDB connection, site and owner, optional email, licence, completion and real admin login. Production requires a valid purchased licence.",
+      "keywords": [
+        "DineDesk POS",
+        "Restaurant POS installation",
+        "PHP MariaDB installation",
+        "GetXTRA"
+      ],
+      "intro_voice": "अपने सर्वर पर रेस्टोरेंट पी ओ एस सॉफ्टवेयर कैसे इंस्टॉल करें? डाइनडेस्क पी ओ एस की वास्तविक इंस्टॉलेशन प्रक्रिया देखते हैं।",
+      "outro_voice": "गेट एक्स्ट्रा पर डाइनडेस्क पी ओ एस का डेमो और खरीदार गाइड देखें।",
+      "chapters": [
+        [
+          "install-requirements",
+          "Hosting requirements",
+          "पी एच पी और जरूरी एक्सटेंशन की जांच करें।"
+        ],
+        [
+          "install-database",
+          "Database connection",
+          "इस डेमो के लिए अलग नया डेटाबेस कॉन्फिगर किया जा रहा है।"
+        ],
+        [
+          "install-site",
+          "Restaurant site and owner",
+          "साइट की जानकारी, भाषा और डेमो मोड चुनें।"
+        ],
+        [
+          "install-mail",
+          "Optional email settings",
+          "मेल सेटअप बाद में भी किया जा सकता है।"
+        ],
+        [
+          "install-licence",
+          "Local demo licence",
+          "लाइव साइट के लिए वैध खरीदा हुआ लाइसेंस इस्तेमाल करें।"
+        ],
+        [
+          "install-done",
+          "Installation complete",
+          "इंस्टॉलेशन का वास्तविक पूरा होने वाला पेज देखें।"
+        ],
+        [
+          "install-login",
+          "Admin sign-in",
+          "अपने अधिकृत एडमिन अकाउंट से लॉग इन करें।"
+        ],
+        [
+          "install-first-dashboard",
+          "First dashboard",
+          "अब वास्तविक डाइनडेस्क डैशबोर्ड खुल गया है।"
+        ]
+      ]
+    }
+  ],
+  "pack": {
+    "version": 1,
+    "folder": "restaurant-pos-system",
+    "items": [
+      {
+        "no": 1,
+        "key": "video",
+        "kind": "video",
+        "feature": "DineDesk POS v10.0.0 Hindi Full Demo | Restaurant Billing, Kitchen KOT, Menu, Stock and Reports"
+      },
+      {
+        "no": 2,
+        "key": "short-01",
+        "kind": "short",
+        "feature": "Restaurant operations"
+      },
+      {
+        "no": 3,
+        "key": "short-02",
+        "kind": "short",
+        "feature": "Bills and payments"
+      },
+      {
+        "no": 4,
+        "key": "reel-01",
+        "kind": "reel",
+        "feature": "Restaurant operations"
+      },
+      {
+        "no": 5,
+        "key": "reel-02",
+        "kind": "reel",
+        "feature": "Tables and reservations"
+      },
+      {
+        "no": 6,
+        "key": "reel-03",
+        "kind": "reel",
+        "feature": "Kitchen order workflow"
+      },
+      {
+        "no": 7,
+        "key": "reel-04",
+        "kind": "reel",
+        "feature": "Menu and availability"
+      },
+      {
+        "no": 8,
+        "key": "reel-05",
+        "kind": "reel",
+        "feature": "Bills and payments"
+      },
+      {
+        "no": 9,
+        "key": "reel-06",
+        "kind": "reel",
+        "feature": "Pricing and tax"
+      },
+      {
+        "no": 10,
+        "key": "reel-07",
+        "kind": "reel",
+        "feature": "Ingredients and inventory"
+      },
+      {
+        "no": 11,
+        "key": "reel-08",
+        "kind": "reel",
+        "feature": "Recipe and food costing"
+      },
+      {
+        "no": 12,
+        "key": "post-01",
+        "kind": "post",
+        "feature": "Restaurant operations field guide"
+      },
+      {
+        "no": 13,
+        "key": "post-02",
+        "kind": "post",
+        "feature": "Tables and reservations field guide"
+      },
+      {
+        "no": 14,
+        "key": "post-03",
+        "kind": "post",
+        "feature": "Kitchen order workflow field guide"
+      },
+      {
+        "no": 15,
+        "key": "post-04",
+        "kind": "post",
+        "feature": "Menu and availability field guide"
+      },
+      {
+        "no": 16,
+        "key": "post-05",
+        "kind": "post",
+        "feature": "Bills and payments field guide"
+      },
+      {
+        "no": 17,
+        "key": "post-06",
+        "kind": "post",
+        "feature": "Pricing and tax field guide"
+      },
+      {
+        "no": 18,
+        "key": "post-07",
+        "kind": "post",
+        "feature": "Ingredients and inventory field guide"
+      },
+      {
+        "no": 19,
+        "key": "post-08",
+        "kind": "post",
+        "feature": "Recipe and food costing field guide"
+      },
+      {
+        "no": 20,
+        "key": "video-02",
+        "kind": "video",
+        "feature": "DineDesk POS v10.0.0 Hindi Fresh Installation | PHP, MySQL, Licence and Admin Dashboard"
+      },
+      {
+        "no": 21,
+        "key": "reel-09",
+        "kind": "reel",
+        "feature": "Purchasing and suppliers"
+      },
+      {
+        "no": 22,
+        "key": "reel-10",
+        "kind": "reel",
+        "feature": "Customers and loyalty"
+      },
+      {
+        "no": 23,
+        "key": "reel-11",
+        "kind": "reel",
+        "feature": "Staff and shift records"
+      },
+      {
+        "no": 24,
+        "key": "reel-12",
+        "kind": "reel",
+        "feature": "Devices and offline records"
+      },
+      {
+        "no": 25,
+        "key": "reel-13",
+        "kind": "reel",
+        "feature": "Delivery and order channels"
+      },
+      {
+        "no": 26,
+        "key": "reel-14",
+        "kind": "reel",
+        "feature": "Guest and public menu"
+      },
+      {
+        "no": 27,
+        "key": "reel-15",
+        "kind": "reel",
+        "feature": "Restaurant reporting"
+      },
+      {
+        "no": 28,
+        "key": "reel-16",
+        "kind": "reel",
+        "feature": "Prep and planning"
+      },
+      {
+        "no": 29,
+        "key": "post-09",
+        "kind": "post",
+        "feature": "Purchasing and suppliers field guide"
+      },
+      {
+        "no": 30,
+        "key": "post-10",
+        "kind": "post",
+        "feature": "Customers and loyalty field guide"
+      },
+      {
+        "no": 31,
+        "key": "post-11",
+        "kind": "post",
+        "feature": "Staff and shift records field guide"
+      },
+      {
+        "no": 32,
+        "key": "post-12",
+        "kind": "post",
+        "feature": "Devices and offline records field guide"
+      },
+      {
+        "no": 33,
+        "key": "post-13",
+        "kind": "post",
+        "feature": "Delivery and order channels field guide"
+      },
+      {
+        "no": 34,
+        "key": "post-14",
+        "kind": "post",
+        "feature": "Guest and public menu field guide"
+      },
+      {
+        "no": 35,
+        "key": "post-15",
+        "kind": "post",
+        "feature": "Restaurant reporting field guide"
+      },
+      {
+        "no": 36,
+        "key": "post-16",
+        "kind": "post",
+        "feature": "Prep and planning field guide"
+      },
+      {
+        "no": 37,
+        "key": "story-01",
+        "kind": "story",
+        "feature": "Kitchen order workflow"
+      },
+      {
+        "no": 38,
+        "key": "story-02",
+        "kind": "story",
+        "feature": "Guest and public menu"
+      }
+    ]
+  }
+}
