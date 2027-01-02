@@ -1,0 +1,25 @@
+name: EduNova kinetic preview voice
+on:
+  push:
+    branches: [concept/edunova-kinetic-20270102]
+    paths:
+      - 'concept/edunova-kinetic/**'
+      - '.github/workflows/edunova-kinetic-voice.yml'
+permissions:
+  contents: read
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install edge-tts
+      - run: python concept/edunova-kinetic/voice.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: edunova-kinetic-voice
+          path: out-edunova-kinetic/
+          retention-days: 7
