@@ -1,6 +1,6 @@
 from pathlib import Path
 import json,hashlib,subprocess, numpy as np
-p=Path('out/Royal-Counsel-Reference-Style-Reel.mp4');j=json.loads(Path('out/ffprobe.json').read_text());v=next(s for s in j['streams'] if s['codec_type']=='video');a=next(s for s in j['streams'] if s['codec_type']=='audio')
+p=Path('out/Royal-Counsel-Reference-Style-Short.mp4');j=json.loads(Path('out/ffprobe.json').read_text());v=next(s for s in j['streams'] if s['codec_type']=='video');a=next(s for s in j['streams'] if s['codec_type']=='audio')
 t=json.loads(Path('audio/timeline.json').read_text());dur=sum(x['frames'] for x in t)/30
 assert (v['width'],v['height'],v['r_frame_rate'])==(1080,1920,'30/1') and a['codec_name']=='aac' and abs(float(j['format']['duration'])-dur)<.15
 def pcm(f):return np.frombuffer(subprocess.check_output(['ffmpeg','-v','error','-i',str(f),'-vn','-ac','1','-ar','16000','-f','s16le','-']),dtype='<i2').astype(np.float32)/32768

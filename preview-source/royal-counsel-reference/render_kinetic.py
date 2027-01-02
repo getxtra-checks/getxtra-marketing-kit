@@ -132,8 +132,8 @@ def hook(d,t,s,p):
 def messages(d,t,s,p):
  row(d,t,.65,635,'phone','Client call','Matter record needed',p,'NOW')
  row(d,t,1.8,790,'clock','Search in progress','Calendar in another place',p,'WAIT',p['warm'])
- row(d,t,3.0,945,'file','Records scattered','Files, tasks and notes',p,'GAP',p['red'])
- a=reveal(t,3.9,.6);rr(d,(95,1125,985,1225),20,p['deep'],a,p['line'],2)
+ row(d,t,1.95,945,'file','Records scattered','Files, tasks and notes',p,'GAP',p['red'])
+ a=reveal(t,2.6,.48);rr(d,(95,1125,985,1225),20,p['deep'],a,p['line'],2)
  tx(d,540,1175,'Scattered records slow down office work.',29,p['fg'],True,a=a,limit=830)
 def inbox(d,t,s,p):
  # incoming conversations converge into a conceptual team inbox.
@@ -167,11 +167,11 @@ def reply(d,t,s,p):
 def rule(d,t,s,p):
  a=reveal(t,.65,.5);panel(d,95,640+24*(1-a),890,150,p,a)
  circle_icon(d,174,715+24*(1-a),'calendar',p,a,48);tx(d,245,692+24*(1-a),'Office calendar',34,p['muted'],False,anchor='lm',a=a);tx(d,245,747+24*(1-a),'Review planned work',49,p['fg'],True,anchor='lm',a=a)
- z=reveal(t,1.83,.58);ln(d,[(540,795),(540,869)],p['accent'],4,z);icon(d,'arrow',540,845,24,p['accent'],z) if False else None
+ z=reveal(t,1.25,.45);ln(d,[(540,795),(540,869)],p['accent'],4,z);icon(d,'arrow',540,845,24,p['accent'],z) if False else None
  panel(d,180,870+25*(1-z),720,154,p,z,True);circle_icon(d,265,947+25*(1-z),'bolt',p,z,47);tx(d,342,923+25*(1-z),'Reminder workspace',40,p['fg'],True,anchor='lm',a=z);tx(d,342,980+25*(1-z),'Review reminder record',28,p['muted'],False,anchor='lm',a=z)
- b=reveal(t,4.58,.65);ln(d,[(540,1030),(540,1090)],p['accent'],4,b);panel(d,95,1101+25*(1-b),890,150,p,b)
+ b=reveal(t,2.70,.50);ln(d,[(540,1030),(540,1090)],p['accent'],4,b);panel(d,95,1101+25*(1-b),890,150,p,b)
  circle_icon(d,174,1175+25*(1-b),'check',p,b,46);tx(d,245,1154+25*(1-b),'Task board',41,p['fg'],True,anchor='lm',a=b);tx(d,245,1208+25*(1-b),'Review office tasks',29,p['muted'],False,anchor='lm',a=b)
- tracked(d,540,1315,'ILLUSTRATIVE OFFICE WORKFLOW',22,p['muted'],reveal(t,4.5,.5),3)
+ tracked(d,540,1315,'ILLUSTRATIVE OFFICE WORKFLOW',22,p['muted'],reveal(t,2.65,.5),3)
 def contacts(d,t,s,p):
  for i,(n,sub) in enumerate([('Client intake','Example client record'),('Bill register','Example billing record'),('Receipt record','Example payment record')]):
   a=reveal(t,.5+.48*i,.55);y=625+i*170+28*(1-a)
@@ -198,18 +198,15 @@ def cta(d,t,s,p):
  tx(d,150,1114+25*(1-b),typed,50,p['fg'],True,anchor='lm',a=b,mono=True)
  if int(t*2.5)%2==0 and typed!='GETXTRA':ln(d,[(154+len(typed)*32,1084+25*(1-b)),(154+len(typed)*32,1147+25*(1-b))],p['accent'],4,b)
  rr(d,(765,1080+25*(1-b),955,1149+25*(1-b)),16,p['accent'],b);tx(d,860,1114+25*(1-b),'Post →',29,(255,255,255),True,a=b)
- c=reveal(t,3.0,.5);rr(d,(280,1210,800,1272),24,p['deep'],c,p['line'],2);tx(d,540,1241,'✓  Software demo • Not legal advice',24,p['accent'],True,a=c)
+ c=reveal(t,3.0,.5);rr(d,(280,1210,800,1272),24,p['deep'],c,p['line'],2);tx(d,540,1241,'✓  Source code • Software demo',24,p['accent'],True,a=c)
 SCENES={'hook':hook,'messages':messages,'inbox':inbox,'reply':reply,'rule':rule,'contacts':contacts,'ownership':ownership,'cta':cta}
 # Roman Hindi caption phrases are word-timed using actual TTS offsets.
 CAPS={
- 'hook':[(0,'Client phone par hai','Client'),(5,'aur aap case file dhoondh rahe hain?','case file')],
- 'messages':[(0,'Calendar, files aur office kaam','Calendar'),(7,'alag jagah hon to waqt lagta hai.','waqt')],
- 'inbox':[(0,'Royal Counsel mein matter, client','Royal Counsel'),(6,'aur document records ka workspace.','workspace')],
- 'reply':[(0,'Matter register kholo','Matter register'),(4,'related records aur documents dekho.','documents')],
- 'rule':[(0,'Office calendar, reminders','calendar'),(5,'aur task board se kaam dekho.','task board')],
- 'contacts':[(0,'Client intake, bills','Client intake'),(5,'aur receipt records organised rakho.','receipt')],
- 'ownership':[(0,'Royal Counsel: law firm software','Royal Counsel'),(6,'poore source code ke saath.','source code')],
- 'cta':[(0,'Asli software demo dekhna hai?','demo'),(6,'GETXTRA comment karo.','GETXTRA')],
+ 'hook':[(0,'Client ka call aaya.','Client'),(4,'Case file kahan hai?','case file')],
+ 'messages':[(0,'Bikhre records dhoondhne mein','records'),(4,'waqt lagta hai.','waqt')],
+ 'inbox':[(0,'Royal Counsel mein matter, client','Royal Counsel'),(6,'aur document ka workspace dekho.','workspace')],
+ 'rule':[(0,'Office calendar, reminder','calendar'),(5,'aur task ka record dekho.','task')],
+ 'cta':[(0,'Source code ke saath asli demo?','source code'),(7,'GETXTRA comment karo.','GETXTRA')],
 }
 
 def caption(d,s,t,p):
@@ -279,13 +276,13 @@ mix=audio+fx;peak=float(np.max(np.abs(mix)));assert peak<.99
 print('SFX QA',json.dumps({'types':['whoosh','pop','cta-hit'],'music_added':False,'voice_pcm_correlation':float(np.corrcoef(audio,mix)[0,1]),'effect_rms':float(np.sqrt(np.mean(fx*fx))),'peak':peak}),flush=True)
 audio=mix
 with wave.open(str(O/'mix.wav'),'wb') as w:w.setnchannels(1);w.setsampwidth(2);w.setframerate(sr);w.writeframes((np.clip(audio,-.99,.99)*32767).astype('<i2').tobytes())
-f=O/'Royal-Counsel-Reference-Style-Reel.mp4'
+f=O/'Royal-Counsel-Reference-Style-Short.mp4'
 cmd=['ffmpeg','-hide_banner','-loglevel','error','-y','-threads','5','-f','rawvideo','-pixel_format','rgb24','-video_size',f'{W}x{H}','-framerate',str(FPS),'-i','pipe:0','-i',str(O/'mix.wav'),'-c:v','libx264','-threads','6','-preset','veryfast','-crf','19','-maxrate','2200k','-bufsize','4400k','-pix_fmt','yuv420p','-c:a','aac','-b:a','96k','-movflags','+faststart','-shortest',str(f)]
 p=subprocess.Popen(cmd,stdin=subprocess.PIPE)
 for i in range(TOTAL):
  p.stdin.write(render_frame(i/FPS).tobytes())
  if i%150==0:print('FRAME',i,'/',TOTAL,flush=True)
 p.stdin.close();assert p.wait()==0
-render_frame(.95).save(O/'Royal-Counsel-Reference-Style-Cover.jpg',quality=95,subsampling=0)
+render_frame(.95).save(O/'Royal-Counsel-Short-Cover.jpg',quality=95,subsampling=0)
 print('EXPORT',f.name,f.stat().st_size,DURATION,flush=True)
 
