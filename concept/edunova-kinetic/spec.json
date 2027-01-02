@@ -1,0 +1,74 @@
+[
+  {
+    "id": "01",
+    "speaker": "narrator",
+    "scene": "hook",
+    "head": "Fees ka hisab?",
+    "accent": "Register se?",
+    "kicker": "SCHOOL ADMIN",
+    "text": "स्कूल की फीस, अटेंडेंस और रिजल्ट तीन अलग रजिस्टर में?"
+  },
+  {
+    "id": "02",
+    "speaker": "narrator",
+    "scene": "register",
+    "head": "Ek school.",
+    "accent": "Kitne registers?",
+    "kicker": "THE DAILY WORK",
+    "text": "हर दिन नया रिकॉर्ड ढूँढने में समय निकल जाता है।"
+  },
+  {
+    "id": "03",
+    "speaker": "narrator",
+    "scene": "admission",
+    "head": "Admission se",
+    "accent": "student profile tak.",
+    "kicker": "STUDENT RECORDS",
+    "text": "एड्यूनोवा ई आर पी में एडमिशन और छात्र की पूरी जानकारी एक जगह रखो।"
+  },
+  {
+    "id": "04",
+    "speaker": "narrator",
+    "scene": "attendance",
+    "head": "Class-wise",
+    "accent": "attendance.",
+    "kicker": "DAILY REGISTER",
+    "text": "क्लास और सेक्शन चुनो, रोज़ की अटेंडेंस दर्ज करो।"
+  },
+  {
+    "id": "05",
+    "speaker": "narrator",
+    "scene": "fees",
+    "head": "Fees due se",
+    "accent": "receipt tak.",
+    "kicker": "FEE MANAGEMENT",
+    "text": "फीस की देनदारी देखो, पेमेंट दर्ज करो और रसीद निकालो।"
+  },
+  {
+    "id": "06",
+    "speaker": "narrator",
+    "scene": "results",
+    "head": "Marks se",
+    "accent": "report card.",
+    "kicker": "EXAM RESULTS",
+    "text": "परीक्षा के अंक भरकर रिपोर्ट कार्ड तैयार करो और पोर्टल पर प्रकाशित करो।"
+  },
+  {
+    "id": "07",
+    "speaker": "narrator",
+    "scene": "portal",
+    "head": "Parents ke liye",
+    "accent": "phone par update.",
+    "kicker": "PARENT PORTAL",
+    "text": "पैरेंट पोर्टल में फीस, अटेंडेंस और रिजल्ट देख सकते हैं।"
+  },
+  {
+    "id": "08",
+    "speaker": "narrator",
+    "scene": "cta",
+    "head": "Apne school ka",
+    "accent": "real demo dekho.",
+    "kicker": "EDUNOVA ERP BY GETXTRA",
+    "text": "एड्यूनोवा ई आर पी, पूरे सोर्स कोड के साथ। असली डेमो के लिए गेट एक्स्ट्रा पर जाओ।"
+  }
+]
