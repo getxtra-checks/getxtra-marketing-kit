@@ -408,7 +408,7 @@
     {
       "key": "reel-15",
       "style": "decision-matrix",
-      "hook": "CRM kharidne se pehle...",
+      "hook": "CRM kharidne se pehle? 3 checks.",
       "feature": "Buyer checklist before choosing CRM",
       "shots": [
         "inbox",
