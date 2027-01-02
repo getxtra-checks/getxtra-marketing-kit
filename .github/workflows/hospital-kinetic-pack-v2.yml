@@ -1,4 +1,4 @@
-name: Hospital Care Pro consolidated caption and media QA recovery
+name: Hospital Care Pro final QA with lossless picture transfer
 on:
   push:
     branches: [rebuild/hospital-care-pro-kinetic-20270102]
@@ -48,13 +48,41 @@ jobs:
               f.write_text(json.dumps(j,ensure_ascii=False,indent=2))
           print('PASS exact Hospital Care Pro brand in all captions')
           PY
+      - name: Preserve exact picture and optimize long speech for transfer
+        run: |
+          python - <<'PY'
+          import subprocess as sp, pathlib as pl, json, hashlib, numpy as np
+          p=pl.Path('staging-output/youtube-videos/hospital-management-system/hospital-management-system.mp4')
+          old=p.with_name('original-transfer-check.mp4')
+          def sha(f):return hashlib.sha256(f.read_bytes()).hexdigest()
+          def video_sha(f):
+           return hashlib.sha256(sp.check_output(['ffmpeg','-v','error','-i',str(f),'-map','0:v:0','-c','copy','-bsf:v','h264_mp4toannexb','-f','h264','-'])).hexdigest()
+          def probe(f):
+           return json.loads(sp.check_output(['ffprobe','-v','error','-show_format','-show_streams','-of','json',str(f)]))
+          def pcm(f):
+           return np.frombuffer(sp.check_output(['ffmpeg','-v','error','-i',str(f),'-vn','-ac','1','-ar','16000','-f','s16le','-']),dtype='<i2').astype(np.float32)/32768
+          assert p.stat().st_size>10400000, p.stat().st_size
+          p.rename(old);orig=probe(old);source=sha(old);vs=video_sha(old)
+          sp.run(['ffmpeg','-v','error','-y','-i',str(old),'-map','0:v:0','-map','0:a:0','-c:v','copy','-c:a','aac','-ac','1','-b:a','64k','-movflags','+faststart',str(p)],check=True)
+          new=probe(p);a=pcm(old);b=pcm(p);n=min(len(a),len(b));a=a[:n];b=b[:n]
+          corr=float(np.corrcoef(a,b)[0,1]);peak=float(np.max(np.abs(b)));rms=float(np.sqrt(np.mean(b*b)))
+          assert p.stat().st_size<10400000,(p.stat().st_size,old.stat().st_size)
+          assert vs==video_sha(p),'video stream changed'
+          assert abs(float(orig['format']['duration'])-float(new['format']['duration']))<.12
+          assert corr>.98 and peak<.9999 and rms>.01,(corr,peak,rms)
+          sp.run(['ffmpeg','-v','error','-xerror','-i',str(p),'-f','null','-'],check=True)
+          proof={'source_sha256':source,'final_sha256':sha(p),'source_bytes':old.stat().st_size,'final_bytes':p.stat().st_size,'video_stream_sha256':vs,'video_stream_unchanged':True,'audio_voice_pcm_correlation':corr,'peak':peak,'rms':rms,'audio_only_optimization':'AAC speech mono, 64 kbps; no added or substituted voice/music','duration_unchanged':True}
+          pl.Path('transfer-qa.json').write_text(json.dumps(proof,indent=2))
+          old.unlink()
+          print('PASS transfer-only audio optimization, exact video',proof,flush=True)
+          PY
       - name: Add verified original nonmusical effects to all reels and shorts
         run: |
           python rebuild/shared/kinetic_sfx.py staging-output hospital-management-system sfx-patch
           cp -a sfx-patch/instagram/. staging-output/instagram/
           cp -a sfx-patch/yt-shorts/. staging-output/yt-shorts/
       - run: python rebuild/hospital-care-pro/qa.py
-      - run: cp sfx-patch/sfx-qa.json staging-output/sfx-qa.json
+      - run: cp sfx-patch/sfx-qa.json staging-output/sfx-qa.json && cp transfer-qa.json staging-output/transfer-qa.json
       - uses: actions/upload-artifact@v4
         with:
           name: hospital-care-pro-kinetic-38-items-staging
