@@ -1,0 +1,1804 @@
+{
+  "brand": "FitDesk Pro",
+  "by": "GetXTRA",
+  "version": "10.0.0",
+  "folder": "gym-management-fitness-system",
+  "palette": {
+    "dark": "#0A0A0A",
+    "surface": "#202323",
+    "mint": "#A3E635",
+    "accent": "#EF4444",
+    "white": "#F4F5F0"
+  },
+  "voice": "hi-IN-MadhurNeural",
+  "source": {
+    "version": "10.0.0",
+    "archive_sha256": "2ae8b17ca7027eb7aeb192468bc9ee69190b2a9b4fc792e349fbe5be8ad4c728",
+    "source_run": 52948614633,
+    "local_runtime": "PHP 8.4.29 MariaDB 11.8.9",
+    "synthetic_demo": true
+  },
+  "disclosure": {
+    "visible": "AI-ASSISTED / REAL PRODUCT UI",
+    "caption": "AI-generated narration and original conceptual motion graphics. Actual software UI and fictional gym demo records only where shown."
+  },
+  "reels": [
+    {
+      "key": "reel-01",
+      "style": "cinematic-urgency",
+      "hook": "Gym busy? Member list sorted.",
+      "feature": "Member directory and onboarding",
+      "shots": [
+        "gym-dashboard",
+        "members",
+        "members-new",
+        "memberships"
+      ],
+      "points": [
+        "Review gym overview",
+        "Find member details",
+        "Open a new member form",
+        "Review membership status"
+      ],
+      "voice": [
+        "जिम में भीड़ है और मेंबर की जानकारी ढूंढने में समय जा रहा है?",
+        "फिटडेस्क प्रो में मेंबर लिस्ट और नया मेंबर फॉर्म देखिए।",
+        "मेंबरशिप की स्थिति उसी वर्कस्पेस में देख सकते हैं।"
+      ],
+      "keywords": [
+        "membership desk",
+        "FitDesk Pro",
+        "gym fitness management software",
+        "gym membership PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-02",
+      "style": "technical-blueprint",
+      "hook": "Plan expire? Renewal ready.",
+      "feature": "Plans and membership renewals",
+      "shots": [
+        "plans",
+        "memberships",
+        "memberships-renewals",
+        "offers"
+      ],
+      "points": [
+        "Review plans",
+        "Check active memberships",
+        "Review renewal list",
+        "Explore offers"
+      ],
+      "voice": [
+        "मेंबरशिप की तारीख निकलने से पहले रिन्यूअल लिस्ट देखिए।",
+        "प्लान और सदस्यता का रिकॉर्ड अलग मॉड्यूल में है।",
+        "ऑफर और रिन्यूअल की समीक्षा करके अगला कदम तय करें।"
+      ],
+      "keywords": [
+        "membership plans",
+        "FitDesk Pro",
+        "gym fitness management software",
+        "gym membership PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-03",
+      "style": "day-in-the-life",
+      "hook": "Entry ka rush? Check the desk.",
+      "feature": "Front-desk check-in",
+      "shots": [
+        "door",
+        "devices",
+        "members",
+        "gym-dashboard"
+      ],
+      "points": [
+        "Open door dashboard",
+        "Review configured devices",
+        "Find member information",
+        "Inspect gym overview"
+      ],
+      "voice": [
+        "फ्रंट डेस्क पर एंट्री का रश? हर मेंबर की जानकारी जल्दी चाहिए।",
+        "डोर और डिवाइस के पेज पर मौजूदा सेटअप देखिए।",
+        "असल डेमो में चेक इन से जुड़े रिकॉर्ड और मेंबर लिस्ट खोलें।"
+      ],
+      "keywords": [
+        "front desk",
+        "FitDesk Pro",
+        "gym fitness management software",
+        "gym membership PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-04",
+      "style": "myth-reveal",
+      "hook": "Bill due? See the ledger.",
+      "feature": "Invoices, dues and receipts",
+      "shots": [
+        "billing",
+        "billing-new",
+        "billing-dues",
+        "billing-receipts"
+      ],
+      "points": [
+        "Review invoices",
+        "Open invoice form",
+        "Check dues list",
+        "Review receipts"
+      ],
+      "voice": [
+        "किसका बिल बाकी है और किसकी रसीद बन चुकी है?",
+        "बिलिंग मॉड्यूल में इनवॉइस और बकाया की सूची देखिए।",
+        "रसीद की समीक्षा करें, फिर डेमो में बिलिंग का तरीका समझें।"
+      ],
+      "keywords": [
+        "billing",
+        "FitDesk Pro",
+        "gym fitness management software",
+        "gym membership PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-05",
+      "style": "modular-mosaic",
+      "hook": "Class full? Check the timetable.",
+      "feature": "Class types and timetable",
+      "shots": [
+        "classes",
+        "classes-types",
+        "training-calendar",
+        "public-timetable"
+      ],
+      "points": [
+        "Explore class schedule",
+        "Open class types",
+        "Review training calendar",
+        "View public timetable"
+      ],
+      "voice": [
+        "जिम क्लास का टाइम बदल गया? सही शेड्यूल दिखाइए।",
+        "क्लास टाइप और ट्रेनिंग कैलेंडर का असली इंटरफेस देखिए।",
+        "पब्लिक टाइमटेबल भी डेमो में उपलब्ध है।"
+      ],
+      "keywords": [
+        "classes",
+        "FitDesk Pro",
+        "gym fitness management software",
+        "gym membership PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-06",
+      "style": "brand-reveal",
+      "hook": "PT session? Calendar first.",
+      "feature": "Personal training planning",
+      "shots": [
+        "training",
+        "training-calendar",
+        "classes",
+        "public-trainers"
+      ],
+      "points": [
+        "Review personal training",
+        "Open session calendar",
+        "Inspect classes",
+        "View trainer listing"
+      ],
+      "voice": [
+        "पर्सनल ट्रेनिंग का अगला सेशन कब है?",
+        "ट्रेनिंग पेज और कैलेंडर पर शेड्यूल देखिए।",
+        "ट्रेनर की लिस्ट और क्लास पेज को साथ में समझें।"
+      ],
+      "keywords": [
+        "trainer workflow",
+        "FitDesk Pro",
+        "gym fitness management software",
+        "gym membership PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-07",
+      "style": "analytics-lens",
+      "hook": "Workout plan? Build it clearly.",
+      "feature": "Workout library and templates",
+      "shots": [
+        "fitness",
+        "fitness-library",
+        "fitness-templates",
+        "public-calculator"
+      ],
+      "points": [
+        "Open fitness workspace",
+        "Explore exercise library",
+        "Review workout templates",
+        "Try public calculators"
+      ],
+      "voice": [
+        "हर मेंबर के लिए वर्कआउट प्लान बनाना अलग काम है।",
+        "फिटनेस लाइब्रेरी और टेम्पलेट पेज का डेमो देखिए।",
+        "कैलकुलेटर संकेत देता है, व्यक्तिगत मेडिकल सलाह नहीं।"
+      ],
+      "keywords": [
+        "fitness plans",
+        "FitDesk Pro",
+        "gym fitness management software",
+        "gym membership PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-08",
+      "style": "people-first",
+      "hook": "Enquiry aayi? Follow up.",
+      "feature": "Enquiries and follow-up lists",
+      "shots": [
+        "leads",
+        "leads-follow-ups",
+        "public-join",
+        "gym-dashboard"
+      ],
+      "points": [
+        "Review lead list",
+        "Open follow-up queue",
+        "View public join page",
+        "Inspect gym overview"
+      ],
+      "voice": [
+        "जिम की इन्क्वायरी आई और फॉलो अप रह गया?",
+        "लीड लिस्ट और फॉलो अप पेज पर रिकॉर्ड देखें।",
+        "नया सदस्य जुड़ने का फॉर्म भी डेमो में खुलता है।"
+      ],
+      "keywords": [
+        "sales leads",
+        "FitDesk Pro",
+        "gym fitness management software",
+        "gym membership PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-09",
+      "style": "before-after",
+      "hook": "Stock kahan? Shop view.",
+      "feature": "Gym retail and sales",
+      "shots": [
+        "shop",
+        "shop-items",
+        "shop-sales",
+        "billing"
+      ],
+      "points": [
+        "Explore shop overview",
+        "Inspect item list",
+        "Review sales records",
+        "Open billing"
+      ],
+      "voice": [
+        "जिम की दुकान में कौन सा आइटम है और बिक्री कहाँ दिखती है?",
+        "शॉप के आइटम और सेल्स रिकॉर्ड का वास्तविक डेमो देखें।",
+        "बिलिंग सेक्शन की समीक्षा अलग से कर सकते हैं।"
+      ],
+      "keywords": [
+        "gym shop",
+        "FitDesk Pro",
+        "gym fitness management software",
+        "gym membership PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-10",
+      "style": "developer-inspect",
+      "hook": "Multiple branches? One view.",
+      "feature": "Branch management",
+      "shots": [
+        "branches",
+        "gym-dashboard",
+        "members",
+        "plans"
+      ],
+      "points": [
+        "Review branches",
+        "Open gym dashboard",
+        "Inspect member list",
+        "Review plan options"
+      ],
+      "voice": [
+        "एक से ज्यादा जिम ब्रांच चल रही हैं?",
+        "ब्रांच लिस्ट और जिम डैशबोर्ड पर सेटअप की समीक्षा करें।",
+        "मेंबर और प्लान मॉड्यूल का डेमो देखिए।"
+      ],
+      "keywords": [
+        "branches",
+        "FitDesk Pro",
+        "gym fitness management software",
+        "gym membership PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-11",
+      "style": "checklist-motion",
+      "hook": "Machine issue? Track resources.",
+      "feature": "Equipment and resource operations",
+      "shots": [
+        "ops",
+        "ops-equipment",
+        "ops-resources",
+        "ops-lockers"
+      ],
+      "points": [
+        "Open operations workspace",
+        "Review equipment list",
+        "Inspect resources",
+        "Review lockers"
+      ],
+      "voice": [
+        "जिम मशीन, लॉकर और संसाधन का रिकॉर्ड कहाँ है?",
+        "ऑपरेशंस पेज पर उपकरण और संसाधन की लिस्ट देखिए।",
+        "लॉकर मॉड्यूल में संबंधित रिकॉर्ड की समीक्षा करें।"
+      ],
+      "keywords": [
+        "equipment",
+        "FitDesk Pro",
+        "gym fitness management software",
+        "gym membership PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-12",
+      "style": "buyer-question",
+      "hook": "Members engaged? See campaigns.",
+      "feature": "Member engagement",
+      "shots": [
+        "engage",
+        "engage-campaigns",
+        "rewards",
+        "rewards-leaderboard"
+      ],
+      "points": [
+        "Explore engagement",
+        "Review campaign workspace",
+        "Inspect rewards",
+        "Open leaderboard"
+      ],
+      "voice": [
+        "मेंबर के साथ संपर्क बनाए रखना है?",
+        "एंगेजमेंट और कैंपेन के पेज डेमो में देखिए।",
+        "रिवॉर्ड और लीडरबोर्ड का इंटरफेस भी मौजूद है।"
+      ],
+      "keywords": [
+        "engagement",
+        "FitDesk Pro",
+        "gym fitness management software",
+        "gym membership PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-13",
+      "style": "screen-tour",
+      "hook": "Revenue review? Read reports.",
+      "feature": "Reports and cash records",
+      "shots": [
+        "reports",
+        "cash-day-book",
+        "billing",
+        "reports-gst"
+      ],
+      "points": [
+        "Open gym reports",
+        "Inspect cash day book",
+        "Review billing records",
+        "Review GST fields"
+      ],
+      "voice": [
+        "महीने का हिसाब देखने से पहले रिकॉर्ड की समीक्षा करें।",
+        "जिम रिपोर्ट और कैश डे बुक का असली पेज देखिए।",
+        "जी एस टी फील्ड समीक्षा में मदद करती हैं, खुद से रिटर्न नहीं भरतीं।"
+      ],
+      "keywords": [
+        "reports",
+        "FitDesk Pro",
+        "gym fitness management software",
+        "gym membership PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-14",
+      "style": "precision-zoom",
+      "hook": "Gym challenge? Keep score.",
+      "feature": "Rewards and leaderboard",
+      "shots": [
+        "rewards",
+        "rewards-leaderboard",
+        "engage",
+        "gym-dashboard"
+      ],
+      "points": [
+        "Explore reward workspace",
+        "Review leaderboard",
+        "Inspect engagement options",
+        "View gym overview"
+      ],
+      "voice": [
+        "जिम चैलेंज और रिवॉर्ड को कैसे व्यवस्थित करें?",
+        "फिटडेस्क प्रो में रिवॉर्ड और लीडरबोर्ड का डेमो देखें।",
+        "मेंबर एंगेजमेंट के विकल्प भी जांचें।"
+      ],
+      "keywords": [
+        "rewards",
+        "FitDesk Pro",
+        "gym fitness management software",
+        "gym membership PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-15",
+      "style": "decision-matrix",
+      "hook": "Your gym online? Show it.",
+      "feature": "Public gym website and join",
+      "shots": [
+        "home",
+        "website",
+        "public-trainers",
+        "public-join"
+      ],
+      "points": [
+        "See real gym website",
+        "Review website workspace",
+        "Browse trainer listing",
+        "Open join form"
+      ],
+      "voice": [
+        "जिम की ऑनलाइन पहचान चाहिए?",
+        "असली वेबसाइट और ट्रेनर लिस्ट का डेमो देखिए।",
+        "जुड़ने का फॉर्म और वेबसाइट वर्कस्पेस भी देख सकते हैं।"
+      ],
+      "keywords": [
+        "website",
+        "FitDesk Pro",
+        "gym fitness management software",
+        "gym membership PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-16",
+      "style": "calm-editorial",
+      "hook": "Own the workflow? Run the demo.",
+      "feature": "Self-hosted gym software",
+      "shots": [
+        "dashboard",
+        "gym-dashboard",
+        "members",
+        "billing"
+      ],
+      "points": [
+        "Inspect actual admin dashboard",
+        "Review gym modules",
+        "Inspect member records",
+        "Review billing"
+      ],
+      "voice": [
+        "अपने सर्वर पर जिम मैनेजमेंट सॉफ्टवेयर चाहिए?",
+        "फिटडेस्क प्रो का असली डैशबोर्ड और मेंबर पेज देखें।",
+        "खरीदने से पहले लाइसेंस, होस्टिंग और डेमो की जानकारी जांचें।"
+      ],
+      "keywords": [
+        "ownership",
+        "FitDesk Pro",
+        "gym fitness management software",
+        "gym membership PHP script",
+        "GetXTRA"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "key": "post-01",
+      "style": "editorial",
+      "hook": "Membership desk field guide",
+      "feature": "Member directory and onboarding field guide",
+      "points": [
+        "Review gym overview",
+        "Find member details",
+        "Open a new member form",
+        "Review membership status",
+        "Explore the actual module before buying"
+      ],
+      "shots": [
+        "gym-dashboard",
+        "members",
+        "members-new",
+        "memberships"
+      ],
+      "keywords": [
+        "membership desk",
+        "FitDesk Pro",
+        "gym fitness management software",
+        "gym membership PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "gym-dashboard",
+        "gym-dashboard",
+        "members",
+        "members-new",
+        "memberships",
+        "memberships",
+        "memberships"
+      ],
+      "slide_notes": [
+        "Review gym overview. Actual demo workflow; fictional sample records only.",
+        "Find member details. Actual demo workflow; fictional sample records only.",
+        "Open a new member form. Actual demo workflow; fictional sample records only.",
+        "Review membership status. Actual demo workflow; fictional sample records only.",
+        "Use the live demo to check features and hosting requirements."
+      ]
+    },
+    {
+      "key": "post-02",
+      "style": "blueprint",
+      "hook": "Membership plans field guide",
+      "feature": "Plans and membership renewals field guide",
+      "points": [
+        "Review plans",
+        "Check active memberships",
+        "Review renewal list",
+        "Explore offers",
+        "Explore the actual module before buying"
+      ],
+      "shots": [
+        "plans",
+        "memberships",
+        "memberships-renewals",
+        "offers"
+      ],
+      "keywords": [
+        "membership plans",
+        "FitDesk Pro",
+        "gym fitness management software",
+        "gym membership PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "plans",
+        "plans",
+        "memberships",
+        "memberships-renewals",
+        "offers",
+        "offers",
+        "offers"
+      ],
+      "slide_notes": [
+        "Review plans. Actual demo workflow; fictional sample records only.",
+        "Check active memberships. Actual demo workflow; fictional sample records only.",
+        "Review renewal list. Actual demo workflow; fictional sample records only.",
+        "Explore offers. Actual demo workflow; fictional sample records only.",
+        "Use the live demo to check features and hosting requirements."
+      ]
+    },
+    {
+      "key": "post-03",
+      "style": "timeline",
+      "hook": "Front desk field guide",
+      "feature": "Front-desk check-in field guide",
+      "points": [
+        "Open door dashboard",
+        "Review configured devices",
+        "Find member information",
+        "Inspect gym overview",
+        "Explore the actual module before buying"
+      ],
+      "shots": [
+        "door",
+        "devices",
+        "members",
+        "gym-dashboard"
+      ],
+      "keywords": [
+        "front desk",
+        "FitDesk Pro",
+        "gym fitness management software",
+        "gym membership PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "door",
+        "door",
+        "devices",
+        "members",
+        "gym-dashboard",
+        "gym-dashboard",
+        "gym-dashboard"
+      ],
+      "slide_notes": [
+        "Open door dashboard. Actual demo workflow; fictional sample records only.",
+        "Review configured devices. Actual demo workflow; fictional sample records only.",
+        "Find member information. Actual demo workflow; fictional sample records only.",
+        "Inspect gym overview. Actual demo workflow; fictional sample records only.",
+        "Use the live demo to check features and hosting requirements."
+      ]
+    },
+    {
+      "key": "post-04",
+      "style": "myth",
+      "hook": "Billing field guide",
+      "feature": "Invoices, dues and receipts field guide",
+      "points": [
+        "Review invoices",
+        "Open invoice form",
+        "Check dues list",
+        "Review receipts",
+        "Explore the actual module before buying"
+      ],
+      "shots": [
+        "billing",
+        "billing-new",
+        "billing-dues",
+        "billing-receipts"
+      ],
+      "keywords": [
+        "billing",
+        "FitDesk Pro",
+        "gym fitness management software",
+        "gym membership PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "billing",
+        "billing",
+        "billing-new",
+        "billing-dues",
+        "billing-receipts",
+        "billing-receipts",
+        "billing-receipts"
+      ],
+      "slide_notes": [
+        "Review invoices. Actual demo workflow; fictional sample records only.",
+        "Open invoice form. Actual demo workflow; fictional sample records only.",
+        "Check dues list. Actual demo workflow; fictional sample records only.",
+        "Review receipts. Actual demo workflow; fictional sample records only.",
+        "Use the live demo to check features and hosting requirements."
+      ]
+    },
+    {
+      "key": "post-05",
+      "style": "showcase",
+      "hook": "Classes field guide",
+      "feature": "Class types and timetable field guide",
+      "points": [
+        "Explore class schedule",
+        "Open class types",
+        "Review training calendar",
+        "View public timetable",
+        "Explore the actual module before buying"
+      ],
+      "shots": [
+        "classes",
+        "classes-types",
+        "training-calendar",
+        "public-timetable"
+      ],
+      "keywords": [
+        "classes",
+        "FitDesk Pro",
+        "gym fitness management software",
+        "gym membership PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "classes",
+        "classes",
+        "classes-types",
+        "training-calendar",
+        "public-timetable",
+        "public-timetable",
+        "public-timetable"
+      ],
+      "slide_notes": [
+        "Explore class schedule. Actual demo workflow; fictional sample records only.",
+        "Open class types. Actual demo workflow; fictional sample records only.",
+        "Review training calendar. Actual demo workflow; fictional sample records only.",
+        "View public timetable. Actual demo workflow; fictional sample records only.",
+        "Use the live demo to check features and hosting requirements."
+      ]
+    },
+    {
+      "key": "post-06",
+      "style": "brand",
+      "hook": "Trainer workflow field guide",
+      "feature": "Personal training planning field guide",
+      "points": [
+        "Review personal training",
+        "Open session calendar",
+        "Inspect classes",
+        "View trainer listing",
+        "Explore the actual module before buying"
+      ],
+      "shots": [
+        "training",
+        "training-calendar",
+        "classes",
+        "public-trainers"
+      ],
+      "keywords": [
+        "trainer workflow",
+        "FitDesk Pro",
+        "gym fitness management software",
+        "gym membership PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "training",
+        "training",
+        "training-calendar",
+        "classes",
+        "public-trainers",
+        "public-trainers",
+        "public-trainers"
+      ],
+      "slide_notes": [
+        "Review personal training. Actual demo workflow; fictional sample records only.",
+        "Open session calendar. Actual demo workflow; fictional sample records only.",
+        "Inspect classes. Actual demo workflow; fictional sample records only.",
+        "View trainer listing. Actual demo workflow; fictional sample records only.",
+        "Use the live demo to check features and hosting requirements."
+      ]
+    },
+    {
+      "key": "post-07",
+      "style": "data",
+      "hook": "Fitness plans field guide",
+      "feature": "Workout library and templates field guide",
+      "points": [
+        "Open fitness workspace",
+        "Explore exercise library",
+        "Review workout templates",
+        "Try public calculators",
+        "Explore the actual module before buying"
+      ],
+      "shots": [
+        "fitness",
+        "fitness-library",
+        "fitness-templates",
+        "public-calculator"
+      ],
+      "keywords": [
+        "fitness plans",
+        "FitDesk Pro",
+        "gym fitness management software",
+        "gym membership PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "fitness",
+        "fitness",
+        "fitness-library",
+        "fitness-templates",
+        "public-calculator",
+        "public-calculator",
+        "public-calculator"
+      ],
+      "slide_notes": [
+        "Open fitness workspace. Actual demo workflow; fictional sample records only.",
+        "Explore exercise library. Actual demo workflow; fictional sample records only.",
+        "Review workout templates. Actual demo workflow; fictional sample records only.",
+        "Try public calculators. Actual demo workflow; fictional sample records only.",
+        "Use the live demo to check features and hosting requirements."
+      ]
+    },
+    {
+      "key": "post-08",
+      "style": "calm",
+      "hook": "Sales leads field guide",
+      "feature": "Enquiries and follow-up lists field guide",
+      "points": [
+        "Review lead list",
+        "Open follow-up queue",
+        "View public join page",
+        "Inspect gym overview",
+        "Explore the actual module before buying"
+      ],
+      "shots": [
+        "leads",
+        "leads-follow-ups",
+        "public-join",
+        "gym-dashboard"
+      ],
+      "keywords": [
+        "sales leads",
+        "FitDesk Pro",
+        "gym fitness management software",
+        "gym membership PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "leads",
+        "leads",
+        "leads-follow-ups",
+        "public-join",
+        "gym-dashboard",
+        "gym-dashboard",
+        "gym-dashboard"
+      ],
+      "slide_notes": [
+        "Review lead list. Actual demo workflow; fictional sample records only.",
+        "Open follow-up queue. Actual demo workflow; fictional sample records only.",
+        "View public join page. Actual demo workflow; fictional sample records only.",
+        "Inspect gym overview. Actual demo workflow; fictional sample records only.",
+        "Use the live demo to check features and hosting requirements."
+      ]
+    },
+    {
+      "key": "post-09",
+      "style": "campaign",
+      "hook": "Gym shop field guide",
+      "feature": "Gym retail and sales field guide",
+      "points": [
+        "Explore shop overview",
+        "Inspect item list",
+        "Review sales records",
+        "Open billing",
+        "Explore the actual module before buying"
+      ],
+      "shots": [
+        "shop",
+        "shop-items",
+        "shop-sales",
+        "billing"
+      ],
+      "keywords": [
+        "gym shop",
+        "FitDesk Pro",
+        "gym fitness management software",
+        "gym membership PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "shop",
+        "shop",
+        "shop-items",
+        "shop-sales",
+        "billing",
+        "billing",
+        "billing"
+      ],
+      "slide_notes": [
+        "Explore shop overview. Actual demo workflow; fictional sample records only.",
+        "Inspect item list. Actual demo workflow; fictional sample records only.",
+        "Review sales records. Actual demo workflow; fictional sample records only.",
+        "Open billing. Actual demo workflow; fictional sample records only.",
+        "Use the live demo to check features and hosting requirements."
+      ]
+    },
+    {
+      "key": "post-10",
+      "style": "technical",
+      "hook": "Branches field guide",
+      "feature": "Branch management field guide",
+      "points": [
+        "Review branches",
+        "Open gym dashboard",
+        "Inspect member list",
+        "Review plan options",
+        "Explore the actual module before buying"
+      ],
+      "shots": [
+        "branches",
+        "gym-dashboard",
+        "members",
+        "plans"
+      ],
+      "keywords": [
+        "branches",
+        "FitDesk Pro",
+        "gym fitness management software",
+        "gym membership PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "branches",
+        "branches",
+        "gym-dashboard",
+        "members",
+        "plans",
+        "plans",
+        "plans"
+      ],
+      "slide_notes": [
+        "Review branches. Actual demo workflow; fictional sample records only.",
+        "Open gym dashboard. Actual demo workflow; fictional sample records only.",
+        "Inspect member list. Actual demo workflow; fictional sample records only.",
+        "Review plan options. Actual demo workflow; fictional sample records only.",
+        "Use the live demo to check features and hosting requirements."
+      ]
+    },
+    {
+      "key": "post-11",
+      "style": "checklist",
+      "hook": "Equipment field guide",
+      "feature": "Equipment and resource operations field guide",
+      "points": [
+        "Open operations workspace",
+        "Review equipment list",
+        "Inspect resources",
+        "Review lockers",
+        "Explore the actual module before buying"
+      ],
+      "shots": [
+        "ops",
+        "ops-equipment",
+        "ops-resources",
+        "ops-lockers"
+      ],
+      "keywords": [
+        "equipment",
+        "FitDesk Pro",
+        "gym fitness management software",
+        "gym membership PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "ops",
+        "ops",
+        "ops-equipment",
+        "ops-resources",
+        "ops-lockers",
+        "ops-lockers",
+        "ops-lockers"
+      ],
+      "slide_notes": [
+        "Open operations workspace. Actual demo workflow; fictional sample records only.",
+        "Review equipment list. Actual demo workflow; fictional sample records only.",
+        "Inspect resources. Actual demo workflow; fictional sample records only.",
+        "Review lockers. Actual demo workflow; fictional sample records only.",
+        "Use the live demo to check features and hosting requirements."
+      ]
+    },
+    {
+      "key": "post-12",
+      "style": "faq",
+      "hook": "Engagement field guide",
+      "feature": "Member engagement field guide",
+      "points": [
+        "Explore engagement",
+        "Review campaign workspace",
+        "Inspect rewards",
+        "Open leaderboard",
+        "Explore the actual module before buying"
+      ],
+      "shots": [
+        "engage",
+        "engage-campaigns",
+        "rewards",
+        "rewards-leaderboard"
+      ],
+      "keywords": [
+        "engagement",
+        "FitDesk Pro",
+        "gym fitness management software",
+        "gym membership PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "engage",
+        "engage",
+        "engage-campaigns",
+        "rewards",
+        "rewards-leaderboard",
+        "rewards-leaderboard",
+        "rewards-leaderboard"
+      ],
+      "slide_notes": [
+        "Explore engagement. Actual demo workflow; fictional sample records only.",
+        "Review campaign workspace. Actual demo workflow; fictional sample records only.",
+        "Inspect rewards. Actual demo workflow; fictional sample records only.",
+        "Open leaderboard. Actual demo workflow; fictional sample records only.",
+        "Use the live demo to check features and hosting requirements."
+      ]
+    },
+    {
+      "key": "post-13",
+      "style": "tour",
+      "hook": "Reports field guide",
+      "feature": "Reports and cash records field guide",
+      "points": [
+        "Open gym reports",
+        "Inspect cash day book",
+        "Review billing records",
+        "Review GST fields",
+        "Explore the actual module before buying"
+      ],
+      "shots": [
+        "reports",
+        "cash-day-book",
+        "billing",
+        "reports-gst"
+      ],
+      "keywords": [
+        "reports",
+        "FitDesk Pro",
+        "gym fitness management software",
+        "gym membership PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "reports",
+        "reports",
+        "cash-day-book",
+        "billing",
+        "reports-gst",
+        "reports-gst",
+        "reports-gst"
+      ],
+      "slide_notes": [
+        "Open gym reports. Actual demo workflow; fictional sample records only.",
+        "Inspect cash day book. Actual demo workflow; fictional sample records only.",
+        "Review billing records. Actual demo workflow; fictional sample records only.",
+        "Review GST fields. Actual demo workflow; fictional sample records only.",
+        "Use the live demo to check features and hosting requirements."
+      ]
+    },
+    {
+      "key": "post-14",
+      "style": "tips",
+      "hook": "Rewards field guide",
+      "feature": "Rewards and leaderboard field guide",
+      "points": [
+        "Explore reward workspace",
+        "Review leaderboard",
+        "Inspect engagement options",
+        "View gym overview",
+        "Explore the actual module before buying"
+      ],
+      "shots": [
+        "rewards",
+        "rewards-leaderboard",
+        "engage",
+        "gym-dashboard"
+      ],
+      "keywords": [
+        "rewards",
+        "FitDesk Pro",
+        "gym fitness management software",
+        "gym membership PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "rewards",
+        "rewards",
+        "rewards-leaderboard",
+        "engage",
+        "gym-dashboard",
+        "gym-dashboard",
+        "gym-dashboard"
+      ],
+      "slide_notes": [
+        "Explore reward workspace. Actual demo workflow; fictional sample records only.",
+        "Review leaderboard. Actual demo workflow; fictional sample records only.",
+        "Inspect engagement options. Actual demo workflow; fictional sample records only.",
+        "View gym overview. Actual demo workflow; fictional sample records only.",
+        "Use the live demo to check features and hosting requirements."
+      ]
+    },
+    {
+      "key": "post-15",
+      "style": "decision",
+      "hook": "Website field guide",
+      "feature": "Public gym website and join field guide",
+      "points": [
+        "See real gym website",
+        "Review website workspace",
+        "Browse trainer listing",
+        "Open join form",
+        "Explore the actual module before buying"
+      ],
+      "shots": [
+        "home",
+        "website",
+        "public-trainers",
+        "public-join"
+      ],
+      "keywords": [
+        "website",
+        "FitDesk Pro",
+        "gym fitness management software",
+        "gym membership PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "home",
+        "home",
+        "website",
+        "public-trainers",
+        "public-join",
+        "public-join",
+        "public-join"
+      ],
+      "slide_notes": [
+        "See real gym website. Actual demo workflow; fictional sample records only.",
+        "Review website workspace. Actual demo workflow; fictional sample records only.",
+        "Browse trainer listing. Actual demo workflow; fictional sample records only.",
+        "Open join form. Actual demo workflow; fictional sample records only.",
+        "Use the live demo to check features and hosting requirements."
+      ]
+    },
+    {
+      "key": "post-16",
+      "style": "people",
+      "hook": "Ownership field guide",
+      "feature": "Self-hosted gym software field guide",
+      "points": [
+        "Inspect actual admin dashboard",
+        "Review gym modules",
+        "Inspect member records",
+        "Review billing",
+        "Explore the actual module before buying"
+      ],
+      "shots": [
+        "dashboard",
+        "gym-dashboard",
+        "members",
+        "billing"
+      ],
+      "keywords": [
+        "ownership",
+        "FitDesk Pro",
+        "gym fitness management software",
+        "gym membership PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "dashboard",
+        "dashboard",
+        "gym-dashboard",
+        "members",
+        "billing",
+        "billing",
+        "billing"
+      ],
+      "slide_notes": [
+        "Inspect actual admin dashboard. Actual demo workflow; fictional sample records only.",
+        "Review gym modules. Actual demo workflow; fictional sample records only.",
+        "Inspect member records. Actual demo workflow; fictional sample records only.",
+        "Review billing. Actual demo workflow; fictional sample records only.",
+        "Use the live demo to check features and hosting requirements."
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "key": "short-01",
+      "style": "fast-kinetic",
+      "hook": "One gym day? Own the workflow.",
+      "feature": "Member directory and onboarding",
+      "shots": [
+        "gym-dashboard",
+        "members",
+        "members-new",
+        "memberships"
+      ],
+      "points": [
+        "Review gym overview",
+        "Find member details",
+        "Open a new member form",
+        "Review membership status"
+      ],
+      "voice": [
+        "सुबह की मेंबर लिस्ट से शाम की सदस्यता तक, जिम का रिकॉर्ड कैसे देखते हैं?",
+        "फिटडेस्क प्रो में असली मेंबर और सदस्यता के पेज खुलते हैं।",
+        "खरीदने से पहले पूरा डेमो देखें।"
+      ],
+      "keywords": [
+        "FitDesk Pro",
+        "Membership desk",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "short-02",
+      "style": "sales-journey",
+      "hook": "Payment pending? Check before closing.",
+      "feature": "Invoices, dues and receipts",
+      "shots": [
+        "billing",
+        "billing-new",
+        "billing-dues",
+        "billing-receipts"
+      ],
+      "points": [
+        "Review invoices",
+        "Open invoice form",
+        "Check dues list",
+        "Review receipts"
+      ],
+      "voice": [
+        "जिम का दिन बंद करने से पहले बकाया रिकॉर्ड देखना भूल गए?",
+        "बिलिंग, ड्यूज और रसीद की वास्तविक सूची डेमो में देखें।",
+        "अपने पेमेन्ट रिकॉर्ड की समीक्षा करें।"
+      ],
+      "keywords": [
+        "FitDesk Pro",
+        "Billing",
+        "GetXTRA"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "key": "story-01",
+      "style": "urgent-story",
+      "hook": "Class full? Check the timetable.",
+      "feature": "Class types and timetable",
+      "shots": [
+        "classes",
+        "classes-types"
+      ],
+      "points": [
+        "Explore class schedule",
+        "Open class types"
+      ],
+      "voice": [
+        "जिम क्लास का टाइम बदल गया? सही शेड्यूल दिखाइए।",
+        "क्लास टाइप और ट्रेनिंग कैलेंडर का असली इंटरफेस देखिए।"
+      ],
+      "keywords": [
+        "FitDesk Pro",
+        "Classes"
+      ]
+    },
+    {
+      "key": "story-02",
+      "style": "technical-story",
+      "hook": "Your gym online? Show it.",
+      "feature": "Public gym website and join",
+      "shots": [
+        "home",
+        "website"
+      ],
+      "points": [
+        "See real gym website",
+        "Review website workspace"
+      ],
+      "voice": [
+        "जिम की ऑनलाइन पहचान चाहिए?",
+        "असली वेबसाइट और ट्रेनर लिस्ट का डेमो देखिए।"
+      ],
+      "keywords": [
+        "FitDesk Pro",
+        "Website"
+      ]
+    }
+  ],
+  "long": [
+    {
+      "key": "video",
+      "title": "FitDesk Pro v10.0.0 Hindi Gym Management Features | Membership, Billing, Training, Classes",
+      "description": "Genuine browser screen recording of released FitDesk Pro v10.0.0, isolated fictional gym demo. Members, plans, billing, front desk, classes, training, fitness, reports, operations and public gym pages. No guaranteed business results.",
+      "keywords": [
+        "FitDesk Pro",
+        "Gym management software",
+        "Gym membership billing",
+        "Fitness management",
+        "GetXTRA"
+      ],
+      "chapters": [
+        [
+          "gym-dashboard",
+          "Membership desk",
+          "फिटडेस्क प्रो में मेंबर लिस्ट और नया मेंबर फॉर्म देखिए।"
+        ],
+        [
+          "members",
+          "Find member details",
+          "मेंबरशिप की स्थिति उसी वर्कस्पेस में देख सकते हैं।"
+        ],
+        [
+          "plans",
+          "Membership plans",
+          "प्लान और सदस्यता का रिकॉर्ड अलग मॉड्यूल में है।"
+        ],
+        [
+          "memberships",
+          "Check active memberships",
+          "ऑफर और रिन्यूअल की समीक्षा करके अगला कदम तय करें।"
+        ],
+        [
+          "door",
+          "Front desk",
+          "डोर और डिवाइस के पेज पर मौजूदा सेटअप देखिए।"
+        ],
+        [
+          "devices",
+          "Review configured devices",
+          "असल डेमो में चेक इन से जुड़े रिकॉर्ड और मेंबर लिस्ट खोलें।"
+        ],
+        [
+          "billing",
+          "Billing",
+          "बिलिंग मॉड्यूल में इनवॉइस और बकाया की सूची देखिए।"
+        ],
+        [
+          "billing-new",
+          "Open invoice form",
+          "रसीद की समीक्षा करें, फिर डेमो में बिलिंग का तरीका समझें।"
+        ],
+        [
+          "classes",
+          "Classes",
+          "क्लास टाइप और ट्रेनिंग कैलेंडर का असली इंटरफेस देखिए।"
+        ],
+        [
+          "classes-types",
+          "Open class types",
+          "पब्लिक टाइमटेबल भी डेमो में उपलब्ध है।"
+        ],
+        [
+          "training",
+          "Trainer workflow",
+          "ट्रेनिंग पेज और कैलेंडर पर शेड्यूल देखिए।"
+        ],
+        [
+          "training-calendar",
+          "Open session calendar",
+          "ट्रेनर की लिस्ट और क्लास पेज को साथ में समझें।"
+        ],
+        [
+          "fitness",
+          "Fitness plans",
+          "फिटनेस लाइब्रेरी और टेम्पलेट पेज का डेमो देखिए।"
+        ],
+        [
+          "fitness-library",
+          "Explore exercise library",
+          "कैलकुलेटर संकेत देता है, व्यक्तिगत मेडिकल सलाह नहीं।"
+        ],
+        [
+          "leads",
+          "Sales leads",
+          "लीड लिस्ट और फॉलो अप पेज पर रिकॉर्ड देखें।"
+        ],
+        [
+          "leads-follow-ups",
+          "Open follow-up queue",
+          "नया सदस्य जुड़ने का फॉर्म भी डेमो में खुलता है।"
+        ],
+        [
+          "shop",
+          "Gym shop",
+          "शॉप के आइटम और सेल्स रिकॉर्ड का वास्तविक डेमो देखें।"
+        ],
+        [
+          "shop-items",
+          "Inspect item list",
+          "बिलिंग सेक्शन की समीक्षा अलग से कर सकते हैं।"
+        ],
+        [
+          "branches",
+          "Branches",
+          "ब्रांच लिस्ट और जिम डैशबोर्ड पर सेटअप की समीक्षा करें।"
+        ],
+        [
+          "ops",
+          "Equipment",
+          "ऑपरेशंस पेज पर उपकरण और संसाधन की लिस्ट देखिए।"
+        ],
+        [
+          "ops-equipment",
+          "Review equipment list",
+          "लॉकर मॉड्यूल में संबंधित रिकॉर्ड की समीक्षा करें।"
+        ],
+        [
+          "engage",
+          "Engagement",
+          "एंगेजमेंट और कैंपेन के पेज डेमो में देखिए।"
+        ],
+        [
+          "engage-campaigns",
+          "Review campaign workspace",
+          "रिवॉर्ड और लीडरबोर्ड का इंटरफेस भी मौजूद है।"
+        ],
+        [
+          "reports",
+          "Reports",
+          "जिम रिपोर्ट और कैश डे बुक का असली पेज देखिए।"
+        ],
+        [
+          "cash-day-book",
+          "Inspect cash day book",
+          "जी एस टी फील्ड समीक्षा में मदद करती हैं, खुद से रिटर्न नहीं भरतीं।"
+        ],
+        [
+          "rewards",
+          "Rewards",
+          "फिटडेस्क प्रो में रिवॉर्ड और लीडरबोर्ड का डेमो देखें।"
+        ],
+        [
+          "rewards-leaderboard",
+          "Review leaderboard",
+          "मेंबर एंगेजमेंट के विकल्प भी जांचें।"
+        ],
+        [
+          "home",
+          "Website",
+          "असली वेबसाइट और ट्रेनर लिस्ट का डेमो देखिए।"
+        ],
+        [
+          "website",
+          "Review website workspace",
+          "जुड़ने का फॉर्म और वेबसाइट वर्कस्पेस भी देख सकते हैं।"
+        ],
+        [
+          "dashboard",
+          "Ownership",
+          "फिटडेस्क प्रो का असली डैशबोर्ड और मेंबर पेज देखें।"
+        ],
+        [
+          "memberships-renewals",
+          "Membership renewals",
+          "रिन्यूअल पेज में संबंधित रिकॉर्ड की समीक्षा करें।"
+        ],
+        [
+          "billing-dues",
+          "Dues",
+          "बकाया रिकॉर्ड सूची में देखिए।"
+        ],
+        [
+          "billing-receipts",
+          "Receipts",
+          "रसीद की सूची का डेमो देखिए।"
+        ],
+        [
+          "shop-sales",
+          "Shop sales",
+          "शॉप सेल्स का वास्तविक पेज देखें।"
+        ],
+        [
+          "ops-lockers",
+          "Lockers",
+          "लॉकर की सूची और उसकी जानकारी देखें।"
+        ],
+        [
+          "ops-resources",
+          "Resources",
+          "संसाधन पेज का असली इंटरफेस देखें।"
+        ],
+        [
+          "public-timetable",
+          "Public timetable",
+          "जिम की क्लास का पब्लिक टाइमटेबल खोलें।"
+        ],
+        [
+          "public-calculator",
+          "Fitness calculators",
+          "कैलकुलेटर के परिणाम सामान्य संकेत हैं, मेडिकल सलाह नहीं।"
+        ],
+        [
+          "reports-gst",
+          "GST review",
+          "जी एस टी रिपोर्ट का रिकॉर्ड समीक्षा के लिए है, ऑटो फाइलिंग नहीं।"
+        ]
+      ],
+      "intro_voice": "जिम की मेंबरशिप, बिलिंग और क्लास का रिकॉर्ड अलग अलग जगह है? फिटडेस्क प्रो का वास्तविक डेमो देखिए।",
+      "outro_voice": "फिटडेस्क प्रो, बाय गेट एक्स्ट्रा। खरीदने से पहले लाइव डेमो और इंस्टॉलेशन गाइड देखें।"
+    },
+    {
+      "key": "video-02",
+      "title": "FitDesk Pro v10.0.0 Hindi Fresh Installation | PHP, Database, Licence and First Gym Dashboard",
+      "description": "Actual fresh installation in isolated PHP 8.4 and MariaDB environment. Requirements, database, site, optional email, licence, completion, login and dashboard. Local-only licence skip is built in; use valid purchased licence for live installation.",
+      "keywords": [
+        "FitDesk Pro",
+        "Gym PHP install",
+        "MariaDB",
+        "cPanel",
+        "GetXTRA"
+      ],
+      "intro_voice": "अपने सर्वर पर जिम मैनेजमेंट सॉफ्टवेयर कैसे इंस्टॉल करें? फिटडेस्क प्रो की वास्तविक इंस्टॉलेशन प्रक्रिया देखते हैं।",
+      "outro_voice": "फिटडेस्क प्रो का लाइव डेमो और खरीदार गाइड गेट एक्स्ट्रा पर देखें।",
+      "chapters": [
+        [
+          "install-requirements",
+          "Hosting requirements",
+          "पहले सर्वर पर पी एच पी और आवश्यक एक्सटेंशन जांचें।"
+        ],
+        [
+          "install-database",
+          "Database connection",
+          "इस लोकल डेमो के लिए एक नया डेटाबेस बनाया है।"
+        ],
+        [
+          "install-site",
+          "Site and administrator",
+          "साइट का नाम और एडमिन की जानकारी भरें।"
+        ],
+        [
+          "install-mail",
+          "Optional email",
+          "मेल सर्वर बाद में भी सेट किया जा सकता है।"
+        ],
+        [
+          "install-licence",
+          "Licence setup",
+          "लाइव साइट के लिए अपनी वैध खरीदी हुई लाइसेंस दर्ज करें।"
+        ],
+        [
+          "install-done",
+          "Installation complete",
+          "इंस्टॉलेशन पूरा होने का पेज देखें।"
+        ],
+        [
+          "install-login",
+          "Admin login",
+          "अपने एडमिन अकाउंट से लॉग इन करें।"
+        ],
+        [
+          "install-first-dashboard",
+          "First dashboard",
+          "अब असली एडमिन डैशबोर्ड खुल गया है।"
+        ]
+      ]
+    }
+  ],
+  "pack": {
+    "version": 1,
+    "folder": "gym-management-fitness-system",
+    "items": [
+      {
+        "no": 1,
+        "key": "video",
+        "kind": "video",
+        "feature": "Actual native gym features walkthrough"
+      },
+      {
+        "no": 2,
+        "key": "short-01",
+        "kind": "short",
+        "feature": "Member directory and onboarding"
+      },
+      {
+        "no": 3,
+        "key": "short-02",
+        "kind": "short",
+        "feature": "Invoices, dues and receipts"
+      },
+      {
+        "no": 4,
+        "key": "reel-01",
+        "kind": "reel",
+        "feature": "Member directory and onboarding"
+      },
+      {
+        "no": 5,
+        "key": "reel-02",
+        "kind": "reel",
+        "feature": "Plans and membership renewals"
+      },
+      {
+        "no": 6,
+        "key": "reel-03",
+        "kind": "reel",
+        "feature": "Front-desk check-in"
+      },
+      {
+        "no": 7,
+        "key": "reel-04",
+        "kind": "reel",
+        "feature": "Invoices, dues and receipts"
+      },
+      {
+        "no": 8,
+        "key": "reel-05",
+        "kind": "reel",
+        "feature": "Class types and timetable"
+      },
+      {
+        "no": 9,
+        "key": "reel-06",
+        "kind": "reel",
+        "feature": "Personal training planning"
+      },
+      {
+        "no": 10,
+        "key": "reel-07",
+        "kind": "reel",
+        "feature": "Workout library and templates"
+      },
+      {
+        "no": 11,
+        "key": "reel-08",
+        "kind": "reel",
+        "feature": "Enquiries and follow-up lists"
+      },
+      {
+        "no": 12,
+        "key": "post-01",
+        "kind": "post",
+        "feature": "Member directory and onboarding field guide"
+      },
+      {
+        "no": 13,
+        "key": "post-02",
+        "kind": "post",
+        "feature": "Plans and membership renewals field guide"
+      },
+      {
+        "no": 14,
+        "key": "post-03",
+        "kind": "post",
+        "feature": "Front-desk check-in field guide"
+      },
+      {
+        "no": 15,
+        "key": "post-04",
+        "kind": "post",
+        "feature": "Invoices, dues and receipts field guide"
+      },
+      {
+        "no": 16,
+        "key": "post-05",
+        "kind": "post",
+        "feature": "Class types and timetable field guide"
+      },
+      {
+        "no": 17,
+        "key": "post-06",
+        "kind": "post",
+        "feature": "Personal training planning field guide"
+      },
+      {
+        "no": 18,
+        "key": "post-07",
+        "kind": "post",
+        "feature": "Workout library and templates field guide"
+      },
+      {
+        "no": 19,
+        "key": "post-08",
+        "kind": "post",
+        "feature": "Enquiries and follow-up lists field guide"
+      },
+      {
+        "no": 20,
+        "key": "video-02",
+        "kind": "video",
+        "feature": "Fresh native installation recording"
+      },
+      {
+        "no": 21,
+        "key": "reel-09",
+        "kind": "reel",
+        "feature": "Gym retail and sales"
+      },
+      {
+        "no": 22,
+        "key": "reel-10",
+        "kind": "reel",
+        "feature": "Branch management"
+      },
+      {
+        "no": 23,
+        "key": "reel-11",
+        "kind": "reel",
+        "feature": "Equipment and resource operations"
+      },
+      {
+        "no": 24,
+        "key": "reel-12",
+        "kind": "reel",
+        "feature": "Member engagement"
+      },
+      {
+        "no": 25,
+        "key": "reel-13",
+        "kind": "reel",
+        "feature": "Reports and cash records"
+      },
+      {
+        "no": 26,
+        "key": "reel-14",
+        "kind": "reel",
+        "feature": "Rewards and leaderboard"
+      },
+      {
+        "no": 27,
+        "key": "reel-15",
+        "kind": "reel",
+        "feature": "Public gym website and join"
+      },
+      {
+        "no": 28,
+        "key": "reel-16",
+        "kind": "reel",
+        "feature": "Self-hosted gym software"
+      },
+      {
+        "no": 29,
+        "key": "post-09",
+        "kind": "post",
+        "feature": "Gym retail and sales field guide"
+      },
+      {
+        "no": 30,
+        "key": "post-10",
+        "kind": "post",
+        "feature": "Branch management field guide"
+      },
+      {
+        "no": 31,
+        "key": "post-11",
+        "kind": "post",
+        "feature": "Equipment and resource operations field guide"
+      },
+      {
+        "no": 32,
+        "key": "post-12",
+        "kind": "post",
+        "feature": "Member engagement field guide"
+      },
+      {
+        "no": 33,
+        "key": "post-13",
+        "kind": "post",
+        "feature": "Reports and cash records field guide"
+      },
+      {
+        "no": 34,
+        "key": "post-14",
+        "kind": "post",
+        "feature": "Rewards and leaderboard field guide"
+      },
+      {
+        "no": 35,
+        "key": "post-15",
+        "kind": "post",
+        "feature": "Public gym website and join field guide"
+      },
+      {
+        "no": 36,
+        "key": "post-16",
+        "kind": "post",
+        "feature": "Self-hosted gym software field guide"
+      },
+      {
+        "no": 37,
+        "key": "story-01",
+        "kind": "story",
+        "feature": "Class types and timetable"
+      },
+      {
+        "no": 38,
+        "key": "story-02",
+        "kind": "story",
+        "feature": "Public gym website and join"
+      }
+    ]
+  }
+}
