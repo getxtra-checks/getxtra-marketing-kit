@@ -1,0 +1,1808 @@
+{
+  "brand": "Royal Counsel",
+  "by": "GetXTRA",
+  "version": "10.0.0",
+  "folder": "advocate-management-system",
+  "palette": {
+    "dark": "#161513",
+    "surface": "#1F1B16",
+    "mint": "#E3B072",
+    "accent": "#7F1D1D",
+    "white": "#F7F4EE"
+  },
+  "voice": "hi-IN-MadhurNeural",
+  "source": {
+    "version": "10.0.0",
+    "archive_sha256": "1564229259bf593358294822ba4039c2680caa19fc813f4d440a9f7a569eaa13",
+    "source_run": "Newfresh0001/0001 52994010034",
+    "local_runtime": "PHP 8.4.29 / MariaDB 11.8.9",
+    "synthetic_demo": true
+  },
+  "disclosure": {
+    "visible": "AI-ASSISTED / REAL PRODUCT UI",
+    "caption": "AI-generated narration; original conceptual motion graphics and actual software UI with fictional law-office demo records only where shown. Software demonstration only, not legal advice."
+  },
+  "reels": [
+    {
+      "key": "reel-01",
+      "style": "cinematic-urgency",
+      "hook": "Busy law office? Start at the dashboard.",
+      "feature": "Law practice overview",
+      "shots": [
+        "adv-dashboard",
+        "adv-matters",
+        "adv-calendar",
+        "adv-tasks"
+      ],
+      "points": [
+        "Open law-office dashboard",
+        "Review matter register",
+        "Inspect office calendar",
+        "View task workspace"
+      ],
+      "voice": [
+        "वकालत के ऑफिस में अलग अलग काम का रिकॉर्ड कहां देखें?",
+        "रॉयल काउंसल के डैशबोर्ड, मैटर रजिस्टर और कैलेंडर का वास्तविक डेमो देखिए।",
+        "यह सॉफ्टवेयर के ऑफिस मैनेजमेंट का प्रदर्शन है, कानूनी सलाह नहीं।"
+      ],
+      "keywords": [
+        "Law practice overview",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-02",
+      "style": "technical-blueprint",
+      "hook": "New branch? Review the firm setup.",
+      "feature": "Firm and branch administration",
+      "shots": [
+        "adv-firms",
+        "adv-firms-new",
+        "adv-branches-new",
+        "adv-lock-dates"
+      ],
+      "points": [
+        "Review firm records",
+        "Inspect firm setup form",
+        "View branch setup",
+        "See lock-date settings"
+      ],
+      "voice": [
+        "लॉ फर्म और ब्रांच का रिकॉर्ड एक जगह कैसे देखें?",
+        "फर्म, ब्रांच और सेटअप के वास्तविक पेज का डेमो देखिए।",
+        "अपनी फर्म के अधिकार और कॉन्फिगरेशन अलग से जांचें।"
+      ],
+      "keywords": [
+        "Firm and branch administration",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-03",
+      "style": "day-in-the-life",
+      "hook": "Team growing? Inspect member records.",
+      "feature": "Team and rates",
+      "shots": [
+        "adv-members",
+        "adv-members-new",
+        "adv-rates",
+        "adv-my-board"
+      ],
+      "points": [
+        "Review team members",
+        "Inspect new member form",
+        "View rate settings",
+        "See personal task board"
+      ],
+      "voice": [
+        "ऑफिस की टीम बढ़ रही है, सदस्य का रिकॉर्ड कहां देखें?",
+        "मेंबर और रेट सेटिंग के वास्तविक पेज देखें।",
+        "टास्क बोर्ड में उपलब्ध ऑफिस रिकॉर्ड की समीक्षा कर सकते हैं।"
+      ],
+      "keywords": [
+        "Team and rates",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-04",
+      "style": "myth-reveal",
+      "hook": "Client intake? Find the register.",
+      "feature": "Client and intake records",
+      "shots": [
+        "adv-clients",
+        "adv-intake",
+        "adv-intake-new",
+        "adv-persons"
+      ],
+      "points": [
+        "Review fictional client register",
+        "Open intake workspace",
+        "Inspect intake form",
+        "View person records"
+      ],
+      "voice": [
+        "क्लाइंट इनटेक और संपर्क का रिकॉर्ड कहां मिलेगा?",
+        "क्लाइंट, इनटेक फॉर्म और पर्सन रिकॉर्ड का असली काल्पनिक डेमो देखिए।",
+        "असली क्लाइंट की गोपनीय जानकारी सिर्फ अधिकृत लोगों तक रखें।"
+      ],
+      "keywords": [
+        "Client and intake records",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-05",
+      "style": "modular-mosaic",
+      "hook": "Matter file? Review its workspace.",
+      "feature": "Matter and case records",
+      "shots": [
+        "adv-matters",
+        "adv-matters-new",
+        "adv-case-types",
+        "adv-matter-templates"
+      ],
+      "points": [
+        "Open matter list",
+        "Inspect matter form",
+        "Review case-type templates",
+        "View matter templates"
+      ],
+      "voice": [
+        "मैटर फाइल के रिकॉर्ड और टेम्पलेट कहां दिखाई देते हैं?",
+        "मैटर रजिस्टर और फॉर्म का वास्तविक डेमो देखिए।",
+        "ये रिकॉर्ड मैनेजमेंट के पेज हैं, किसी मामले का कानूनी निर्णय नहीं।"
+      ],
+      "keywords": [
+        "Matter and case records",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-06",
+      "style": "brand-reveal",
+      "hook": "Calendar crowded? Inspect the schedule.",
+      "feature": "Office calendar and scheduling",
+      "shots": [
+        "adv-calendar",
+        "adv-dateless",
+        "adv-to-be-listed",
+        "adv-reminders"
+      ],
+      "points": [
+        "View office calendar",
+        "Review undated records",
+        "Inspect listed records",
+        "See reminder workspace"
+      ],
+      "voice": [
+        "ऑफिस के शेड्यूल में कौन सा रिकॉर्ड कहां है?",
+        "कैलेंडर, अनडेटेड और रिमाइंडर पेज का वास्तविक डेमो देखिए।",
+        "वास्तविक अदालत की तारीख हमेशा आधिकारिक स्रोत से जांचें।"
+      ],
+      "keywords": [
+        "Office calendar and scheduling",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-07",
+      "style": "analytics-lens",
+      "hook": "Cause list? See the record workflow.",
+      "feature": "Cause list and import workspace",
+      "shots": [
+        "adv-cause-list",
+        "adv-cause-list-imports",
+        "adv-cause-list-import",
+        "adv-cause-list-import"
+      ],
+      "points": [
+        "Review cause-list workspace",
+        "See import records",
+        "View import form",
+        "View import form"
+      ],
+      "voice": [
+        "कॉज लिस्ट के रिकॉर्ड कहां दिखाई देते हैं?",
+        "रॉयल काउंसल में उपलब्ध इस वास्तविक ऑफिस वर्कस्पेस का डेमो देखिए।",
+        "ये ऑफिस मैनेजमेंट के पेज हैं, कानूनी सलाह नहीं।"
+      ],
+      "keywords": [
+        "Cause list and import workspace",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-08",
+      "style": "people-first",
+      "hook": "Document scattered? Explore the file desk.",
+      "feature": "Document organisation",
+      "shots": [
+        "adv-documents",
+        "adv-documents-search",
+        "adv-templates",
+        "adv-templates-new"
+      ],
+      "points": [
+        "Open document workspace",
+        "Review search page",
+        "Inspect templates",
+        "View template form"
+      ],
+      "voice": [
+        "ऑफिस के दस्तावेज ढूंढने के विकल्प कहां हैं?",
+        "डॉक्यूमेंट वर्कस्पेस, सर्च और टेम्पलेट का वास्तविक डेमो देखिए।",
+        "केवल अधिकृत और सुरक्षित रिकॉर्ड का इस्तेमाल करें।"
+      ],
+      "keywords": [
+        "Document organisation",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-09",
+      "style": "before-after",
+      "hook": "Template ready? Inspect the library.",
+      "feature": "Templates and registry",
+      "shots": [
+        "adv-templates",
+        "adv-templates-new",
+        "adv-registry",
+        "adv-order-patterns"
+      ],
+      "points": [
+        "Review template library",
+        "Inspect new template form",
+        "View registry records",
+        "Explore pattern settings"
+      ],
+      "voice": [
+        "फर्म के फॉर्म और टेम्पलेट का रिकॉर्ड कहां देखें?",
+        "टेम्पलेट और रजिस्ट्री के वास्तविक पेज का डेमो देखिए।",
+        "ये ऑफिस दस्तावेज के विकल्प हैं, कानूनी ड्राफ्ट की सलाह नहीं।"
+      ],
+      "keywords": [
+        "Templates and registry",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-10",
+      "style": "developer-inspect",
+      "hook": "Task assigned? Review the board.",
+      "feature": "Tasks and work organisation",
+      "shots": [
+        "adv-tasks",
+        "adv-my-board",
+        "adv-tasks-new",
+        "adv-planner"
+      ],
+      "points": [
+        "Open task workspace",
+        "Review task board",
+        "Inspect task form",
+        "View office planner"
+      ],
+      "voice": [
+        "किस सदस्य का कौन सा काम है, रिकॉर्ड कहां देखें?",
+        "टास्क वर्कस्पेस, बोर्ड और प्लानर का वास्तविक डेमो देखिए।",
+        "अपनी फर्म की कार्यप्रणाली के अनुसार सेटअप जांचें।"
+      ],
+      "keywords": [
+        "Tasks and work organisation",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-11",
+      "style": "checklist-motion",
+      "hook": "Bill record? Inspect the accounts.",
+      "feature": "Billing and receivables",
+      "shots": [
+        "adv-bills",
+        "adv-receivables",
+        "adv-receipts",
+        "adv-fees"
+      ],
+      "points": [
+        "Review billing records",
+        "Inspect receivables",
+        "View receipts",
+        "See fee records"
+      ],
+      "voice": [
+        "फर्म की बिलिंग और बकाया राशि का रिकॉर्ड कहां देखें?",
+        "बिल, रिसीवेबल और रसीद पेज का वास्तविक डेमो देखिए।",
+        "फीस की जानकारी अपने पेशेवर नियमों के अनुसार जांचें।"
+      ],
+      "keywords": [
+        "Billing and receivables",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-12",
+      "style": "buyer-question",
+      "hook": "Time entry? Review the timesheet.",
+      "feature": "Time records and timesheets",
+      "shots": [
+        "adv-time",
+        "adv-timesheets",
+        "adv-rates",
+        "adv-day-book"
+      ],
+      "points": [
+        "Open time records",
+        "Inspect timesheets",
+        "Review rate settings",
+        "See day book"
+      ],
+      "voice": [
+        "काम के समय का रिकॉर्ड कैसे दिखाई देता है?",
+        "टाइम एंट्री और टाइमशीट के वास्तविक पेज का डेमो देखिए।",
+        "रेट सेटिंग और डे बुक का इंटरफेस भी मौजूद है।"
+      ],
+      "keywords": [
+        "Time records and timesheets",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-13",
+      "style": "screen-tour",
+      "hook": "Receipt received? See the record.",
+      "feature": "Receipts and accounting workspace",
+      "shots": [
+        "adv-receipts",
+        "adv-client-account",
+        "adv-day-book",
+        "adv-day-book"
+      ],
+      "points": [
+        "Review receipt list",
+        "View client account",
+        "Review day book",
+        "Review day book"
+      ],
+      "voice": [
+        "रसीद और अकाउंट रिकॉर्ड कहां देखेंगे?",
+        "रॉयल काउंसल में उपलब्ध इस वास्तविक ऑफिस वर्कस्पेस का डेमो देखिए।",
+        "ये ऑफिस मैनेजमेंट के पेज हैं, कानूनी सलाह नहीं।"
+      ],
+      "keywords": [
+        "Receipts and accounting workspace",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-14",
+      "style": "precision-zoom",
+      "hook": "Sensitive file? Review access controls.",
+      "feature": "Privacy and confidentiality workspace",
+      "shots": [
+        "adv-privacy",
+        "adv-walls",
+        "adv-members",
+        "adv-portal"
+      ],
+      "points": [
+        "Review privacy workspace",
+        "Inspect access walls",
+        "View member records",
+        "Explore portal settings"
+      ],
+      "voice": [
+        "गोपनीय क्लाइंट रिकॉर्ड के लिए एक्सेस के विकल्प कहां हैं?",
+        "प्राइवेसी, एक्सेस वॉल और मेंबर पेज का वास्तविक डेमो देखिए।",
+        "अपनी फर्म में लागू नियम और गोपनीयता की व्यवस्था खुद सत्यापित करें।"
+      ],
+      "keywords": [
+        "Privacy and confidentiality workspace",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-15",
+      "style": "decision-matrix",
+      "hook": "Client portal? Explore the interface.",
+      "feature": "Client-facing portal",
+      "shots": [
+        "adv-portal",
+        "adv-clients",
+        "adv-intake",
+        "adv-intake"
+      ],
+      "points": [
+        "Review portal settings",
+        "Inspect fictional client records",
+        "Review intake workspace",
+        "Review intake workspace"
+      ],
+      "voice": [
+        "क्लाइंट को दिखाई देने वाले पोर्टल के विकल्प कैसे देखें?",
+        "रॉयल काउंसल में उपलब्ध इस वास्तविक ऑफिस वर्कस्पेस का डेमो देखिए।",
+        "ये ऑफिस मैनेजमेंट के पेज हैं, कानूनी सलाह नहीं।"
+      ],
+      "keywords": [
+        "Client-facing portal",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-16",
+      "style": "calm-editorial",
+      "hook": "Office review? See operational reports.",
+      "feature": "Practice operations reports",
+      "shots": [
+        "adv-dashboard",
+        "adv-health",
+        "adv-fees",
+        "adv-fees"
+      ],
+      "points": [
+        "Open dashboard",
+        "Review system health",
+        "See fee records",
+        "See fee records"
+      ],
+      "voice": [
+        "फर्म के ऑफिस रिकॉर्ड की समीक्षा कहां से करें?",
+        "रॉयल काउंसल में उपलब्ध इस वास्तविक ऑफिस वर्कस्पेस का डेमो देखिए।",
+        "ये ऑफिस मैनेजमेंट के पेज हैं, कानूनी सलाह नहीं।"
+      ],
+      "keywords": [
+        "Practice operations reports",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "key": "post-01",
+      "style": "editorial",
+      "hook": "Law practice overview field guide",
+      "feature": "Law practice overview field guide",
+      "shots": [
+        "adv-dashboard",
+        "adv-matters",
+        "adv-calendar",
+        "adv-tasks"
+      ],
+      "points": [
+        "Open law-office dashboard",
+        "Review matter register",
+        "Inspect office calendar",
+        "View task workspace",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Law practice overview",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "adv-dashboard",
+        "adv-dashboard",
+        "adv-matters",
+        "adv-calendar",
+        "adv-tasks",
+        "adv-tasks",
+        "adv-tasks"
+      ],
+      "slide_notes": [
+        "Open law-office dashboard. Actual fictional office demo only.",
+        "Review matter register. Actual fictional office demo only.",
+        "Inspect office calendar. Actual fictional office demo only.",
+        "View task workspace. Actual fictional office demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase. Not legal advice."
+      ]
+    },
+    {
+      "key": "post-02",
+      "style": "blueprint",
+      "hook": "Firm and branch administration field guide",
+      "feature": "Firm and branch administration field guide",
+      "shots": [
+        "adv-firms",
+        "adv-firms-new",
+        "adv-branches-new",
+        "adv-lock-dates"
+      ],
+      "points": [
+        "Review firm records",
+        "Inspect firm setup form",
+        "View branch setup",
+        "See lock-date settings",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Firm and branch administration",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "adv-firms",
+        "adv-firms",
+        "adv-firms-new",
+        "adv-branches-new",
+        "adv-lock-dates",
+        "adv-lock-dates",
+        "adv-lock-dates"
+      ],
+      "slide_notes": [
+        "Review firm records. Actual fictional office demo only.",
+        "Inspect firm setup form. Actual fictional office demo only.",
+        "View branch setup. Actual fictional office demo only.",
+        "See lock-date settings. Actual fictional office demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase. Not legal advice."
+      ]
+    },
+    {
+      "key": "post-03",
+      "style": "timeline",
+      "hook": "Team and rates field guide",
+      "feature": "Team and rates field guide",
+      "shots": [
+        "adv-members",
+        "adv-members-new",
+        "adv-rates",
+        "adv-my-board"
+      ],
+      "points": [
+        "Review team members",
+        "Inspect new member form",
+        "View rate settings",
+        "See personal task board",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Team and rates",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "adv-members",
+        "adv-members",
+        "adv-members-new",
+        "adv-rates",
+        "adv-my-board",
+        "adv-my-board",
+        "adv-my-board"
+      ],
+      "slide_notes": [
+        "Review team members. Actual fictional office demo only.",
+        "Inspect new member form. Actual fictional office demo only.",
+        "View rate settings. Actual fictional office demo only.",
+        "See personal task board. Actual fictional office demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase. Not legal advice."
+      ]
+    },
+    {
+      "key": "post-04",
+      "style": "myth",
+      "hook": "Client and intake records field guide",
+      "feature": "Client and intake records field guide",
+      "shots": [
+        "adv-clients",
+        "adv-intake",
+        "adv-intake-new",
+        "adv-persons"
+      ],
+      "points": [
+        "Review fictional client register",
+        "Open intake workspace",
+        "Inspect intake form",
+        "View person records",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Client and intake records",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "adv-clients",
+        "adv-clients",
+        "adv-intake",
+        "adv-intake-new",
+        "adv-persons",
+        "adv-persons",
+        "adv-persons"
+      ],
+      "slide_notes": [
+        "Review fictional client register. Actual fictional office demo only.",
+        "Open intake workspace. Actual fictional office demo only.",
+        "Inspect intake form. Actual fictional office demo only.",
+        "View person records. Actual fictional office demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase. Not legal advice."
+      ]
+    },
+    {
+      "key": "post-05",
+      "style": "showcase",
+      "hook": "Matter and case records field guide",
+      "feature": "Matter and case records field guide",
+      "shots": [
+        "adv-matters",
+        "adv-matters-new",
+        "adv-case-types",
+        "adv-matter-templates"
+      ],
+      "points": [
+        "Open matter list",
+        "Inspect matter form",
+        "Review case-type templates",
+        "View matter templates",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Matter and case records",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "adv-matters",
+        "adv-matters",
+        "adv-matters-new",
+        "adv-case-types",
+        "adv-matter-templates",
+        "adv-matter-templates",
+        "adv-matter-templates"
+      ],
+      "slide_notes": [
+        "Open matter list. Actual fictional office demo only.",
+        "Inspect matter form. Actual fictional office demo only.",
+        "Review case-type templates. Actual fictional office demo only.",
+        "View matter templates. Actual fictional office demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase. Not legal advice."
+      ]
+    },
+    {
+      "key": "post-06",
+      "style": "brand",
+      "hook": "Office calendar and scheduling field guide",
+      "feature": "Office calendar and scheduling field guide",
+      "shots": [
+        "adv-calendar",
+        "adv-dateless",
+        "adv-to-be-listed",
+        "adv-reminders"
+      ],
+      "points": [
+        "View office calendar",
+        "Review undated records",
+        "Inspect listed records",
+        "See reminder workspace",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Office calendar and scheduling",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "adv-calendar",
+        "adv-calendar",
+        "adv-dateless",
+        "adv-to-be-listed",
+        "adv-reminders",
+        "adv-reminders",
+        "adv-reminders"
+      ],
+      "slide_notes": [
+        "View office calendar. Actual fictional office demo only.",
+        "Review undated records. Actual fictional office demo only.",
+        "Inspect listed records. Actual fictional office demo only.",
+        "See reminder workspace. Actual fictional office demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase. Not legal advice."
+      ]
+    },
+    {
+      "key": "post-07",
+      "style": "data",
+      "hook": "Cause list and import workspace field guide",
+      "feature": "Cause list and import workspace field guide",
+      "shots": [
+        "adv-cause-list",
+        "adv-cause-list-imports",
+        "adv-cause-list-import",
+        "adv-cause-list-import"
+      ],
+      "points": [
+        "Review cause-list workspace",
+        "See import records",
+        "View import form",
+        "View import form",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Cause list and import workspace",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "adv-cause-list",
+        "adv-cause-list",
+        "adv-cause-list-imports",
+        "adv-cause-list-import",
+        "adv-cause-list-import",
+        "adv-cause-list-import",
+        "adv-cause-list-import"
+      ],
+      "slide_notes": [
+        "Review cause-list workspace. Actual fictional office demo only.",
+        "See import records. Actual fictional office demo only.",
+        "View import form. Actual fictional office demo only.",
+        "View import form. Actual fictional office demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase. Not legal advice."
+      ]
+    },
+    {
+      "key": "post-08",
+      "style": "calm",
+      "hook": "Document organisation field guide",
+      "feature": "Document organisation field guide",
+      "shots": [
+        "adv-documents",
+        "adv-documents-search",
+        "adv-templates",
+        "adv-templates-new"
+      ],
+      "points": [
+        "Open document workspace",
+        "Review search page",
+        "Inspect templates",
+        "View template form",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Document organisation",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "adv-documents",
+        "adv-documents",
+        "adv-documents-search",
+        "adv-templates",
+        "adv-templates-new",
+        "adv-templates-new",
+        "adv-templates-new"
+      ],
+      "slide_notes": [
+        "Open document workspace. Actual fictional office demo only.",
+        "Review search page. Actual fictional office demo only.",
+        "Inspect templates. Actual fictional office demo only.",
+        "View template form. Actual fictional office demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase. Not legal advice."
+      ]
+    },
+    {
+      "key": "post-09",
+      "style": "campaign",
+      "hook": "Templates and registry field guide",
+      "feature": "Templates and registry field guide",
+      "shots": [
+        "adv-templates",
+        "adv-templates-new",
+        "adv-registry",
+        "adv-order-patterns"
+      ],
+      "points": [
+        "Review template library",
+        "Inspect new template form",
+        "View registry records",
+        "Explore pattern settings",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Templates and registry",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "adv-templates",
+        "adv-templates",
+        "adv-templates-new",
+        "adv-registry",
+        "adv-order-patterns",
+        "adv-order-patterns",
+        "adv-order-patterns"
+      ],
+      "slide_notes": [
+        "Review template library. Actual fictional office demo only.",
+        "Inspect new template form. Actual fictional office demo only.",
+        "View registry records. Actual fictional office demo only.",
+        "Explore pattern settings. Actual fictional office demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase. Not legal advice."
+      ]
+    },
+    {
+      "key": "post-10",
+      "style": "technical",
+      "hook": "Tasks and work organisation field guide",
+      "feature": "Tasks and work organisation field guide",
+      "shots": [
+        "adv-tasks",
+        "adv-my-board",
+        "adv-tasks-new",
+        "adv-planner"
+      ],
+      "points": [
+        "Open task workspace",
+        "Review task board",
+        "Inspect task form",
+        "View office planner",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Tasks and work organisation",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "adv-tasks",
+        "adv-tasks",
+        "adv-my-board",
+        "adv-tasks-new",
+        "adv-planner",
+        "adv-planner",
+        "adv-planner"
+      ],
+      "slide_notes": [
+        "Open task workspace. Actual fictional office demo only.",
+        "Review task board. Actual fictional office demo only.",
+        "Inspect task form. Actual fictional office demo only.",
+        "View office planner. Actual fictional office demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase. Not legal advice."
+      ]
+    },
+    {
+      "key": "post-11",
+      "style": "checklist",
+      "hook": "Billing and receivables field guide",
+      "feature": "Billing and receivables field guide",
+      "shots": [
+        "adv-bills",
+        "adv-receivables",
+        "adv-receipts",
+        "adv-fees"
+      ],
+      "points": [
+        "Review billing records",
+        "Inspect receivables",
+        "View receipts",
+        "See fee records",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Billing and receivables",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "adv-bills",
+        "adv-bills",
+        "adv-receivables",
+        "adv-receipts",
+        "adv-fees",
+        "adv-fees",
+        "adv-fees"
+      ],
+      "slide_notes": [
+        "Review billing records. Actual fictional office demo only.",
+        "Inspect receivables. Actual fictional office demo only.",
+        "View receipts. Actual fictional office demo only.",
+        "See fee records. Actual fictional office demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase. Not legal advice."
+      ]
+    },
+    {
+      "key": "post-12",
+      "style": "faq",
+      "hook": "Time records and timesheets field guide",
+      "feature": "Time records and timesheets field guide",
+      "shots": [
+        "adv-time",
+        "adv-timesheets",
+        "adv-rates",
+        "adv-day-book"
+      ],
+      "points": [
+        "Open time records",
+        "Inspect timesheets",
+        "Review rate settings",
+        "See day book",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Time records and timesheets",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "adv-time",
+        "adv-time",
+        "adv-timesheets",
+        "adv-rates",
+        "adv-day-book",
+        "adv-day-book",
+        "adv-day-book"
+      ],
+      "slide_notes": [
+        "Open time records. Actual fictional office demo only.",
+        "Inspect timesheets. Actual fictional office demo only.",
+        "Review rate settings. Actual fictional office demo only.",
+        "See day book. Actual fictional office demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase. Not legal advice."
+      ]
+    },
+    {
+      "key": "post-13",
+      "style": "tour",
+      "hook": "Receipts and accounting workspace field guide",
+      "feature": "Receipts and accounting workspace field guide",
+      "shots": [
+        "adv-receipts",
+        "adv-client-account",
+        "adv-day-book",
+        "adv-day-book"
+      ],
+      "points": [
+        "Review receipt list",
+        "View client account",
+        "Review day book",
+        "Review day book",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Receipts and accounting workspace",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "adv-receipts",
+        "adv-receipts",
+        "adv-client-account",
+        "adv-day-book",
+        "adv-day-book",
+        "adv-day-book",
+        "adv-day-book"
+      ],
+      "slide_notes": [
+        "Review receipt list. Actual fictional office demo only.",
+        "View client account. Actual fictional office demo only.",
+        "Review day book. Actual fictional office demo only.",
+        "Review day book. Actual fictional office demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase. Not legal advice."
+      ]
+    },
+    {
+      "key": "post-14",
+      "style": "tips",
+      "hook": "Privacy and confidentiality workspace field guide",
+      "feature": "Privacy and confidentiality workspace field guide",
+      "shots": [
+        "adv-privacy",
+        "adv-walls",
+        "adv-members",
+        "adv-portal"
+      ],
+      "points": [
+        "Review privacy workspace",
+        "Inspect access walls",
+        "View member records",
+        "Explore portal settings",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Privacy and confidentiality workspace",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "adv-privacy",
+        "adv-privacy",
+        "adv-walls",
+        "adv-members",
+        "adv-portal",
+        "adv-portal",
+        "adv-portal"
+      ],
+      "slide_notes": [
+        "Review privacy workspace. Actual fictional office demo only.",
+        "Inspect access walls. Actual fictional office demo only.",
+        "View member records. Actual fictional office demo only.",
+        "Explore portal settings. Actual fictional office demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase. Not legal advice."
+      ]
+    },
+    {
+      "key": "post-15",
+      "style": "decision",
+      "hook": "Client-facing portal field guide",
+      "feature": "Client-facing portal field guide",
+      "shots": [
+        "adv-portal",
+        "adv-clients",
+        "adv-intake",
+        "adv-intake"
+      ],
+      "points": [
+        "Review portal settings",
+        "Inspect fictional client records",
+        "Review intake workspace",
+        "Review intake workspace",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Client-facing portal",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "adv-portal",
+        "adv-portal",
+        "adv-clients",
+        "adv-intake",
+        "adv-intake",
+        "adv-intake",
+        "adv-intake"
+      ],
+      "slide_notes": [
+        "Review portal settings. Actual fictional office demo only.",
+        "Inspect fictional client records. Actual fictional office demo only.",
+        "Review intake workspace. Actual fictional office demo only.",
+        "Review intake workspace. Actual fictional office demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase. Not legal advice."
+      ]
+    },
+    {
+      "key": "post-16",
+      "style": "people",
+      "hook": "Practice operations reports field guide",
+      "feature": "Practice operations reports field guide",
+      "shots": [
+        "adv-dashboard",
+        "adv-health",
+        "adv-fees",
+        "adv-fees"
+      ],
+      "points": [
+        "Open dashboard",
+        "Review system health",
+        "See fee records",
+        "See fee records",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Practice operations reports",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "adv-dashboard",
+        "adv-dashboard",
+        "adv-health",
+        "adv-fees",
+        "adv-fees",
+        "adv-fees",
+        "adv-fees"
+      ],
+      "slide_notes": [
+        "Open dashboard. Actual fictional office demo only.",
+        "Review system health. Actual fictional office demo only.",
+        "See fee records. Actual fictional office demo only.",
+        "See fee records. Actual fictional office demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase. Not legal advice."
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "key": "short-01",
+      "style": "fast-kinetic",
+      "hook": "Law office records? Explore the actual workspace.",
+      "feature": "Law practice overview",
+      "shots": [
+        "adv-dashboard",
+        "adv-matters",
+        "adv-calendar",
+        "adv-tasks"
+      ],
+      "points": [
+        "Open law-office dashboard",
+        "Review matter register",
+        "Inspect office calendar",
+        "View task workspace"
+      ],
+      "voice": [
+        "वकालत के ऑफिस में अलग अलग काम का रिकॉर्ड कहां देखें?",
+        "रॉयल काउंसल के डैशबोर्ड, मैटर रजिस्टर और कैलेंडर का वास्तविक डेमो देखिए।",
+        "यह सॉफ्टवेयर के ऑफिस मैनेजमेंट का प्रदर्शन है, कानूनी सलाह नहीं।"
+      ],
+      "keywords": [
+        "Law practice overview",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "short-02",
+      "style": "sales-journey",
+      "hook": "Matter management? Review the register.",
+      "feature": "Matter and case records",
+      "shots": [
+        "adv-matters",
+        "adv-matters-new",
+        "adv-case-types",
+        "adv-matter-templates"
+      ],
+      "points": [
+        "Open matter list",
+        "Inspect matter form",
+        "Review case-type templates",
+        "View matter templates"
+      ],
+      "voice": [
+        "मैटर फाइल के रिकॉर्ड और टेम्पलेट कहां दिखाई देते हैं?",
+        "मैटर रजिस्टर और फॉर्म का वास्तविक डेमो देखिए।",
+        "ये रिकॉर्ड मैनेजमेंट के पेज हैं, किसी मामले का कानूनी निर्णय नहीं।"
+      ],
+      "keywords": [
+        "Matter and case records",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "key": "story-01",
+      "style": "urgent-story",
+      "hook": "Calendar crowded? Inspect the schedule.",
+      "feature": "Office calendar and scheduling",
+      "shots": [
+        "adv-calendar",
+        "adv-dateless"
+      ],
+      "points": [
+        "View office calendar",
+        "Review undated records"
+      ],
+      "voice": [
+        "ऑफिस के शेड्यूल में कौन सा रिकॉर्ड कहां है?",
+        "कैलेंडर, अनडेटेड और रिमाइंडर पेज का वास्तविक डेमो देखिए।"
+      ],
+      "keywords": [
+        "Office calendar and scheduling",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "story-02",
+      "style": "technical-story",
+      "hook": "Sensitive file? Review access controls.",
+      "feature": "Privacy and confidentiality workspace",
+      "shots": [
+        "adv-privacy",
+        "adv-walls"
+      ],
+      "points": [
+        "Review privacy workspace",
+        "Inspect access walls"
+      ],
+      "voice": [
+        "गोपनीय क्लाइंट रिकॉर्ड के लिए एक्सेस के विकल्प कहां हैं?",
+        "प्राइवेसी, एक्सेस वॉल और मेंबर पेज का वास्तविक डेमो देखिए।"
+      ],
+      "keywords": [
+        "Privacy and confidentiality workspace",
+        "Royal Counsel",
+        "advocate law firm management software",
+        "legal office PHP script",
+        "GetXTRA"
+      ]
+    }
+  ],
+  "long": [
+    {
+      "key": "video",
+      "title": "Royal Counsel v10.0.0 Hindi Features Demo | Advocate & Law Firm Office Management",
+      "description": "Actual native Royal Counsel v10.0.0 screen recording from an isolated fictional law-office demo. Explore matter records, office calendar, client intake, task workspace, document records and billing. Software demonstration only, not legal advice or an outcome guarantee. No genuine client records. Review hosting and licence before purchase.",
+      "keywords": [
+        "Royal Counsel",
+        "Advocate office management software",
+        "Law firm PHP script",
+        "Law practice records",
+        "GetXTRA"
+      ],
+      "intro_voice": "लॉ फर्म के मैटर, कैलेंडर, क्लाइंट इनटेक और ऑफिस रिकॉर्ड कैसे दिखते हैं? रॉयल काउंसल का वास्तविक सॉफ्टवेयर डेमो देखिए।",
+      "outro_voice": "रॉयल काउंसल, बाय गेट एक्स्ट्रा। यह ऑफिस मैनेजमेंट का सॉफ्टवेयर है, कानूनी सलाह नहीं। खरीदने से पहले वास्तविक डेमो और लाइसेंस की जानकारी देखें।",
+      "chapters": [
+        [
+          "adv-dashboard",
+          "Open law-office dashboard",
+          "वकालत के ऑफिस में अलग अलग काम का रिकॉर्ड कहां देखें?"
+        ],
+        [
+          "adv-matters",
+          "Review matter register",
+          "रॉयल काउंसल के डैशबोर्ड, मैटर रजिस्टर और कैलेंडर का वास्तविक डेमो देखिए।"
+        ],
+        [
+          "adv-calendar",
+          "Inspect office calendar",
+          "यह सॉफ्टवेयर के ऑफिस मैनेजमेंट का प्रदर्शन है, कानूनी सलाह नहीं।"
+        ],
+        [
+          "adv-tasks",
+          "View task workspace",
+          "वकालत के ऑफिस में अलग अलग काम का रिकॉर्ड कहां देखें?"
+        ],
+        [
+          "adv-firms",
+          "Review firm records",
+          "लॉ फर्म और ब्रांच का रिकॉर्ड एक जगह कैसे देखें?"
+        ],
+        [
+          "adv-firms-new",
+          "Inspect firm setup form",
+          "फर्म, ब्रांच और सेटअप के वास्तविक पेज का डेमो देखिए।"
+        ],
+        [
+          "adv-branches-new",
+          "View branch setup",
+          "अपनी फर्म के अधिकार और कॉन्फिगरेशन अलग से जांचें।"
+        ],
+        [
+          "adv-lock-dates",
+          "See lock-date settings",
+          "लॉ फर्म और ब्रांच का रिकॉर्ड एक जगह कैसे देखें?"
+        ],
+        [
+          "adv-members",
+          "Review team members",
+          "ऑफिस की टीम बढ़ रही है, सदस्य का रिकॉर्ड कहां देखें?"
+        ],
+        [
+          "adv-members-new",
+          "Inspect new member form",
+          "मेंबर और रेट सेटिंग के वास्तविक पेज देखें।"
+        ],
+        [
+          "adv-rates",
+          "View rate settings",
+          "टास्क बोर्ड में उपलब्ध ऑफिस रिकॉर्ड की समीक्षा कर सकते हैं।"
+        ],
+        [
+          "adv-my-board",
+          "See personal task board",
+          "ऑफिस की टीम बढ़ रही है, सदस्य का रिकॉर्ड कहां देखें?"
+        ],
+        [
+          "adv-clients",
+          "Review fictional client register",
+          "क्लाइंट इनटेक और संपर्क का रिकॉर्ड कहां मिलेगा?"
+        ],
+        [
+          "adv-intake",
+          "Open intake workspace",
+          "क्लाइंट, इनटेक फॉर्म और पर्सन रिकॉर्ड का असली काल्पनिक डेमो देखिए।"
+        ],
+        [
+          "adv-intake-new",
+          "Inspect intake form",
+          "असली क्लाइंट की गोपनीय जानकारी सिर्फ अधिकृत लोगों तक रखें।"
+        ],
+        [
+          "adv-persons",
+          "View person records",
+          "क्लाइंट इनटेक और संपर्क का रिकॉर्ड कहां मिलेगा?"
+        ],
+        [
+          "adv-matters-new",
+          "Inspect matter form",
+          "मैटर रजिस्टर और फॉर्म का वास्तविक डेमो देखिए।"
+        ],
+        [
+          "adv-case-types",
+          "Review case-type templates",
+          "ये रिकॉर्ड मैनेजमेंट के पेज हैं, किसी मामले का कानूनी निर्णय नहीं।"
+        ],
+        [
+          "adv-matter-templates",
+          "View matter templates",
+          "मैटर फाइल के रिकॉर्ड और टेम्पलेट कहां दिखाई देते हैं?"
+        ],
+        [
+          "adv-dateless",
+          "Review undated records",
+          "कैलेंडर, अनडेटेड और रिमाइंडर पेज का वास्तविक डेमो देखिए।"
+        ],
+        [
+          "adv-to-be-listed",
+          "Inspect listed records",
+          "वास्तविक अदालत की तारीख हमेशा आधिकारिक स्रोत से जांचें।"
+        ],
+        [
+          "adv-reminders",
+          "See reminder workspace",
+          "ऑफिस के शेड्यूल में कौन सा रिकॉर्ड कहां है?"
+        ],
+        [
+          "adv-cause-list",
+          "Review cause-list workspace",
+          "कॉज लिस्ट के रिकॉर्ड कहां दिखाई देते हैं?"
+        ],
+        [
+          "adv-cause-list-imports",
+          "See import records",
+          "रॉयल काउंसल में उपलब्ध इस वास्तविक ऑफिस वर्कस्पेस का डेमो देखिए।"
+        ],
+        [
+          "adv-cause-list-import",
+          "View import form",
+          "ये ऑफिस मैनेजमेंट के पेज हैं, कानूनी सलाह नहीं।"
+        ],
+        [
+          "adv-documents",
+          "Open document workspace",
+          "ऑफिस के दस्तावेज ढूंढने के विकल्प कहां हैं?"
+        ],
+        [
+          "adv-documents-search",
+          "Review search page",
+          "डॉक्यूमेंट वर्कस्पेस, सर्च और टेम्पलेट का वास्तविक डेमो देखिए।"
+        ],
+        [
+          "adv-templates",
+          "Inspect templates",
+          "केवल अधिकृत और सुरक्षित रिकॉर्ड का इस्तेमाल करें।"
+        ],
+        [
+          "adv-templates-new",
+          "View template form",
+          "ऑफिस के दस्तावेज ढूंढने के विकल्प कहां हैं?"
+        ],
+        [
+          "adv-registry",
+          "View registry records",
+          "ये ऑफिस दस्तावेज के विकल्प हैं, कानूनी ड्राफ्ट की सलाह नहीं।"
+        ],
+        [
+          "adv-order-patterns",
+          "Explore pattern settings",
+          "फर्म के फॉर्म और टेम्पलेट का रिकॉर्ड कहां देखें?"
+        ],
+        [
+          "adv-tasks-new",
+          "Inspect task form",
+          "अपनी फर्म की कार्यप्रणाली के अनुसार सेटअप जांचें।"
+        ],
+        [
+          "adv-planner",
+          "View office planner",
+          "किस सदस्य का कौन सा काम है, रिकॉर्ड कहां देखें?"
+        ],
+        [
+          "adv-bills",
+          "Review billing records",
+          "फर्म की बिलिंग और बकाया राशि का रिकॉर्ड कहां देखें?"
+        ],
+        [
+          "adv-receivables",
+          "Inspect receivables",
+          "बिल, रिसीवेबल और रसीद पेज का वास्तविक डेमो देखिए।"
+        ],
+        [
+          "adv-receipts",
+          "View receipts",
+          "फीस की जानकारी अपने पेशेवर नियमों के अनुसार जांचें।"
+        ],
+        [
+          "adv-fees",
+          "See fee records",
+          "फर्म की बिलिंग और बकाया राशि का रिकॉर्ड कहां देखें?"
+        ],
+        [
+          "adv-time",
+          "Open time records",
+          "काम के समय का रिकॉर्ड कैसे दिखाई देता है?"
+        ]
+      ]
+    },
+    {
+      "key": "video-02",
+      "title": "Royal Counsel v10.0.0 Hindi Fresh Installation | PHP, MariaDB, Licence and Admin",
+      "description": "Actual fresh installation of released Royal Counsel v10.0.0 on isolated local PHP and MariaDB demo. Requirements, database, site setup, email, licence, installation complete and real admin login. Production requires valid purchased licence. Software demo only, not legal advice.",
+      "keywords": [
+        "Royal Counsel",
+        "Law firm PHP installation",
+        "MariaDB installation",
+        "GetXTRA"
+      ],
+      "intro_voice": "अपने सर्वर पर लॉ फर्म मैनेजमेंट सॉफ्टवेयर कैसे इंस्टॉल करें? रॉयल काउंसल की वास्तविक इंस्टॉलेशन प्रक्रिया देखते हैं।",
+      "outro_voice": "गेट एक्स्ट्रा पर रॉयल काउंसल का वास्तविक डेमो और खरीदार गाइड देखें।",
+      "chapters": [
+        [
+          "install-requirements",
+          "Hosting requirements",
+          "पी एच पी और जरूरी एक्सटेंशन की जांच करें।"
+        ],
+        [
+          "install-database",
+          "Database connection",
+          "इस डेमो के लिए अलग नया डेटाबेस कॉन्फिगर किया जा रहा है।"
+        ],
+        [
+          "install-site",
+          "Firm site and owner account",
+          "साइट की जानकारी और डेमो मोड चुनें।"
+        ],
+        [
+          "install-mail",
+          "Optional email",
+          "मेल सर्वर बाद में भी सेट किया जा सकता है।"
+        ],
+        [
+          "install-licence",
+          "Local demo licence",
+          "लाइव साइट के लिए वैध खरीदा हुआ लाइसेंस इस्तेमाल करें।"
+        ],
+        [
+          "install-done",
+          "Installation complete",
+          "इंस्टॉलेशन का वास्तविक पूरा होने वाला पेज देखें।"
+        ],
+        [
+          "install-login",
+          "Admin sign-in",
+          "अपने अधिकृत एडमिन अकाउंट से लॉग इन करें।"
+        ],
+        [
+          "install-first-dashboard",
+          "First dashboard",
+          "अब वास्तविक रॉयल काउंसल का डैशबोर्ड खुल गया है।"
+        ]
+      ]
+    }
+  ],
+  "pack": {
+    "version": 1,
+    "folder": "advocate-management-system",
+    "items": [
+      {
+        "no": 1,
+        "key": "video",
+        "kind": "video",
+        "feature": "Royal Counsel v10.0.0 Hindi Features Demo | Advocate & Law Firm Office Management"
+      },
+      {
+        "no": 2,
+        "key": "short-01",
+        "kind": "short",
+        "feature": "Law practice overview"
+      },
+      {
+        "no": 3,
+        "key": "short-02",
+        "kind": "short",
+        "feature": "Matter and case records"
+      },
+      {
+        "no": 4,
+        "key": "reel-01",
+        "kind": "reel",
+        "feature": "Law practice overview"
+      },
+      {
+        "no": 5,
+        "key": "reel-02",
+        "kind": "reel",
+        "feature": "Firm and branch administration"
+      },
+      {
+        "no": 6,
+        "key": "reel-03",
+        "kind": "reel",
+        "feature": "Team and rates"
+      },
+      {
+        "no": 7,
+        "key": "reel-04",
+        "kind": "reel",
+        "feature": "Client and intake records"
+      },
+      {
+        "no": 8,
+        "key": "reel-05",
+        "kind": "reel",
+        "feature": "Matter and case records"
+      },
+      {
+        "no": 9,
+        "key": "reel-06",
+        "kind": "reel",
+        "feature": "Office calendar and scheduling"
+      },
+      {
+        "no": 10,
+        "key": "reel-07",
+        "kind": "reel",
+        "feature": "Cause list and import workspace"
+      },
+      {
+        "no": 11,
+        "key": "reel-08",
+        "kind": "reel",
+        "feature": "Document organisation"
+      },
+      {
+        "no": 12,
+        "key": "post-01",
+        "kind": "post",
+        "feature": "Law practice overview field guide"
+      },
+      {
+        "no": 13,
+        "key": "post-02",
+        "kind": "post",
+        "feature": "Firm and branch administration field guide"
+      },
+      {
+        "no": 14,
+        "key": "post-03",
+        "kind": "post",
+        "feature": "Team and rates field guide"
+      },
+      {
+        "no": 15,
+        "key": "post-04",
+        "kind": "post",
+        "feature": "Client and intake records field guide"
+      },
+      {
+        "no": 16,
+        "key": "post-05",
+        "kind": "post",
+        "feature": "Matter and case records field guide"
+      },
+      {
+        "no": 17,
+        "key": "post-06",
+        "kind": "post",
+        "feature": "Office calendar and scheduling field guide"
+      },
+      {
+        "no": 18,
+        "key": "post-07",
+        "kind": "post",
+        "feature": "Cause list and import workspace field guide"
+      },
+      {
+        "no": 19,
+        "key": "post-08",
+        "kind": "post",
+        "feature": "Document organisation field guide"
+      },
+      {
+        "no": 20,
+        "key": "video-02",
+        "kind": "video",
+        "feature": "Royal Counsel v10.0.0 Hindi Fresh Installation | PHP, MariaDB, Licence and Admin"
+      },
+      {
+        "no": 21,
+        "key": "reel-09",
+        "kind": "reel",
+        "feature": "Templates and registry"
+      },
+      {
+        "no": 22,
+        "key": "reel-10",
+        "kind": "reel",
+        "feature": "Tasks and work organisation"
+      },
+      {
+        "no": 23,
+        "key": "reel-11",
+        "kind": "reel",
+        "feature": "Billing and receivables"
+      },
+      {
+        "no": 24,
+        "key": "reel-12",
+        "kind": "reel",
+        "feature": "Time records and timesheets"
+      },
+      {
+        "no": 25,
+        "key": "reel-13",
+        "kind": "reel",
+        "feature": "Receipts and accounting workspace"
+      },
+      {
+        "no": 26,
+        "key": "reel-14",
+        "kind": "reel",
+        "feature": "Privacy and confidentiality workspace"
+      },
+      {
+        "no": 27,
+        "key": "reel-15",
+        "kind": "reel",
+        "feature": "Client-facing portal"
+      },
+      {
+        "no": 28,
+        "key": "reel-16",
+        "kind": "reel",
+        "feature": "Practice operations reports"
+      },
+      {
+        "no": 29,
+        "key": "post-09",
+        "kind": "post",
+        "feature": "Templates and registry field guide"
+      },
+      {
+        "no": 30,
+        "key": "post-10",
+        "kind": "post",
+        "feature": "Tasks and work organisation field guide"
+      },
+      {
+        "no": 31,
+        "key": "post-11",
+        "kind": "post",
+        "feature": "Billing and receivables field guide"
+      },
+      {
+        "no": 32,
+        "key": "post-12",
+        "kind": "post",
+        "feature": "Time records and timesheets field guide"
+      },
+      {
+        "no": 33,
+        "key": "post-13",
+        "kind": "post",
+        "feature": "Receipts and accounting workspace field guide"
+      },
+      {
+        "no": 34,
+        "key": "post-14",
+        "kind": "post",
+        "feature": "Privacy and confidentiality workspace field guide"
+      },
+      {
+        "no": 35,
+        "key": "post-15",
+        "kind": "post",
+        "feature": "Client-facing portal field guide"
+      },
+      {
+        "no": 36,
+        "key": "post-16",
+        "kind": "post",
+        "feature": "Practice operations reports field guide"
+      },
+      {
+        "no": 37,
+        "key": "story-01",
+        "kind": "story",
+        "feature": "Office calendar and scheduling"
+      },
+      {
+        "no": 38,
+        "key": "story-02",
+        "kind": "story",
+        "feature": "Privacy and confidentiality workspace"
+      }
+    ]
+  }
+}
