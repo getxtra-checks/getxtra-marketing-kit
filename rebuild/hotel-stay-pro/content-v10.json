@@ -1,0 +1,1808 @@
+{
+  "brand": "Hotel Stay Pro",
+  "by": "GetXTRA",
+  "version": "10.0.0",
+  "folder": "hotel-management-system",
+  "palette": {
+    "dark": "#0B1530",
+    "surface": "#14213D",
+    "mint": "#E3C464",
+    "accent": "#C9A227",
+    "white": "#F7F1E3"
+  },
+  "voice": "hi-IN-MadhurNeural",
+  "source": {
+    "version": "10.0.0",
+    "archive_sha256": "4f7f7768f224b7c575afdc0ae20337bec5b5f7d8313c54a2f12a2368aecd3941",
+    "source_run": "Eyeeyenew/New 52971370535",
+    "local_runtime": "PHP 8.4.29 / MariaDB 11.8.9",
+    "synthetic_demo": true
+  },
+  "disclosure": {
+    "visible": "AI-ASSISTED / REAL PRODUCT UI",
+    "caption": "AI-generated narration; original conceptual motion graphics and actual software UI with fictional hotel demo records only where shown."
+  },
+  "reels": [
+    {
+      "key": "reel-01",
+      "style": "cinematic-urgency",
+      "hook": "Check-in rush? Start at the front desk.",
+      "feature": "Hotel front desk overview",
+      "shots": [
+        "hotel-dashboard",
+        "hotel-desk",
+        "hotel-stays",
+        "hotel-frontdesk-settings"
+      ],
+      "points": [
+        "Open hotel dashboard",
+        "View front desk board",
+        "Review stays",
+        "Inspect front desk setup"
+      ],
+      "voice": [
+        "चेक इन के समय होटल की अलग अलग डेस्क का रिकॉर्ड कहां देखें?",
+        "होटल डैशबोर्ड, फ्रंट डेस्क और स्टे रिकॉर्ड का वास्तविक डेमो देखिए।",
+        "अपनी प्रॉपर्टी के फ्रंट डेस्क सेटअप विकल्प खरीदने से पहले जांचें।"
+      ],
+      "keywords": [
+        "Hotel front desk overview",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-02",
+      "style": "technical-blueprint",
+      "hook": "Booking arrived? Find the reservation.",
+      "feature": "Reservations and waitlist",
+      "shots": [
+        "hotel-reservations",
+        "hotel-groups",
+        "hotel-allotments",
+        "hotel-waitlist"
+      ],
+      "points": [
+        "Open reservation list",
+        "Review group blocks",
+        "Inspect allotments",
+        "See waitlist records"
+      ],
+      "voice": [
+        "नई बुकिंग आई तो रिजर्वेशन का रिकॉर्ड कहां मिलेगा?",
+        "रिजर्वेशन, ग्रुप ब्लॉक और अलॉटमेंट पेज का असली डेमो देखिए।",
+        "वेटलिस्ट के रिकॉर्ड का अलग इंटरफेस भी मौजूद है।"
+      ],
+      "keywords": [
+        "Reservations and waitlist",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-03",
+      "style": "day-in-the-life",
+      "hook": "Room available? Read the tape chart.",
+      "feature": "Room availability and inventory",
+      "shots": [
+        "hotel-inventory",
+        "hotel-tape-chart",
+        "hotel-out-of-order",
+        "hotel-restrictions"
+      ],
+      "points": [
+        "Open availability calendar",
+        "Inspect tape chart",
+        "Review out-of-order rooms",
+        "See restrictions"
+      ],
+      "voice": [
+        "कमरा खाली है या बुक, इसका रिकॉर्ड किस पेज पर देखें?",
+        "अवेलेबिलिटी कैलेंडर और टेप चार्ट का असली डेमो देखिए।",
+        "आउट ऑफ ऑर्डर और रेस्ट्रिक्शन रिकॉर्ड की भी समीक्षा करें।"
+      ],
+      "keywords": [
+        "Room availability and inventory",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-04",
+      "style": "myth-reveal",
+      "hook": "Weekend rate? Check the calendar.",
+      "feature": "Rates and restrictions",
+      "shots": [
+        "hotel-rate-calendar",
+        "hotel-restrictions",
+        "hotel-inventory",
+        "hotel-smart-pricing"
+      ],
+      "points": [
+        "Open rate calendar",
+        "Inspect restrictions",
+        "Review inventory",
+        "Explore pricing workspace"
+      ],
+      "voice": [
+        "वीकेंड की कीमत बदलती है तो रेट कैलेंडर कहां देखें?",
+        "रेट कैलेंडर, रेस्ट्रिक्शन और इन्वेंट्री के असली पेज देखिए।",
+        "प्राइसिंग वर्कस्पेस के विकल्प अपनी जरूरत के अनुसार जांचें।"
+      ],
+      "keywords": [
+        "Rates and restrictions",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-05",
+      "style": "modular-mosaic",
+      "hook": "Guest folio? Review the bill.",
+      "feature": "Folios and GST invoices",
+      "shots": [
+        "hotel-folios",
+        "hotel-invoices",
+        "hotel-gst",
+        "hotel-invoice-settings"
+      ],
+      "points": [
+        "Review guest folios",
+        "Inspect invoices",
+        "View GST workspace",
+        "Check invoice settings"
+      ],
+      "voice": [
+        "गेस्ट का फोलियो और इनवॉइस रिकॉर्ड अलग अलग क्यों ढूंढना?",
+        "फोलियो, बिल और जी एस टी पेज का वास्तविक डेमो देखिए।",
+        "इनवॉइस की सेटिंग अपने होटल की जरूरत के अनुसार जांचें।"
+      ],
+      "keywords": [
+        "Folios and GST invoices",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-06",
+      "style": "brand-reveal",
+      "hook": "Cashier closing? Check the ledger.",
+      "feature": "Cashier and settlements",
+      "shots": [
+        "hotel-cashier",
+        "hotel-cashier-settlements",
+        "hotel-accounting",
+        "hotel-city-ledger"
+      ],
+      "points": [
+        "Open cashier workspace",
+        "Inspect settlements",
+        "Review accounting records",
+        "Explore city ledger"
+      ],
+      "voice": [
+        "कैशियर की शिफ्ट बंद होने पर पैसा कहां दर्ज दिखता है?",
+        "कैशियर और सेटलमेंट के असली पेज डेमो में देखें।",
+        "अकाउंटिंग और सिटी लेजर के रिकॉर्ड की समीक्षा का इंटरफेस भी है।"
+      ],
+      "keywords": [
+        "Cashier and settlements",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-07",
+      "style": "analytics-lens",
+      "hook": "Room ready? See housekeeping.",
+      "feature": "Housekeeping operations",
+      "shots": [
+        "hotel-housekeeping",
+        "hotel-housekeeping-tasks",
+        "hotel-housekeeping-discrepancies",
+        "hotel-housekeeping-linen"
+      ],
+      "points": [
+        "Open housekeeping",
+        "View assigned tasks",
+        "Inspect discrepancies",
+        "Review linen records"
+      ],
+      "voice": [
+        "कमरा तैयार है या नहीं, हाउसकीपिंग का रिकॉर्ड कहां देखें?",
+        "हाउसकीपिंग और टास्क पेज का असली डेमो देखिए।",
+        "डिस्क्रेपेंसी और लिनन रिकॉर्ड के पेज भी मौजूद हैं।"
+      ],
+      "keywords": [
+        "Housekeeping operations",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-08",
+      "style": "people-first",
+      "hook": "Asset issue? Track maintenance.",
+      "feature": "Maintenance and assets",
+      "shots": [
+        "hotel-maintenance",
+        "hotel-maintenance-assets",
+        "hotel-maintenance-plans",
+        "hotel-maintenance-dates"
+      ],
+      "points": [
+        "Open maintenance workspace",
+        "Review asset records",
+        "Inspect plans",
+        "See planned dates"
+      ],
+      "voice": [
+        "होटल में उपकरण की समस्या आई तो उसका रिकॉर्ड कहां देखें?",
+        "मेंटेनेंस, एसेट और प्लान के वास्तविक पेज डेमो में देखिए।",
+        "आने वाली तारीखों के रिकॉर्ड की समीक्षा भी कर सकते हैं।"
+      ],
+      "keywords": [
+        "Maintenance and assets",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-09",
+      "style": "before-after",
+      "hook": "Direct booking? Explore the guest page.",
+      "feature": "Booking engine and website",
+      "shots": [
+        "hotel-booking-engine",
+        "hotel-booking-engine-bookings",
+        "public-home",
+        "book"
+      ],
+      "points": [
+        "Open booking engine",
+        "Inspect booking records",
+        "View public website",
+        "Explore booking page"
+      ],
+      "voice": [
+        "ग्राहक को सीधे होटल बुकिंग का पेज कैसे दिखेगा?",
+        "बुकिंग इंजन और वेबसाइट का असली डेमो देखिए।",
+        "खरीदने से पहले बुकिंग और होस्टिंग के विकल्प जांचें।"
+      ],
+      "keywords": [
+        "Booking engine and website",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-10",
+      "style": "developer-inspect",
+      "hook": "OTA booking? Review the channel.",
+      "feature": "Channel management",
+      "shots": [
+        "hotel-channels",
+        "hotel-channels-parity",
+        "hotel-channels-settlements",
+        "hotel-channels-reconcile"
+      ],
+      "points": [
+        "Review channels",
+        "Inspect parity page",
+        "Open channel settlements",
+        "Review reconciliation"
+      ],
+      "voice": [
+        "अलग अलग बुकिंग चैनल का रिकॉर्ड कहां देखें?",
+        "चैनल और पैरिटी पेज का असली डेमो देखिए।",
+        "सेटलमेंट और रिकंसिलिएशन के विकल्प भी जांच सकते हैं।"
+      ],
+      "keywords": [
+        "Channel management",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-11",
+      "style": "checklist-motion",
+      "hook": "Banquet booked? Review the diary.",
+      "feature": "Events and banquets",
+      "shots": [
+        "hotel-banquets",
+        "hotel-banquets-diary",
+        "hotel-banquets-setup",
+        "hotel-groups"
+      ],
+      "points": [
+        "Open banquet overview",
+        "Inspect event diary",
+        "Review banquet setup",
+        "See group records"
+      ],
+      "voice": [
+        "बैंक्वेट और इवेंट का शेड्यूल कहां दिखता है?",
+        "बैंक्वेट डायरी और सेटअप का वास्तविक डेमो देखें।",
+        "ग्रुप रिकॉर्ड की समीक्षा का अलग पेज भी मौजूद है।"
+      ],
+      "keywords": [
+        "Events and banquets",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-12",
+      "style": "buyer-question",
+      "hook": "Breakfast charged? Check the POS.",
+      "feature": "Hotel point of sale",
+      "shots": [
+        "hotel-pos",
+        "hotel-pos-breakfast",
+        "hotel-pos-minibar",
+        "hotel-store"
+      ],
+      "points": [
+        "Open hotel POS",
+        "Inspect breakfast workspace",
+        "Review minibar records",
+        "See store workspace"
+      ],
+      "voice": [
+        "नाश्ते या मिनी बार की एंट्री कहां दिखाई देती है?",
+        "होटल के पी ओ एस, ब्रेकफास्ट और मिनी बार पेज का डेमो देखिए।",
+        "स्टोर वर्कस्पेस के रिकॉर्ड की समीक्षा भी उपलब्ध है।"
+      ],
+      "keywords": [
+        "Hotel point of sale",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-13",
+      "style": "screen-tour",
+      "hook": "Guest request? Review the record.",
+      "feature": "Guest profiles and requests",
+      "shots": [
+        "hotel-guests",
+        "hotel-guest-requests",
+        "hotel-guests-duplicates",
+        "hotel-privacy"
+      ],
+      "points": [
+        "Open guest records",
+        "Inspect guest requests",
+        "Review duplicate records",
+        "Explore privacy workspace"
+      ],
+      "voice": [
+        "गेस्ट की रिक्वेस्ट और रिकॉर्ड किस पेज पर देखें?",
+        "गेस्ट लिस्ट और रिक्वेस्ट का वास्तविक काल्पनिक डेमो देखिए।",
+        "असली अतिथि की जानकारी हमेशा अधिकृत स्टाफ तक सीमित रखें।"
+      ],
+      "keywords": [
+        "Guest profiles and requests",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-14",
+      "style": "precision-zoom",
+      "hook": "Night audit? See the day-end tools.",
+      "feature": "Night audit and reliability",
+      "shots": [
+        "hotel-night-audit",
+        "hotel-reliability",
+        "hotel-downtime",
+        "hotel-reports-performance"
+      ],
+      "points": [
+        "Open night audit",
+        "Inspect reliability workspace",
+        "Review downtime page",
+        "Explore performance reports"
+      ],
+      "voice": [
+        "दिन खत्म होने पर नाइट ऑडिट और रिकॉर्ड कहां देखेंगे?",
+        "नाइट ऑडिट वर्कस्पेस और होटल की रिपोर्ट का वास्तविक डेमो देखिए।",
+        "अपने होटल के काम के अनुसार सेटअप विकल्प जांचें।"
+      ],
+      "keywords": [
+        "Night audit and reliability",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-15",
+      "style": "decision-matrix",
+      "hook": "Next week busy? Explore planning.",
+      "feature": "Smart planning workspace",
+      "shots": [
+        "hotel-smart",
+        "hotel-smart-pricing",
+        "hotel-smart-rooms",
+        "hotel-smart-operations"
+      ],
+      "points": [
+        "Open smart workspace",
+        "Review pricing tools",
+        "Inspect rooms planning",
+        "Explore operations"
+      ],
+      "voice": [
+        "आने वाले दिनों की प्लानिंग के विकल्प कहां देखें?",
+        "स्मार्ट वर्कस्पेस, प्राइसिंग और कमरे के पेज का वास्तविक डेमो देखिए।",
+        "यह सॉफ्टवेयर का इंटरफेस है, किसी परिणाम की गारंटी नहीं।"
+      ],
+      "keywords": [
+        "Smart planning workspace",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-16",
+      "style": "calm-editorial",
+      "hook": "Month-end review? Read the reports.",
+      "feature": "Performance and reporting",
+      "shots": [
+        "hotel-reports-performance",
+        "hotel-reports-pace",
+        "hotel-reports-budgets",
+        "hotel-reports-guests"
+      ],
+      "points": [
+        "Open performance reports",
+        "Inspect booking pace",
+        "Review budget reports",
+        "Explore guest reports"
+      ],
+      "voice": [
+        "महीने के अंत में होटल की रिपोर्ट कहां दिखाई देती है?",
+        "परफॉर्मेंस, बुकिंग पेस और बजट पेज का असली डेमो देखिए।",
+        "रिपोर्ट के विकल्प अपनी प्रॉपर्टी की जरूरत के हिसाब से देखें।"
+      ],
+      "keywords": [
+        "Performance and reporting",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "key": "post-01",
+      "style": "editorial",
+      "hook": "Hotel front desk overview field guide",
+      "feature": "Hotel front desk overview field guide",
+      "shots": [
+        "hotel-dashboard",
+        "hotel-desk",
+        "hotel-stays",
+        "hotel-frontdesk-settings"
+      ],
+      "points": [
+        "Open hotel dashboard",
+        "View front desk board",
+        "Review stays",
+        "Inspect front desk setup",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Hotel front desk overview",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "hotel-dashboard",
+        "hotel-dashboard",
+        "hotel-desk",
+        "hotel-stays",
+        "hotel-frontdesk-settings",
+        "hotel-frontdesk-settings",
+        "hotel-frontdesk-settings"
+      ],
+      "slide_notes": [
+        "Open hotel dashboard. Actual fictional hotel demo only.",
+        "View front desk board. Actual fictional hotel demo only.",
+        "Review stays. Actual fictional hotel demo only.",
+        "Inspect front desk setup. Actual fictional hotel demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-02",
+      "style": "blueprint",
+      "hook": "Reservations and waitlist field guide",
+      "feature": "Reservations and waitlist field guide",
+      "shots": [
+        "hotel-reservations",
+        "hotel-groups",
+        "hotel-allotments",
+        "hotel-waitlist"
+      ],
+      "points": [
+        "Open reservation list",
+        "Review group blocks",
+        "Inspect allotments",
+        "See waitlist records",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Reservations and waitlist",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "hotel-reservations",
+        "hotel-reservations",
+        "hotel-groups",
+        "hotel-allotments",
+        "hotel-waitlist",
+        "hotel-waitlist",
+        "hotel-waitlist"
+      ],
+      "slide_notes": [
+        "Open reservation list. Actual fictional hotel demo only.",
+        "Review group blocks. Actual fictional hotel demo only.",
+        "Inspect allotments. Actual fictional hotel demo only.",
+        "See waitlist records. Actual fictional hotel demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-03",
+      "style": "timeline",
+      "hook": "Room availability and inventory field guide",
+      "feature": "Room availability and inventory field guide",
+      "shots": [
+        "hotel-inventory",
+        "hotel-tape-chart",
+        "hotel-out-of-order",
+        "hotel-restrictions"
+      ],
+      "points": [
+        "Open availability calendar",
+        "Inspect tape chart",
+        "Review out-of-order rooms",
+        "See restrictions",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Room availability and inventory",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "hotel-inventory",
+        "hotel-inventory",
+        "hotel-tape-chart",
+        "hotel-out-of-order",
+        "hotel-restrictions",
+        "hotel-restrictions",
+        "hotel-restrictions"
+      ],
+      "slide_notes": [
+        "Open availability calendar. Actual fictional hotel demo only.",
+        "Inspect tape chart. Actual fictional hotel demo only.",
+        "Review out-of-order rooms. Actual fictional hotel demo only.",
+        "See restrictions. Actual fictional hotel demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-04",
+      "style": "myth",
+      "hook": "Rates and restrictions field guide",
+      "feature": "Rates and restrictions field guide",
+      "shots": [
+        "hotel-rate-calendar",
+        "hotel-restrictions",
+        "hotel-inventory",
+        "hotel-smart-pricing"
+      ],
+      "points": [
+        "Open rate calendar",
+        "Inspect restrictions",
+        "Review inventory",
+        "Explore pricing workspace",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Rates and restrictions",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "hotel-rate-calendar",
+        "hotel-rate-calendar",
+        "hotel-restrictions",
+        "hotel-inventory",
+        "hotel-smart-pricing",
+        "hotel-smart-pricing",
+        "hotel-smart-pricing"
+      ],
+      "slide_notes": [
+        "Open rate calendar. Actual fictional hotel demo only.",
+        "Inspect restrictions. Actual fictional hotel demo only.",
+        "Review inventory. Actual fictional hotel demo only.",
+        "Explore pricing workspace. Actual fictional hotel demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-05",
+      "style": "showcase",
+      "hook": "Folios and GST invoices field guide",
+      "feature": "Folios and GST invoices field guide",
+      "shots": [
+        "hotel-folios",
+        "hotel-invoices",
+        "hotel-gst",
+        "hotel-invoice-settings"
+      ],
+      "points": [
+        "Review guest folios",
+        "Inspect invoices",
+        "View GST workspace",
+        "Check invoice settings",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Folios and GST invoices",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "hotel-folios",
+        "hotel-folios",
+        "hotel-invoices",
+        "hotel-gst",
+        "hotel-invoice-settings",
+        "hotel-invoice-settings",
+        "hotel-invoice-settings"
+      ],
+      "slide_notes": [
+        "Review guest folios. Actual fictional hotel demo only.",
+        "Inspect invoices. Actual fictional hotel demo only.",
+        "View GST workspace. Actual fictional hotel demo only.",
+        "Check invoice settings. Actual fictional hotel demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-06",
+      "style": "brand",
+      "hook": "Cashier and settlements field guide",
+      "feature": "Cashier and settlements field guide",
+      "shots": [
+        "hotel-cashier",
+        "hotel-cashier-settlements",
+        "hotel-accounting",
+        "hotel-city-ledger"
+      ],
+      "points": [
+        "Open cashier workspace",
+        "Inspect settlements",
+        "Review accounting records",
+        "Explore city ledger",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Cashier and settlements",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "hotel-cashier",
+        "hotel-cashier",
+        "hotel-cashier-settlements",
+        "hotel-accounting",
+        "hotel-city-ledger",
+        "hotel-city-ledger",
+        "hotel-city-ledger"
+      ],
+      "slide_notes": [
+        "Open cashier workspace. Actual fictional hotel demo only.",
+        "Inspect settlements. Actual fictional hotel demo only.",
+        "Review accounting records. Actual fictional hotel demo only.",
+        "Explore city ledger. Actual fictional hotel demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-07",
+      "style": "data",
+      "hook": "Housekeeping operations field guide",
+      "feature": "Housekeeping operations field guide",
+      "shots": [
+        "hotel-housekeeping",
+        "hotel-housekeeping-tasks",
+        "hotel-housekeeping-discrepancies",
+        "hotel-housekeeping-linen"
+      ],
+      "points": [
+        "Open housekeeping",
+        "View assigned tasks",
+        "Inspect discrepancies",
+        "Review linen records",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Housekeeping operations",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "hotel-housekeeping",
+        "hotel-housekeeping",
+        "hotel-housekeeping-tasks",
+        "hotel-housekeeping-discrepancies",
+        "hotel-housekeeping-linen",
+        "hotel-housekeeping-linen",
+        "hotel-housekeeping-linen"
+      ],
+      "slide_notes": [
+        "Open housekeeping. Actual fictional hotel demo only.",
+        "View assigned tasks. Actual fictional hotel demo only.",
+        "Inspect discrepancies. Actual fictional hotel demo only.",
+        "Review linen records. Actual fictional hotel demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-08",
+      "style": "calm",
+      "hook": "Maintenance and assets field guide",
+      "feature": "Maintenance and assets field guide",
+      "shots": [
+        "hotel-maintenance",
+        "hotel-maintenance-assets",
+        "hotel-maintenance-plans",
+        "hotel-maintenance-dates"
+      ],
+      "points": [
+        "Open maintenance workspace",
+        "Review asset records",
+        "Inspect plans",
+        "See planned dates",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Maintenance and assets",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "hotel-maintenance",
+        "hotel-maintenance",
+        "hotel-maintenance-assets",
+        "hotel-maintenance-plans",
+        "hotel-maintenance-dates",
+        "hotel-maintenance-dates",
+        "hotel-maintenance-dates"
+      ],
+      "slide_notes": [
+        "Open maintenance workspace. Actual fictional hotel demo only.",
+        "Review asset records. Actual fictional hotel demo only.",
+        "Inspect plans. Actual fictional hotel demo only.",
+        "See planned dates. Actual fictional hotel demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-09",
+      "style": "campaign",
+      "hook": "Booking engine and website field guide",
+      "feature": "Booking engine and website field guide",
+      "shots": [
+        "hotel-booking-engine",
+        "hotel-booking-engine-bookings",
+        "public-home",
+        "book"
+      ],
+      "points": [
+        "Open booking engine",
+        "Inspect booking records",
+        "View public website",
+        "Explore booking page",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Booking engine and website",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "hotel-booking-engine",
+        "hotel-booking-engine",
+        "hotel-booking-engine-bookings",
+        "public-home",
+        "book",
+        "book",
+        "book"
+      ],
+      "slide_notes": [
+        "Open booking engine. Actual fictional hotel demo only.",
+        "Inspect booking records. Actual fictional hotel demo only.",
+        "View public website. Actual fictional hotel demo only.",
+        "Explore booking page. Actual fictional hotel demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-10",
+      "style": "technical",
+      "hook": "Channel management field guide",
+      "feature": "Channel management field guide",
+      "shots": [
+        "hotel-channels",
+        "hotel-channels-parity",
+        "hotel-channels-settlements",
+        "hotel-channels-reconcile"
+      ],
+      "points": [
+        "Review channels",
+        "Inspect parity page",
+        "Open channel settlements",
+        "Review reconciliation",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Channel management",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "hotel-channels",
+        "hotel-channels",
+        "hotel-channels-parity",
+        "hotel-channels-settlements",
+        "hotel-channels-reconcile",
+        "hotel-channels-reconcile",
+        "hotel-channels-reconcile"
+      ],
+      "slide_notes": [
+        "Review channels. Actual fictional hotel demo only.",
+        "Inspect parity page. Actual fictional hotel demo only.",
+        "Open channel settlements. Actual fictional hotel demo only.",
+        "Review reconciliation. Actual fictional hotel demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-11",
+      "style": "checklist",
+      "hook": "Events and banquets field guide",
+      "feature": "Events and banquets field guide",
+      "shots": [
+        "hotel-banquets",
+        "hotel-banquets-diary",
+        "hotel-banquets-setup",
+        "hotel-groups"
+      ],
+      "points": [
+        "Open banquet overview",
+        "Inspect event diary",
+        "Review banquet setup",
+        "See group records",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Events and banquets",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "hotel-banquets",
+        "hotel-banquets",
+        "hotel-banquets-diary",
+        "hotel-banquets-setup",
+        "hotel-groups",
+        "hotel-groups",
+        "hotel-groups"
+      ],
+      "slide_notes": [
+        "Open banquet overview. Actual fictional hotel demo only.",
+        "Inspect event diary. Actual fictional hotel demo only.",
+        "Review banquet setup. Actual fictional hotel demo only.",
+        "See group records. Actual fictional hotel demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-12",
+      "style": "faq",
+      "hook": "Hotel point of sale field guide",
+      "feature": "Hotel point of sale field guide",
+      "shots": [
+        "hotel-pos",
+        "hotel-pos-breakfast",
+        "hotel-pos-minibar",
+        "hotel-store"
+      ],
+      "points": [
+        "Open hotel POS",
+        "Inspect breakfast workspace",
+        "Review minibar records",
+        "See store workspace",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Hotel point of sale",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "hotel-pos",
+        "hotel-pos",
+        "hotel-pos-breakfast",
+        "hotel-pos-minibar",
+        "hotel-store",
+        "hotel-store",
+        "hotel-store"
+      ],
+      "slide_notes": [
+        "Open hotel POS. Actual fictional hotel demo only.",
+        "Inspect breakfast workspace. Actual fictional hotel demo only.",
+        "Review minibar records. Actual fictional hotel demo only.",
+        "See store workspace. Actual fictional hotel demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-13",
+      "style": "tour",
+      "hook": "Guest profiles and requests field guide",
+      "feature": "Guest profiles and requests field guide",
+      "shots": [
+        "hotel-guests",
+        "hotel-guest-requests",
+        "hotel-guests-duplicates",
+        "hotel-privacy"
+      ],
+      "points": [
+        "Open guest records",
+        "Inspect guest requests",
+        "Review duplicate records",
+        "Explore privacy workspace",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Guest profiles and requests",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "hotel-guests",
+        "hotel-guests",
+        "hotel-guest-requests",
+        "hotel-guests-duplicates",
+        "hotel-privacy",
+        "hotel-privacy",
+        "hotel-privacy"
+      ],
+      "slide_notes": [
+        "Open guest records. Actual fictional hotel demo only.",
+        "Inspect guest requests. Actual fictional hotel demo only.",
+        "Review duplicate records. Actual fictional hotel demo only.",
+        "Explore privacy workspace. Actual fictional hotel demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-14",
+      "style": "tips",
+      "hook": "Night audit and reliability field guide",
+      "feature": "Night audit and reliability field guide",
+      "shots": [
+        "hotel-night-audit",
+        "hotel-reliability",
+        "hotel-downtime",
+        "hotel-reports-performance"
+      ],
+      "points": [
+        "Open night audit",
+        "Inspect reliability workspace",
+        "Review downtime page",
+        "Explore performance reports",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Night audit and reliability",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "hotel-night-audit",
+        "hotel-night-audit",
+        "hotel-reliability",
+        "hotel-downtime",
+        "hotel-reports-performance",
+        "hotel-reports-performance",
+        "hotel-reports-performance"
+      ],
+      "slide_notes": [
+        "Open night audit. Actual fictional hotel demo only.",
+        "Inspect reliability workspace. Actual fictional hotel demo only.",
+        "Review downtime page. Actual fictional hotel demo only.",
+        "Explore performance reports. Actual fictional hotel demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-15",
+      "style": "decision",
+      "hook": "Smart planning workspace field guide",
+      "feature": "Smart planning workspace field guide",
+      "shots": [
+        "hotel-smart",
+        "hotel-smart-pricing",
+        "hotel-smart-rooms",
+        "hotel-smart-operations"
+      ],
+      "points": [
+        "Open smart workspace",
+        "Review pricing tools",
+        "Inspect rooms planning",
+        "Explore operations",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Smart planning workspace",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "hotel-smart",
+        "hotel-smart",
+        "hotel-smart-pricing",
+        "hotel-smart-rooms",
+        "hotel-smart-operations",
+        "hotel-smart-operations",
+        "hotel-smart-operations"
+      ],
+      "slide_notes": [
+        "Open smart workspace. Actual fictional hotel demo only.",
+        "Review pricing tools. Actual fictional hotel demo only.",
+        "Inspect rooms planning. Actual fictional hotel demo only.",
+        "Explore operations. Actual fictional hotel demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-16",
+      "style": "people",
+      "hook": "Performance and reporting field guide",
+      "feature": "Performance and reporting field guide",
+      "shots": [
+        "hotel-reports-performance",
+        "hotel-reports-pace",
+        "hotel-reports-budgets",
+        "hotel-reports-guests"
+      ],
+      "points": [
+        "Open performance reports",
+        "Inspect booking pace",
+        "Review budget reports",
+        "Explore guest reports",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Performance and reporting",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "hotel-reports-performance",
+        "hotel-reports-performance",
+        "hotel-reports-pace",
+        "hotel-reports-budgets",
+        "hotel-reports-guests",
+        "hotel-reports-guests",
+        "hotel-reports-guests"
+      ],
+      "slide_notes": [
+        "Open performance reports. Actual fictional hotel demo only.",
+        "Inspect booking pace. Actual fictional hotel demo only.",
+        "Review budget reports. Actual fictional hotel demo only.",
+        "Explore guest reports. Actual fictional hotel demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase."
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "key": "short-01",
+      "style": "fast-kinetic",
+      "hook": "Hotel check-in? See the actual front desk.",
+      "feature": "Hotel front desk overview",
+      "shots": [
+        "hotel-dashboard",
+        "hotel-desk",
+        "hotel-stays",
+        "hotel-frontdesk-settings"
+      ],
+      "points": [
+        "Open hotel dashboard",
+        "View front desk board",
+        "Review stays",
+        "Inspect front desk setup"
+      ],
+      "voice": [
+        "चेक इन के समय होटल की अलग अलग डेस्क का रिकॉर्ड कहां देखें?",
+        "होटल डैशबोर्ड, फ्रंट डेस्क और स्टे रिकॉर्ड का वास्तविक डेमो देखिए।",
+        "अपनी प्रॉपर्टी के फ्रंट डेस्क सेटअप विकल्प खरीदने से पहले जांचें।"
+      ],
+      "keywords": [
+        "Hotel front desk overview",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "short-02",
+      "style": "sales-journey",
+      "hook": "Room status? Read the booking calendar.",
+      "feature": "Room availability and inventory",
+      "shots": [
+        "hotel-inventory",
+        "hotel-tape-chart",
+        "hotel-out-of-order",
+        "hotel-restrictions"
+      ],
+      "points": [
+        "Open availability calendar",
+        "Inspect tape chart",
+        "Review out-of-order rooms",
+        "See restrictions"
+      ],
+      "voice": [
+        "कमरा खाली है या बुक, इसका रिकॉर्ड किस पेज पर देखें?",
+        "अवेलेबिलिटी कैलेंडर और टेप चार्ट का असली डेमो देखिए।",
+        "आउट ऑफ ऑर्डर और रेस्ट्रिक्शन रिकॉर्ड की भी समीक्षा करें।"
+      ],
+      "keywords": [
+        "Room availability and inventory",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "key": "story-01",
+      "style": "urgent-story",
+      "hook": "Room ready? See housekeeping.",
+      "feature": "Housekeeping operations",
+      "shots": [
+        "hotel-housekeeping",
+        "hotel-housekeeping-tasks"
+      ],
+      "points": [
+        "Open housekeeping",
+        "View assigned tasks"
+      ],
+      "voice": [
+        "कमरा तैयार है या नहीं, हाउसकीपिंग का रिकॉर्ड कहां देखें?",
+        "हाउसकीपिंग और टास्क पेज का असली डेमो देखिए।"
+      ],
+      "keywords": [
+        "Housekeeping operations",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "story-02",
+      "style": "technical-story",
+      "hook": "Direct booking? Explore the guest page.",
+      "feature": "Booking engine and website",
+      "shots": [
+        "hotel-booking-engine",
+        "hotel-booking-engine-bookings"
+      ],
+      "points": [
+        "Open booking engine",
+        "Inspect booking records"
+      ],
+      "voice": [
+        "ग्राहक को सीधे होटल बुकिंग का पेज कैसे दिखेगा?",
+        "बुकिंग इंजन और वेबसाइट का असली डेमो देखिए।"
+      ],
+      "keywords": [
+        "Booking engine and website",
+        "Hotel Stay Pro",
+        "hotel management room booking software",
+        "hotel PMS PHP script",
+        "GetXTRA"
+      ]
+    }
+  ],
+  "long": [
+    {
+      "key": "video",
+      "title": "Hotel Stay Pro v10.0.0 Hindi Features Demo | Front Desk, Reservations, Rooms, Billing and Housekeeping",
+      "description": "Actual native Hotel Stay Pro v10.0.0 screen recordings from a local fictional demo hotel. Explore front desk, reservations, rooms, rates, folios, booking engine, housekeeping and reports. Review hosting and licence requirements before purchase.",
+      "keywords": [
+        "Hotel Stay Pro",
+        "Hotel management software",
+        "Hotel PMS PHP script",
+        "Hotel room booking",
+        "GetXTRA"
+      ],
+      "intro_voice": "होटल की बुकिंग, कमरों की उपलब्धता, फ्रंट डेस्क और बिलिंग के रिकॉर्ड कैसे दिखते हैं? होटल स्टे प्रो का वास्तविक सॉफ्टवेयर डेमो देखिए।",
+      "outro_voice": "होटल स्टे प्रो, बाय गेट एक्स्ट्रा। खरीदने से पहले वास्तविक डेमो, होस्टिंग और लाइसेंस की जानकारी देखें।",
+      "chapters": [
+        [
+          "hotel-dashboard",
+          "Open hotel dashboard",
+          "चेक इन के समय होटल की अलग अलग डेस्क का रिकॉर्ड कहां देखें?"
+        ],
+        [
+          "hotel-desk",
+          "View front desk board",
+          "होटल डैशबोर्ड, फ्रंट डेस्क और स्टे रिकॉर्ड का वास्तविक डेमो देखिए।"
+        ],
+        [
+          "hotel-stays",
+          "Review stays",
+          "अपनी प्रॉपर्टी के फ्रंट डेस्क सेटअप विकल्प खरीदने से पहले जांचें।"
+        ],
+        [
+          "hotel-frontdesk-settings",
+          "Inspect front desk setup",
+          "चेक इन के समय होटल की अलग अलग डेस्क का रिकॉर्ड कहां देखें?"
+        ],
+        [
+          "hotel-reservations",
+          "Open reservation list",
+          "नई बुकिंग आई तो रिजर्वेशन का रिकॉर्ड कहां मिलेगा?"
+        ],
+        [
+          "hotel-groups",
+          "Review group blocks",
+          "रिजर्वेशन, ग्रुप ब्लॉक और अलॉटमेंट पेज का असली डेमो देखिए।"
+        ],
+        [
+          "hotel-allotments",
+          "Inspect allotments",
+          "वेटलिस्ट के रिकॉर्ड का अलग इंटरफेस भी मौजूद है।"
+        ],
+        [
+          "hotel-waitlist",
+          "See waitlist records",
+          "नई बुकिंग आई तो रिजर्वेशन का रिकॉर्ड कहां मिलेगा?"
+        ],
+        [
+          "hotel-inventory",
+          "Open availability calendar",
+          "कमरा खाली है या बुक, इसका रिकॉर्ड किस पेज पर देखें?"
+        ],
+        [
+          "hotel-tape-chart",
+          "Inspect tape chart",
+          "अवेलेबिलिटी कैलेंडर और टेप चार्ट का असली डेमो देखिए।"
+        ],
+        [
+          "hotel-out-of-order",
+          "Review out-of-order rooms",
+          "आउट ऑफ ऑर्डर और रेस्ट्रिक्शन रिकॉर्ड की भी समीक्षा करें।"
+        ],
+        [
+          "hotel-restrictions",
+          "See restrictions",
+          "कमरा खाली है या बुक, इसका रिकॉर्ड किस पेज पर देखें?"
+        ],
+        [
+          "hotel-rate-calendar",
+          "Open rate calendar",
+          "वीकेंड की कीमत बदलती है तो रेट कैलेंडर कहां देखें?"
+        ],
+        [
+          "hotel-smart-pricing",
+          "Explore pricing workspace",
+          "वीकेंड की कीमत बदलती है तो रेट कैलेंडर कहां देखें?"
+        ],
+        [
+          "hotel-folios",
+          "Review guest folios",
+          "गेस्ट का फोलियो और इनवॉइस रिकॉर्ड अलग अलग क्यों ढूंढना?"
+        ],
+        [
+          "hotel-invoices",
+          "Inspect invoices",
+          "फोलियो, बिल और जी एस टी पेज का वास्तविक डेमो देखिए।"
+        ],
+        [
+          "hotel-gst",
+          "View GST workspace",
+          "इनवॉइस की सेटिंग अपने होटल की जरूरत के अनुसार जांचें।"
+        ],
+        [
+          "hotel-invoice-settings",
+          "Check invoice settings",
+          "गेस्ट का फोलियो और इनवॉइस रिकॉर्ड अलग अलग क्यों ढूंढना?"
+        ],
+        [
+          "hotel-cashier",
+          "Open cashier workspace",
+          "कैशियर की शिफ्ट बंद होने पर पैसा कहां दर्ज दिखता है?"
+        ],
+        [
+          "hotel-cashier-settlements",
+          "Inspect settlements",
+          "कैशियर और सेटलमेंट के असली पेज डेमो में देखें।"
+        ],
+        [
+          "hotel-accounting",
+          "Review accounting records",
+          "अकाउंटिंग और सिटी लेजर के रिकॉर्ड की समीक्षा का इंटरफेस भी है।"
+        ],
+        [
+          "hotel-city-ledger",
+          "Explore city ledger",
+          "कैशियर की शिफ्ट बंद होने पर पैसा कहां दर्ज दिखता है?"
+        ],
+        [
+          "hotel-housekeeping",
+          "Open housekeeping",
+          "कमरा तैयार है या नहीं, हाउसकीपिंग का रिकॉर्ड कहां देखें?"
+        ],
+        [
+          "hotel-housekeeping-tasks",
+          "View assigned tasks",
+          "हाउसकीपिंग और टास्क पेज का असली डेमो देखिए।"
+        ],
+        [
+          "hotel-housekeeping-discrepancies",
+          "Inspect discrepancies",
+          "डिस्क्रेपेंसी और लिनन रिकॉर्ड के पेज भी मौजूद हैं।"
+        ],
+        [
+          "hotel-housekeeping-linen",
+          "Review linen records",
+          "कमरा तैयार है या नहीं, हाउसकीपिंग का रिकॉर्ड कहां देखें?"
+        ],
+        [
+          "hotel-maintenance",
+          "Open maintenance workspace",
+          "होटल में उपकरण की समस्या आई तो उसका रिकॉर्ड कहां देखें?"
+        ],
+        [
+          "hotel-maintenance-assets",
+          "Review asset records",
+          "मेंटेनेंस, एसेट और प्लान के वास्तविक पेज डेमो में देखिए।"
+        ],
+        [
+          "hotel-maintenance-plans",
+          "Inspect plans",
+          "आने वाली तारीखों के रिकॉर्ड की समीक्षा भी कर सकते हैं।"
+        ],
+        [
+          "hotel-maintenance-dates",
+          "See planned dates",
+          "होटल में उपकरण की समस्या आई तो उसका रिकॉर्ड कहां देखें?"
+        ],
+        [
+          "hotel-booking-engine",
+          "Open booking engine",
+          "ग्राहक को सीधे होटल बुकिंग का पेज कैसे दिखेगा?"
+        ],
+        [
+          "hotel-booking-engine-bookings",
+          "Inspect booking records",
+          "बुकिंग इंजन और वेबसाइट का असली डेमो देखिए।"
+        ],
+        [
+          "public-home",
+          "View public website",
+          "खरीदने से पहले बुकिंग और होस्टिंग के विकल्प जांचें।"
+        ],
+        [
+          "book",
+          "Explore booking page",
+          "ग्राहक को सीधे होटल बुकिंग का पेज कैसे दिखेगा?"
+        ],
+        [
+          "hotel-channels",
+          "Review channels",
+          "अलग अलग बुकिंग चैनल का रिकॉर्ड कहां देखें?"
+        ],
+        [
+          "hotel-channels-parity",
+          "Inspect parity page",
+          "चैनल और पैरिटी पेज का असली डेमो देखिए।"
+        ],
+        [
+          "hotel-channels-settlements",
+          "Open channel settlements",
+          "सेटलमेंट और रिकंसिलिएशन के विकल्प भी जांच सकते हैं।"
+        ],
+        [
+          "hotel-channels-reconcile",
+          "Review reconciliation",
+          "अलग अलग बुकिंग चैनल का रिकॉर्ड कहां देखें?"
+        ]
+      ]
+    },
+    {
+      "key": "video-02",
+      "title": "Hotel Stay Pro v10.0.0 Hindi Fresh Installation | PHP, MariaDB, Licence and Hotel Admin",
+      "description": "Actual fresh local installation of exact released Hotel Stay Pro v10.0.0 on PHP and MariaDB: requirements, database, owner site, email, licence, installation complete and authentic admin login. A real deployment requires a valid purchased licence.",
+      "keywords": [
+        "Hotel Stay Pro",
+        "Hotel PMS installation",
+        "Hotel PHP MariaDB",
+        "GetXTRA"
+      ],
+      "intro_voice": "अपने सर्वर पर होटल मैनेजमेंट सॉफ्टवेयर कैसे इंस्टॉल करें? होटल स्टे प्रो की वास्तविक इंस्टॉलेशन प्रक्रिया देखते हैं।",
+      "outro_voice": "गेट एक्स्ट्रा पर होटल स्टे प्रो का वास्तविक डेमो और खरीदार गाइड देखें।",
+      "chapters": [
+        [
+          "install-requirements",
+          "Hosting requirements",
+          "पी एच पी और जरूरी एक्सटेंशन की जांच करें।"
+        ],
+        [
+          "install-database",
+          "Database connection",
+          "इस डेमो के लिए अलग नया डेटाबेस कॉन्फिगर किया जा रहा है।"
+        ],
+        [
+          "install-site",
+          "Hotel site and owner account",
+          "साइट की जानकारी और डेमो मोड चुनें।"
+        ],
+        [
+          "install-mail",
+          "Optional email",
+          "मेल सर्वर बाद में भी सेट किया जा सकता है।"
+        ],
+        [
+          "install-licence",
+          "Local demo licence",
+          "लाइव साइट के लिए वैध खरीदा हुआ लाइसेंस इस्तेमाल करें।"
+        ],
+        [
+          "install-done",
+          "Installation complete",
+          "इंस्टॉलेशन का वास्तविक पूरा होने वाला पेज देखें।"
+        ],
+        [
+          "install-login",
+          "Admin sign-in",
+          "अपने अधिकृत एडमिन अकाउंट से लॉग इन करें।"
+        ],
+        [
+          "install-first-dashboard",
+          "First dashboard",
+          "अब वास्तविक होटल स्टे प्रो का डैशबोर्ड खुल गया है।"
+        ]
+      ]
+    }
+  ],
+  "pack": {
+    "version": 1,
+    "folder": "hotel-management-system",
+    "items": [
+      {
+        "no": 1,
+        "key": "video",
+        "kind": "video",
+        "feature": "Hotel Stay Pro v10.0.0 Hindi Features Demo | Front Desk, Reservations, Rooms, Billing and Housekeeping"
+      },
+      {
+        "no": 2,
+        "key": "short-01",
+        "kind": "short",
+        "feature": "Hotel front desk overview"
+      },
+      {
+        "no": 3,
+        "key": "short-02",
+        "kind": "short",
+        "feature": "Room availability and inventory"
+      },
+      {
+        "no": 4,
+        "key": "reel-01",
+        "kind": "reel",
+        "feature": "Hotel front desk overview"
+      },
+      {
+        "no": 5,
+        "key": "reel-02",
+        "kind": "reel",
+        "feature": "Reservations and waitlist"
+      },
+      {
+        "no": 6,
+        "key": "reel-03",
+        "kind": "reel",
+        "feature": "Room availability and inventory"
+      },
+      {
+        "no": 7,
+        "key": "reel-04",
+        "kind": "reel",
+        "feature": "Rates and restrictions"
+      },
+      {
+        "no": 8,
+        "key": "reel-05",
+        "kind": "reel",
+        "feature": "Folios and GST invoices"
+      },
+      {
+        "no": 9,
+        "key": "reel-06",
+        "kind": "reel",
+        "feature": "Cashier and settlements"
+      },
+      {
+        "no": 10,
+        "key": "reel-07",
+        "kind": "reel",
+        "feature": "Housekeeping operations"
+      },
+      {
+        "no": 11,
+        "key": "reel-08",
+        "kind": "reel",
+        "feature": "Maintenance and assets"
+      },
+      {
+        "no": 12,
+        "key": "post-01",
+        "kind": "post",
+        "feature": "Hotel front desk overview field guide"
+      },
+      {
+        "no": 13,
+        "key": "post-02",
+        "kind": "post",
+        "feature": "Reservations and waitlist field guide"
+      },
+      {
+        "no": 14,
+        "key": "post-03",
+        "kind": "post",
+        "feature": "Room availability and inventory field guide"
+      },
+      {
+        "no": 15,
+        "key": "post-04",
+        "kind": "post",
+        "feature": "Rates and restrictions field guide"
+      },
+      {
+        "no": 16,
+        "key": "post-05",
+        "kind": "post",
+        "feature": "Folios and GST invoices field guide"
+      },
+      {
+        "no": 17,
+        "key": "post-06",
+        "kind": "post",
+        "feature": "Cashier and settlements field guide"
+      },
+      {
+        "no": 18,
+        "key": "post-07",
+        "kind": "post",
+        "feature": "Housekeeping operations field guide"
+      },
+      {
+        "no": 19,
+        "key": "post-08",
+        "kind": "post",
+        "feature": "Maintenance and assets field guide"
+      },
+      {
+        "no": 20,
+        "key": "video-02",
+        "kind": "video",
+        "feature": "Hotel Stay Pro v10.0.0 Hindi Fresh Installation | PHP, MariaDB, Licence and Hotel Admin"
+      },
+      {
+        "no": 21,
+        "key": "reel-09",
+        "kind": "reel",
+        "feature": "Booking engine and website"
+      },
+      {
+        "no": 22,
+        "key": "reel-10",
+        "kind": "reel",
+        "feature": "Channel management"
+      },
+      {
+        "no": 23,
+        "key": "reel-11",
+        "kind": "reel",
+        "feature": "Events and banquets"
+      },
+      {
+        "no": 24,
+        "key": "reel-12",
+        "kind": "reel",
+        "feature": "Hotel point of sale"
+      },
+      {
+        "no": 25,
+        "key": "reel-13",
+        "kind": "reel",
+        "feature": "Guest profiles and requests"
+      },
+      {
+        "no": 26,
+        "key": "reel-14",
+        "kind": "reel",
+        "feature": "Night audit and reliability"
+      },
+      {
+        "no": 27,
+        "key": "reel-15",
+        "kind": "reel",
+        "feature": "Smart planning workspace"
+      },
+      {
+        "no": 28,
+        "key": "reel-16",
+        "kind": "reel",
+        "feature": "Performance and reporting"
+      },
+      {
+        "no": 29,
+        "key": "post-09",
+        "kind": "post",
+        "feature": "Booking engine and website field guide"
+      },
+      {
+        "no": 30,
+        "key": "post-10",
+        "kind": "post",
+        "feature": "Channel management field guide"
+      },
+      {
+        "no": 31,
+        "key": "post-11",
+        "kind": "post",
+        "feature": "Events and banquets field guide"
+      },
+      {
+        "no": 32,
+        "key": "post-12",
+        "kind": "post",
+        "feature": "Hotel point of sale field guide"
+      },
+      {
+        "no": 33,
+        "key": "post-13",
+        "kind": "post",
+        "feature": "Guest profiles and requests field guide"
+      },
+      {
+        "no": 34,
+        "key": "post-14",
+        "kind": "post",
+        "feature": "Night audit and reliability field guide"
+      },
+      {
+        "no": 35,
+        "key": "post-15",
+        "kind": "post",
+        "feature": "Smart planning workspace field guide"
+      },
+      {
+        "no": 36,
+        "key": "post-16",
+        "kind": "post",
+        "feature": "Performance and reporting field guide"
+      },
+      {
+        "no": 37,
+        "key": "story-01",
+        "kind": "story",
+        "feature": "Housekeeping operations"
+      },
+      {
+        "no": 38,
+        "key": "story-02",
+        "kind": "story",
+        "feature": "Booking engine and website"
+      }
+    ]
+  }
+}
