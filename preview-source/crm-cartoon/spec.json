@@ -1,0 +1,6 @@
+[
+{"id":"01","speaker":"narrator","text":"लीड आई, फोन बजा। लेकिन अगला फॉलो अप कहां है?","head":"LEAD AAYI!","accent":"Follow-up kahan?","kicker":"THE PROBLEM","scene":"ring"},
+{"id":"02","speaker":"narrator","text":"बिखरे रिकॉर्ड ढूंढते ढूंढते वक्त निकल जाता है।","head":"PHIR SE SEARCH?","accent":"Time is ticking.","kicker":"THE MESS","scene":"mess"},
+{"id":"03","speaker":"narrator","text":"सी आर एम नेक्सस प्रो में लीड, डील और फॉलो अप का रिकॉर्ड देखो।","head":"CRM NEXUS PRO","accent":"Lead. Deal. Follow-up.","kicker":"THE WORKSPACE","scene":"solution"},
+{"id":"04","speaker":"narrator","text":"असली डेमो चाहिए? गेट एक्स्ट्रा कमेंट करो।","head":"REAL DEMO?","accent":"Comment GETXTRA","kicker":"TRY BEFORE YOU BUY","scene":"cta"}
+]

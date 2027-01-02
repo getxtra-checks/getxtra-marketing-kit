@@ -1,0 +1,35 @@
+name: CRM Nexus Pro original animated cartoon reel preview
+on:
+  push:
+    branches: [concept/crm-cartoon-20270102]
+    paths: ['.github/workflows/crm-cartoon-preview.yml']
+permissions:
+  contents: read
+jobs:
+  cartoon:
+    if: github.repository == 'getxtra-checks/getxtra-marketing-kit'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: preview-source/crm-cartoon
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install pillow numpy edge-tts
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          cp -a ../royal-counsel-reference/fonts .
+      - run: python voice.py && python timeline.py
+      - run: python cartoon.py --test && python cartoon.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: crm-nexus-cartoon-preview
+          path: |
+            preview-source/crm-cartoon/out
+            preview-source/crm-cartoon/voice/narrator-timing.json
+            preview-source/crm-cartoon/audio/timeline.json
+          retention-days: 7
