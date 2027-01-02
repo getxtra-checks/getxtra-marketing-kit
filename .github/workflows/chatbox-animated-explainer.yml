@@ -1,0 +1,23 @@
+name: ChatBox Pro fully animated explainer Madhur narration
+on:
+  push:
+    branches: ['concept/chatbox-full-animated-20270102']
+    paths: ['concept/chatbox-animated-explainer/**','.github/workflows/chatbox-animated-explainer.yml']
+permissions:
+  contents: read
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install edge-tts
+      - run: python concept/chatbox-animated-explainer/voice.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chatbox-full-animated-madhur
+          path: out-batch/
+          retention-days: 7
