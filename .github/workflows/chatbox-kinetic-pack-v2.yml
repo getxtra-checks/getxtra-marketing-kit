@@ -17,7 +17,7 @@ jobs:
       matrix:
         group: [reels-1, reels-2, reels-3, reels-4, shorts, stories, long-features, long-install, posts-1, posts-2, posts-3, posts-4]
     env:
-      PACK_OUTPUT: ${{ runner.temp }}/pack
+      PACK_OUTPUT: staging-output
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -44,7 +44,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: new-chatbox-${{ matrix.group }}
-          path: ${{ runner.temp }}/pack
+          path: staging-output
           if-no-files-found: error
           retention-days: 7
   verify:
@@ -52,7 +52,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     env:
-      PACK_OUTPUT: ${{ runner.temp }}/pack
+      PACK_OUTPUT: staging-output
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -66,12 +66,12 @@ jobs:
         with:
           pattern: new-chatbox-*
           merge-multiple: true
-          path: ${{ runner.temp }}/pack
+          path: staging-output
       - name: Full QA of 38-item staging pack
         run: python rebuild/chatbox-pro/qa.py
       - uses: actions/upload-artifact@v4
         with:
           name: chatbox-pro-kinetic-38-items-staging
-          path: ${{ runner.temp }}/pack
+          path: staging-output
           if-no-files-found: error
           retention-days: 7
