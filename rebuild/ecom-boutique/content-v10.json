@@ -1,0 +1,1808 @@
+{
+  "brand": "Ecom Boutique",
+  "by": "GetXTRA",
+  "version": "10.0.0",
+  "folder": "ecommerce-portal-single-vendor",
+  "palette": {
+    "dark": "#0F1014",
+    "surface": "#242122",
+    "mint": "#D8B072",
+    "accent": "#8FB7A0",
+    "white": "#FAF9F6"
+  },
+  "voice": "hi-IN-MadhurNeural",
+  "source": {
+    "version": "10.0.0",
+    "archive_sha256": "b2c3c6c88f99cc08df3bb6b0bef2247877c73ba90aa8c5d1c4def1ef71171832",
+    "source_run": "Newfresh0001/0001 52985240258",
+    "local_runtime": "PHP 8.4.29 / MariaDB 11.8.9",
+    "synthetic_demo": true
+  },
+  "disclosure": {
+    "visible": "AI-ASSISTED / REAL PRODUCT UI",
+    "caption": "AI-generated narration; original conceptual motion graphics and actual software UI with fictional store demo records only where shown."
+  },
+  "reels": [
+    {
+      "key": "reel-01",
+      "style": "cinematic-urgency",
+      "hook": "Building a store? See the customer view.",
+      "feature": "Online storefront",
+      "shots": [
+        "public-home",
+        "catalog",
+        "search",
+        "shop-home"
+      ],
+      "points": [
+        "Explore actual storefront",
+        "Inspect product catalog",
+        "View search page",
+        "Review homepage settings"
+      ],
+      "voice": [
+        "अपनी ऑनलाइन दुकान शुरू करनी है, पहले ग्राहक को दिखने वाला पेज देखिए।",
+        "ईकॉम बुटीक की असली वेबसाइट, कैटलॉग और सर्च का डेमो देखें।",
+        "होम पेज सेटअप को अपने ब्रांड के हिसाब से जांचें।"
+      ],
+      "keywords": [
+        "Online storefront",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-02",
+      "style": "technical-blueprint",
+      "hook": "New product? Set up the catalogue.",
+      "feature": "Product catalogue",
+      "shots": [
+        "shop-products",
+        "shop-categories",
+        "shop-brands",
+        "shop-fields"
+      ],
+      "points": [
+        "Open product list",
+        "Review category records",
+        "Inspect brands",
+        "See custom fields"
+      ],
+      "voice": [
+        "नया प्रोडक्ट जोड़ने से पहले कैटलॉग को सही समझिए।",
+        "प्रोडक्ट, कैटेगरी और ब्रांड पेज का वास्तविक डेमो देखें।",
+        "कस्टम फील्ड के विकल्प खरीद से पहले जांचें।"
+      ],
+      "keywords": [
+        "Product catalogue",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-03",
+      "style": "day-in-the-life",
+      "hook": "Stock unclear? Review inventory.",
+      "feature": "Inventory and locations",
+      "shots": [
+        "shop-stock",
+        "shop-locations",
+        "shop-products",
+        "shop-warehouse"
+      ],
+      "points": [
+        "Open stock workspace",
+        "Inspect locations",
+        "Review product records",
+        "View warehouse workspace"
+      ],
+      "voice": [
+        "स्टॉक खत्म हुआ तो रिकॉर्ड कहां देखें?",
+        "स्टॉक और लोकेशन पेज का असली डेमो देखिए।",
+        "वेयरहाउस वर्कस्पेस के विकल्प भी जांच सकते हैं।"
+      ],
+      "keywords": [
+        "Inventory and locations",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-04",
+      "style": "myth-reveal",
+      "hook": "Store drop-off? Review the cart.",
+      "feature": "Cart and order journey",
+      "shots": [
+        "cart",
+        "catalog",
+        "shop-orders",
+        "shop-delivery"
+      ],
+      "points": [
+        "Explore actual cart",
+        "View catalogue",
+        "Review order register",
+        "Inspect delivery options"
+      ],
+      "voice": [
+        "ग्राहक कार्ट तक आया, अब स्टोर की कार्ट और ऑर्डर व्यवस्था समझें।",
+        "कार्ट, कैटलॉग और ऑर्डर रजिस्टर के वास्तविक पेज का डेमो देखिए।",
+        "डिलीवरी सेटअप के विकल्प भी खरीदने से पहले जांचें।"
+      ],
+      "keywords": [
+        "Cart and order journey",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-05",
+      "style": "modular-mosaic",
+      "hook": "Order in? Follow its record.",
+      "feature": "Order management",
+      "shots": [
+        "shop-orders",
+        "shop-returns",
+        "shop-help",
+        "shop-delivery"
+      ],
+      "points": [
+        "Open order register",
+        "Inspect return records",
+        "Review order help",
+        "See delivery workspace"
+      ],
+      "voice": [
+        "ऑनलाइन ऑर्डर आया, अब उसका रिकॉर्ड कहां देखें?",
+        "ऑर्डर, रिटर्न और हेल्प डेस्क के वास्तविक पेज देखिए।",
+        "डिलीवरी वर्कस्पेस का विकल्प भी उपलब्ध है।"
+      ],
+      "keywords": [
+        "Order management",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-06",
+      "style": "brand-reveal",
+      "hook": "Payment record? Check the settings.",
+      "feature": "Payments and tax setup",
+      "shots": [
+        "shop-payments",
+        "shop-cod",
+        "shop-gst",
+        "shop-wallet"
+      ],
+      "points": [
+        "Explore payment settings",
+        "Inspect COD options",
+        "Review GST workspace",
+        "View wallet records"
+      ],
+      "voice": [
+        "पेमेंट और कैश ऑन डिलीवरी के सेटअप का रिकॉर्ड कहां मिलेगा?",
+        "पेमेंट, सी ओ डी और जी एस टी के वास्तविक पेज देखिए।",
+        "अपनी व्यावसायिक जरूरत और लागू नियम अलग से जांचें।"
+      ],
+      "keywords": [
+        "Payments and tax setup",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-07",
+      "style": "analytics-lens",
+      "hook": "Dispatch ready? Review the workflow.",
+      "feature": "Packing and shipping",
+      "shots": [
+        "shop-pack",
+        "shop-shipping",
+        "shop-warehouse-pick",
+        "shop-warehouse-couriers"
+      ],
+      "points": [
+        "Open packing workspace",
+        "Inspect shipping settings",
+        "Review pick workspace",
+        "View courier options"
+      ],
+      "voice": [
+        "पैकिंग और शिपिंग की तैयारी कहां से देखेंगे?",
+        "पैकिंग, शिपिंग और वेयरहाउस के असली पेज देखिए।",
+        "अपने कूरियर और डिलीवरी की जरूरत के अनुसार सेटअप जांचें।"
+      ],
+      "keywords": [
+        "Packing and shipping",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-08",
+      "style": "people-first",
+      "hook": "Brand look? Shape the homepage.",
+      "feature": "Store design and navigation",
+      "shots": [
+        "shop-theme",
+        "shop-home",
+        "shop-menu",
+        "shop-landing"
+      ],
+      "points": [
+        "Open theme settings",
+        "Inspect homepage",
+        "Review menu structure",
+        "Explore landing pages"
+      ],
+      "voice": [
+        "ऑनलाइन दुकान दिखनी भी आपके ब्रांड जैसी चाहिए।",
+        "थीम, होम पेज, मेन्यू और लैंडिंग पेज का वास्तविक डेमो देखिए।",
+        "अपने ब्रांड के अनुसार उपलब्ध सेटअप विकल्प जांचें।"
+      ],
+      "keywords": [
+        "Store design and navigation",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-09",
+      "style": "before-after",
+      "hook": "Customer query? Find the inbox.",
+      "feature": "Customer service and communication",
+      "shots": [
+        "shop-customers",
+        "shop-messages",
+        "shop-help",
+        "shop-questions"
+      ],
+      "points": [
+        "Review customers",
+        "Open messages workspace",
+        "Inspect order help",
+        "View product questions"
+      ],
+      "voice": [
+        "ग्राहक ने सवाल भेजा, उसे कहां देखें?",
+        "कस्टमर, मैसेज और ऑर्डर हेल्प के वास्तविक पेज देखिए।",
+        "सवालों के रिकॉर्ड की समीक्षा भी अलग पेज पर होती है।"
+      ],
+      "keywords": [
+        "Customer service and communication",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-10",
+      "style": "developer-inspect",
+      "hook": "Review received? See the records.",
+      "feature": "Reviews and trust",
+      "shots": [
+        "shop-reviews",
+        "shop-questions",
+        "shop-policies",
+        "shop-grievances"
+      ],
+      "points": [
+        "Review product reviews",
+        "Inspect questions",
+        "Open policies workspace",
+        "View grievance page"
+      ],
+      "voice": [
+        "प्रोडक्ट रिव्यू और सवाल का रिकॉर्ड कहां दिखाई देता है?",
+        "रिव्यू और प्रश्नों के वास्तविक पेज डेमो में देखिए।",
+        "नीतियों और शिकायत वर्कस्पेस के विकल्प भी जांचें।"
+      ],
+      "keywords": [
+        "Reviews and trust",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-11",
+      "style": "checklist-motion",
+      "hook": "Offer ready? Review promotions.",
+      "feature": "Promotions and campaigns",
+      "shots": [
+        "shop-promotions",
+        "shop-marketing",
+        "shop-deals",
+        "shop-bundles"
+      ],
+      "points": [
+        "Open promotions",
+        "Review marketing workspace",
+        "Inspect deals",
+        "Explore bundles"
+      ],
+      "voice": [
+        "नई ऑफर लगानी है, पहले उसका सेटअप देखिए।",
+        "प्रमोशन और मार्केटिंग पेज का वास्तविक डेमो देखें।",
+        "डील और बंडल के उपलब्ध विकल्प जांच सकते हैं।"
+      ],
+      "keywords": [
+        "Promotions and campaigns",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-12",
+      "style": "buyer-question",
+      "hook": "Search visibility? Inspect SEO.",
+      "feature": "SEO and content management",
+      "shots": [
+        "shop-seo",
+        "shop-blog",
+        "shop-search",
+        "shop-landing"
+      ],
+      "points": [
+        "Open SEO workspace",
+        "Review blog posts",
+        "Inspect search settings",
+        "See landing pages"
+      ],
+      "voice": [
+        "ऑनलाइन दुकान के एस ई ओ सेटअप का रिकॉर्ड कहां देखें?",
+        "एस ई ओ, ब्लॉग और सर्च सेटिंग का असली डेमो देखिए।",
+        "लैंडिंग पेज के विकल्प उपलब्ध हैं, रैंकिंग की गारंटी नहीं।"
+      ],
+      "keywords": [
+        "SEO and content management",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-13",
+      "style": "screen-tour",
+      "hook": "Returning shopper? Explore perks.",
+      "feature": "Customer rewards and membership",
+      "shots": [
+        "shop-rewards",
+        "shop-membership",
+        "shop-subscriptions",
+        "shop-wallet"
+      ],
+      "points": [
+        "Review reward settings",
+        "Explore membership",
+        "Inspect subscription workspace",
+        "View wallet page"
+      ],
+      "voice": [
+        "बार बार खरीदने वाले ग्राहक के लिए कौन से विकल्प हैं?",
+        "रिवार्ड, मेंबरशिप और सब्सक्रिप्शन के वास्तविक डेमो देखें।",
+        "अपने बिजनेस मॉडल के अनुसार उपलब्ध सेटअप जांचें।"
+      ],
+      "keywords": [
+        "Customer rewards and membership",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-14",
+      "style": "precision-zoom",
+      "hook": "More sales channels? See advanced tools.",
+      "feature": "Growth and advanced commerce",
+      "shots": [
+        "shop-live",
+        "shop-journeys",
+        "shop-b2b",
+        "shop-scale"
+      ],
+      "points": [
+        "Inspect live commerce",
+        "Explore customer journeys",
+        "Review B2B options",
+        "Open scaling workspace"
+      ],
+      "voice": [
+        "स्टोर बढ़ने पर कौन से एडवांस वर्कस्पेस दिखते हैं?",
+        "लाइव कॉमर्स, जर्नी और बी टू बी के वास्तविक पेज देखिए।",
+        "स्केलिंग के विकल्प अपनी होस्टिंग जरूरत के अनुसार जांचें।"
+      ],
+      "keywords": [
+        "Growth and advanced commerce",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-15",
+      "style": "decision-matrix",
+      "hook": "What sold? Review store insights.",
+      "feature": "Insights and business reporting",
+      "shots": [
+        "shop-dashboard",
+        "shop-insights",
+        "shop-smart",
+        "shop-international"
+      ],
+      "points": [
+        "Open store dashboard",
+        "Inspect commerce insights",
+        "Review smart workspace",
+        "See international options"
+      ],
+      "voice": [
+        "कौन सा प्रोडक्ट और कौन सा रिकॉर्ड देखना है?",
+        "दुकान के डैशबोर्ड और कॉमर्स इनसाइट का असली डेमो देखिए।",
+        "स्मार्ट वर्कस्पेस के विकल्प उपलब्ध हैं, कोई परिणाम गारंटी नहीं।"
+      ],
+      "keywords": [
+        "Insights and business reporting",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "reel-16",
+      "style": "calm-editorial",
+      "hook": "Store ownership? Inspect the setup.",
+      "feature": "Store setup and access controls",
+      "shots": [
+        "shop-setup",
+        "shop-profile",
+        "shop-team",
+        "shop-privacy"
+      ],
+      "points": [
+        "Review setup",
+        "Inspect store profile",
+        "Open team controls",
+        "Review privacy workspace"
+      ],
+      "voice": [
+        "अपनी दुकान का सॉफ्टवेयर अपने सर्वर पर चलाना है?",
+        "स्टोर सेटअप, प्रोफाइल और टीम पेज का वास्तविक डेमो देखिए।",
+        "होस्टिंग, लाइसेंस और प्राइवेसी के विकल्प खरीद से पहले जांचें।"
+      ],
+      "keywords": [
+        "Store setup and access controls",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "key": "post-01",
+      "style": "editorial",
+      "hook": "Online storefront field guide",
+      "feature": "Online storefront field guide",
+      "shots": [
+        "public-home",
+        "catalog",
+        "search",
+        "shop-home"
+      ],
+      "points": [
+        "Explore actual storefront",
+        "Inspect product catalog",
+        "View search page",
+        "Review homepage settings",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Online storefront",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "public-home",
+        "public-home",
+        "catalog",
+        "search",
+        "shop-home",
+        "shop-home",
+        "shop-home"
+      ],
+      "slide_notes": [
+        "Explore actual storefront. Actual fictional store demo only.",
+        "Inspect product catalog. Actual fictional store demo only.",
+        "View search page. Actual fictional store demo only.",
+        "Review homepage settings. Actual fictional store demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-02",
+      "style": "blueprint",
+      "hook": "Product catalogue field guide",
+      "feature": "Product catalogue field guide",
+      "shots": [
+        "shop-products",
+        "shop-categories",
+        "shop-brands",
+        "shop-fields"
+      ],
+      "points": [
+        "Open product list",
+        "Review category records",
+        "Inspect brands",
+        "See custom fields",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Product catalogue",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "shop-products",
+        "shop-products",
+        "shop-categories",
+        "shop-brands",
+        "shop-fields",
+        "shop-fields",
+        "shop-fields"
+      ],
+      "slide_notes": [
+        "Open product list. Actual fictional store demo only.",
+        "Review category records. Actual fictional store demo only.",
+        "Inspect brands. Actual fictional store demo only.",
+        "See custom fields. Actual fictional store demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-03",
+      "style": "timeline",
+      "hook": "Inventory and locations field guide",
+      "feature": "Inventory and locations field guide",
+      "shots": [
+        "shop-stock",
+        "shop-locations",
+        "shop-products",
+        "shop-warehouse"
+      ],
+      "points": [
+        "Open stock workspace",
+        "Inspect locations",
+        "Review product records",
+        "View warehouse workspace",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Inventory and locations",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "shop-stock",
+        "shop-stock",
+        "shop-locations",
+        "shop-products",
+        "shop-warehouse",
+        "shop-warehouse",
+        "shop-warehouse"
+      ],
+      "slide_notes": [
+        "Open stock workspace. Actual fictional store demo only.",
+        "Inspect locations. Actual fictional store demo only.",
+        "Review product records. Actual fictional store demo only.",
+        "View warehouse workspace. Actual fictional store demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-04",
+      "style": "myth",
+      "hook": "Cart and order journey field guide",
+      "feature": "Cart and order journey field guide",
+      "shots": [
+        "cart",
+        "catalog",
+        "shop-orders",
+        "shop-delivery"
+      ],
+      "points": [
+        "Explore actual cart",
+        "View catalogue",
+        "Review order register",
+        "Inspect delivery options",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Cart and order journey",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "cart",
+        "cart",
+        "catalog",
+        "shop-orders",
+        "shop-delivery",
+        "shop-delivery",
+        "shop-delivery"
+      ],
+      "slide_notes": [
+        "Explore actual cart. Actual fictional store demo only.",
+        "View catalogue. Actual fictional store demo only.",
+        "Review order register. Actual fictional store demo only.",
+        "Inspect delivery options. Actual fictional store demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-05",
+      "style": "showcase",
+      "hook": "Order management field guide",
+      "feature": "Order management field guide",
+      "shots": [
+        "shop-orders",
+        "shop-returns",
+        "shop-help",
+        "shop-delivery"
+      ],
+      "points": [
+        "Open order register",
+        "Inspect return records",
+        "Review order help",
+        "See delivery workspace",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Order management",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "shop-orders",
+        "shop-orders",
+        "shop-returns",
+        "shop-help",
+        "shop-delivery",
+        "shop-delivery",
+        "shop-delivery"
+      ],
+      "slide_notes": [
+        "Open order register. Actual fictional store demo only.",
+        "Inspect return records. Actual fictional store demo only.",
+        "Review order help. Actual fictional store demo only.",
+        "See delivery workspace. Actual fictional store demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-06",
+      "style": "brand",
+      "hook": "Payments and tax setup field guide",
+      "feature": "Payments and tax setup field guide",
+      "shots": [
+        "shop-payments",
+        "shop-cod",
+        "shop-gst",
+        "shop-wallet"
+      ],
+      "points": [
+        "Explore payment settings",
+        "Inspect COD options",
+        "Review GST workspace",
+        "View wallet records",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Payments and tax setup",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "shop-payments",
+        "shop-payments",
+        "shop-cod",
+        "shop-gst",
+        "shop-wallet",
+        "shop-wallet",
+        "shop-wallet"
+      ],
+      "slide_notes": [
+        "Explore payment settings. Actual fictional store demo only.",
+        "Inspect COD options. Actual fictional store demo only.",
+        "Review GST workspace. Actual fictional store demo only.",
+        "View wallet records. Actual fictional store demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-07",
+      "style": "data",
+      "hook": "Packing and shipping field guide",
+      "feature": "Packing and shipping field guide",
+      "shots": [
+        "shop-pack",
+        "shop-shipping",
+        "shop-warehouse-pick",
+        "shop-warehouse-couriers"
+      ],
+      "points": [
+        "Open packing workspace",
+        "Inspect shipping settings",
+        "Review pick workspace",
+        "View courier options",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Packing and shipping",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "shop-pack",
+        "shop-pack",
+        "shop-shipping",
+        "shop-warehouse-pick",
+        "shop-warehouse-couriers",
+        "shop-warehouse-couriers",
+        "shop-warehouse-couriers"
+      ],
+      "slide_notes": [
+        "Open packing workspace. Actual fictional store demo only.",
+        "Inspect shipping settings. Actual fictional store demo only.",
+        "Review pick workspace. Actual fictional store demo only.",
+        "View courier options. Actual fictional store demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-08",
+      "style": "calm",
+      "hook": "Store design and navigation field guide",
+      "feature": "Store design and navigation field guide",
+      "shots": [
+        "shop-theme",
+        "shop-home",
+        "shop-menu",
+        "shop-landing"
+      ],
+      "points": [
+        "Open theme settings",
+        "Inspect homepage",
+        "Review menu structure",
+        "Explore landing pages",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Store design and navigation",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "shop-theme",
+        "shop-theme",
+        "shop-home",
+        "shop-menu",
+        "shop-landing",
+        "shop-landing",
+        "shop-landing"
+      ],
+      "slide_notes": [
+        "Open theme settings. Actual fictional store demo only.",
+        "Inspect homepage. Actual fictional store demo only.",
+        "Review menu structure. Actual fictional store demo only.",
+        "Explore landing pages. Actual fictional store demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-09",
+      "style": "campaign",
+      "hook": "Customer service and communication field guide",
+      "feature": "Customer service and communication field guide",
+      "shots": [
+        "shop-customers",
+        "shop-messages",
+        "shop-help",
+        "shop-questions"
+      ],
+      "points": [
+        "Review customers",
+        "Open messages workspace",
+        "Inspect order help",
+        "View product questions",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Customer service and communication",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "shop-customers",
+        "shop-customers",
+        "shop-messages",
+        "shop-help",
+        "shop-questions",
+        "shop-questions",
+        "shop-questions"
+      ],
+      "slide_notes": [
+        "Review customers. Actual fictional store demo only.",
+        "Open messages workspace. Actual fictional store demo only.",
+        "Inspect order help. Actual fictional store demo only.",
+        "View product questions. Actual fictional store demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-10",
+      "style": "technical",
+      "hook": "Reviews and trust field guide",
+      "feature": "Reviews and trust field guide",
+      "shots": [
+        "shop-reviews",
+        "shop-questions",
+        "shop-policies",
+        "shop-grievances"
+      ],
+      "points": [
+        "Review product reviews",
+        "Inspect questions",
+        "Open policies workspace",
+        "View grievance page",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Reviews and trust",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "shop-reviews",
+        "shop-reviews",
+        "shop-questions",
+        "shop-policies",
+        "shop-grievances",
+        "shop-grievances",
+        "shop-grievances"
+      ],
+      "slide_notes": [
+        "Review product reviews. Actual fictional store demo only.",
+        "Inspect questions. Actual fictional store demo only.",
+        "Open policies workspace. Actual fictional store demo only.",
+        "View grievance page. Actual fictional store demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-11",
+      "style": "checklist",
+      "hook": "Promotions and campaigns field guide",
+      "feature": "Promotions and campaigns field guide",
+      "shots": [
+        "shop-promotions",
+        "shop-marketing",
+        "shop-deals",
+        "shop-bundles"
+      ],
+      "points": [
+        "Open promotions",
+        "Review marketing workspace",
+        "Inspect deals",
+        "Explore bundles",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Promotions and campaigns",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "shop-promotions",
+        "shop-promotions",
+        "shop-marketing",
+        "shop-deals",
+        "shop-bundles",
+        "shop-bundles",
+        "shop-bundles"
+      ],
+      "slide_notes": [
+        "Open promotions. Actual fictional store demo only.",
+        "Review marketing workspace. Actual fictional store demo only.",
+        "Inspect deals. Actual fictional store demo only.",
+        "Explore bundles. Actual fictional store demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-12",
+      "style": "faq",
+      "hook": "SEO and content management field guide",
+      "feature": "SEO and content management field guide",
+      "shots": [
+        "shop-seo",
+        "shop-blog",
+        "shop-search",
+        "shop-landing"
+      ],
+      "points": [
+        "Open SEO workspace",
+        "Review blog posts",
+        "Inspect search settings",
+        "See landing pages",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "SEO and content management",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "shop-seo",
+        "shop-seo",
+        "shop-blog",
+        "shop-search",
+        "shop-landing",
+        "shop-landing",
+        "shop-landing"
+      ],
+      "slide_notes": [
+        "Open SEO workspace. Actual fictional store demo only.",
+        "Review blog posts. Actual fictional store demo only.",
+        "Inspect search settings. Actual fictional store demo only.",
+        "See landing pages. Actual fictional store demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-13",
+      "style": "tour",
+      "hook": "Customer rewards and membership field guide",
+      "feature": "Customer rewards and membership field guide",
+      "shots": [
+        "shop-rewards",
+        "shop-membership",
+        "shop-subscriptions",
+        "shop-wallet"
+      ],
+      "points": [
+        "Review reward settings",
+        "Explore membership",
+        "Inspect subscription workspace",
+        "View wallet page",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Customer rewards and membership",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "shop-rewards",
+        "shop-rewards",
+        "shop-membership",
+        "shop-subscriptions",
+        "shop-wallet",
+        "shop-wallet",
+        "shop-wallet"
+      ],
+      "slide_notes": [
+        "Review reward settings. Actual fictional store demo only.",
+        "Explore membership. Actual fictional store demo only.",
+        "Inspect subscription workspace. Actual fictional store demo only.",
+        "View wallet page. Actual fictional store demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-14",
+      "style": "tips",
+      "hook": "Growth and advanced commerce field guide",
+      "feature": "Growth and advanced commerce field guide",
+      "shots": [
+        "shop-live",
+        "shop-journeys",
+        "shop-b2b",
+        "shop-scale"
+      ],
+      "points": [
+        "Inspect live commerce",
+        "Explore customer journeys",
+        "Review B2B options",
+        "Open scaling workspace",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Growth and advanced commerce",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "shop-live",
+        "shop-live",
+        "shop-journeys",
+        "shop-b2b",
+        "shop-scale",
+        "shop-scale",
+        "shop-scale"
+      ],
+      "slide_notes": [
+        "Inspect live commerce. Actual fictional store demo only.",
+        "Explore customer journeys. Actual fictional store demo only.",
+        "Review B2B options. Actual fictional store demo only.",
+        "Open scaling workspace. Actual fictional store demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-15",
+      "style": "decision",
+      "hook": "Insights and business reporting field guide",
+      "feature": "Insights and business reporting field guide",
+      "shots": [
+        "shop-dashboard",
+        "shop-insights",
+        "shop-smart",
+        "shop-international"
+      ],
+      "points": [
+        "Open store dashboard",
+        "Inspect commerce insights",
+        "Review smart workspace",
+        "See international options",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Insights and business reporting",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "shop-dashboard",
+        "shop-dashboard",
+        "shop-insights",
+        "shop-smart",
+        "shop-international",
+        "shop-international",
+        "shop-international"
+      ],
+      "slide_notes": [
+        "Open store dashboard. Actual fictional store demo only.",
+        "Inspect commerce insights. Actual fictional store demo only.",
+        "Review smart workspace. Actual fictional store demo only.",
+        "See international options. Actual fictional store demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase."
+      ]
+    },
+    {
+      "key": "post-16",
+      "style": "people",
+      "hook": "Store setup and access controls field guide",
+      "feature": "Store setup and access controls field guide",
+      "shots": [
+        "shop-setup",
+        "shop-profile",
+        "shop-team",
+        "shop-privacy"
+      ],
+      "points": [
+        "Review setup",
+        "Inspect store profile",
+        "Open team controls",
+        "Review privacy workspace",
+        "Explore the genuine demo before buying"
+      ],
+      "keywords": [
+        "Store setup and access controls",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ],
+      "slide_count": 7,
+      "slide_shots": [
+        "shop-setup",
+        "shop-setup",
+        "shop-profile",
+        "shop-team",
+        "shop-privacy",
+        "shop-privacy",
+        "shop-privacy"
+      ],
+      "slide_notes": [
+        "Review setup. Actual fictional store demo only.",
+        "Inspect store profile. Actual fictional store demo only.",
+        "Open team controls. Actual fictional store demo only.",
+        "Review privacy workspace. Actual fictional store demo only.",
+        "Review actual demo, hosting, permissions and licence before purchase."
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "key": "short-01",
+      "style": "fast-kinetic",
+      "hook": "Own online store? See the full journey.",
+      "feature": "Online storefront",
+      "shots": [
+        "public-home",
+        "catalog",
+        "search",
+        "shop-home"
+      ],
+      "points": [
+        "Explore actual storefront",
+        "Inspect product catalog",
+        "View search page",
+        "Review homepage settings"
+      ],
+      "voice": [
+        "अपनी ऑनलाइन दुकान शुरू करनी है, पहले ग्राहक को दिखने वाला पेज देखिए।",
+        "ईकॉम बुटीक की असली वेबसाइट, कैटलॉग और सर्च का डेमो देखें।",
+        "होम पेज सेटअप को अपने ब्रांड के हिसाब से जांचें।"
+      ],
+      "keywords": [
+        "Online storefront",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "short-02",
+      "style": "sales-journey",
+      "hook": "Customer ready? Review the cart.",
+      "feature": "Cart and order journey",
+      "shots": [
+        "cart",
+        "catalog",
+        "shop-orders",
+        "shop-delivery"
+      ],
+      "points": [
+        "Explore actual cart",
+        "View catalogue",
+        "Review order register",
+        "Inspect delivery options"
+      ],
+      "voice": [
+        "ग्राहक कार्ट तक आया, अब स्टोर की कार्ट और ऑर्डर व्यवस्था समझें।",
+        "कार्ट, कैटलॉग और ऑर्डर रजिस्टर के वास्तविक पेज का डेमो देखिए।",
+        "डिलीवरी सेटअप के विकल्प भी खरीदने से पहले जांचें।"
+      ],
+      "keywords": [
+        "Cart and order journey",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "key": "story-01",
+      "style": "urgent-story",
+      "hook": "Brand look? Shape the homepage.",
+      "feature": "Store design and navigation",
+      "shots": [
+        "shop-theme",
+        "shop-home"
+      ],
+      "points": [
+        "Open theme settings",
+        "Inspect homepage"
+      ],
+      "voice": [
+        "ऑनलाइन दुकान दिखनी भी आपके ब्रांड जैसी चाहिए।",
+        "थीम, होम पेज, मेन्यू और लैंडिंग पेज का वास्तविक डेमो देखिए।"
+      ],
+      "keywords": [
+        "Store design and navigation",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ]
+    },
+    {
+      "key": "story-02",
+      "style": "technical-story",
+      "hook": "Offer ready? Review promotions.",
+      "feature": "Promotions and campaigns",
+      "shots": [
+        "shop-promotions",
+        "shop-marketing"
+      ],
+      "points": [
+        "Open promotions",
+        "Review marketing workspace"
+      ],
+      "voice": [
+        "नई ऑफर लगानी है, पहले उसका सेटअप देखिए।",
+        "प्रमोशन और मार्केटिंग पेज का वास्तविक डेमो देखें।"
+      ],
+      "keywords": [
+        "Promotions and campaigns",
+        "Ecom Boutique",
+        "single vendor ecommerce PHP script",
+        "online store software",
+        "GetXTRA"
+      ]
+    }
+  ],
+  "long": [
+    {
+      "key": "video",
+      "title": "Ecom Boutique v10.0.0 Hindi Features Demo | Online Store, Products, Orders, Stock and Cart",
+      "description": "Real native Ecom Boutique v10.0.0 screen recordings of isolated fictional single-vendor store demo. Explore storefront, catalogue, inventory, order records, cart, marketing and settings. No live transactions. Review hosting, licence and setup before purchase.",
+      "keywords": [
+        "Ecom Boutique",
+        "Ecommerce PHP script",
+        "Single vendor ecommerce",
+        "Online store software",
+        "GetXTRA"
+      ],
+      "intro_voice": "ऑनलाइन दुकान के प्रोडक्ट, कार्ट, ऑर्डर और स्टॉक का रिकॉर्ड कैसे दिखता है? ईकॉम बुटीक का वास्तविक सॉफ्टवेयर डेमो देखिए।",
+      "outro_voice": "ईकॉम बुटीक, बाय गेट एक्स्ट्रा। खरीदने से पहले वास्तविक डेमो, होस्टिंग और लाइसेंस की जानकारी देखें।",
+      "chapters": [
+        [
+          "public-home",
+          "Explore actual storefront",
+          "अपनी ऑनलाइन दुकान शुरू करनी है, पहले ग्राहक को दिखने वाला पेज देखिए।"
+        ],
+        [
+          "catalog",
+          "Inspect product catalog",
+          "ईकॉम बुटीक की असली वेबसाइट, कैटलॉग और सर्च का डेमो देखें।"
+        ],
+        [
+          "search",
+          "View search page",
+          "होम पेज सेटअप को अपने ब्रांड के हिसाब से जांचें।"
+        ],
+        [
+          "shop-home",
+          "Review homepage settings",
+          "अपनी ऑनलाइन दुकान शुरू करनी है, पहले ग्राहक को दिखने वाला पेज देखिए।"
+        ],
+        [
+          "shop-products",
+          "Open product list",
+          "नया प्रोडक्ट जोड़ने से पहले कैटलॉग को सही समझिए।"
+        ],
+        [
+          "shop-categories",
+          "Review category records",
+          "प्रोडक्ट, कैटेगरी और ब्रांड पेज का वास्तविक डेमो देखें।"
+        ],
+        [
+          "shop-brands",
+          "Inspect brands",
+          "कस्टम फील्ड के विकल्प खरीद से पहले जांचें।"
+        ],
+        [
+          "shop-fields",
+          "See custom fields",
+          "नया प्रोडक्ट जोड़ने से पहले कैटलॉग को सही समझिए।"
+        ],
+        [
+          "shop-stock",
+          "Open stock workspace",
+          "स्टॉक खत्म हुआ तो रिकॉर्ड कहां देखें?"
+        ],
+        [
+          "shop-locations",
+          "Inspect locations",
+          "स्टॉक और लोकेशन पेज का असली डेमो देखिए।"
+        ],
+        [
+          "shop-warehouse",
+          "View warehouse workspace",
+          "स्टॉक खत्म हुआ तो रिकॉर्ड कहां देखें?"
+        ],
+        [
+          "cart",
+          "Explore actual cart",
+          "ग्राहक कार्ट तक आया, अब स्टोर की कार्ट और ऑर्डर व्यवस्था समझें।"
+        ],
+        [
+          "shop-orders",
+          "Review order register",
+          "डिलीवरी सेटअप के विकल्प भी खरीदने से पहले जांचें।"
+        ],
+        [
+          "shop-delivery",
+          "Inspect delivery options",
+          "ग्राहक कार्ट तक आया, अब स्टोर की कार्ट और ऑर्डर व्यवस्था समझें।"
+        ],
+        [
+          "shop-returns",
+          "Inspect return records",
+          "ऑर्डर, रिटर्न और हेल्प डेस्क के वास्तविक पेज देखिए।"
+        ],
+        [
+          "shop-help",
+          "Review order help",
+          "डिलीवरी वर्कस्पेस का विकल्प भी उपलब्ध है।"
+        ],
+        [
+          "shop-payments",
+          "Explore payment settings",
+          "पेमेंट और कैश ऑन डिलीवरी के सेटअप का रिकॉर्ड कहां मिलेगा?"
+        ],
+        [
+          "shop-cod",
+          "Inspect COD options",
+          "पेमेंट, सी ओ डी और जी एस टी के वास्तविक पेज देखिए।"
+        ],
+        [
+          "shop-gst",
+          "Review GST workspace",
+          "अपनी व्यावसायिक जरूरत और लागू नियम अलग से जांचें।"
+        ],
+        [
+          "shop-wallet",
+          "View wallet records",
+          "पेमेंट और कैश ऑन डिलीवरी के सेटअप का रिकॉर्ड कहां मिलेगा?"
+        ],
+        [
+          "shop-pack",
+          "Open packing workspace",
+          "पैकिंग और शिपिंग की तैयारी कहां से देखेंगे?"
+        ],
+        [
+          "shop-shipping",
+          "Inspect shipping settings",
+          "पैकिंग, शिपिंग और वेयरहाउस के असली पेज देखिए।"
+        ],
+        [
+          "shop-warehouse-pick",
+          "Review pick workspace",
+          "अपने कूरियर और डिलीवरी की जरूरत के अनुसार सेटअप जांचें।"
+        ],
+        [
+          "shop-warehouse-couriers",
+          "View courier options",
+          "पैकिंग और शिपिंग की तैयारी कहां से देखेंगे?"
+        ],
+        [
+          "shop-theme",
+          "Open theme settings",
+          "ऑनलाइन दुकान दिखनी भी आपके ब्रांड जैसी चाहिए।"
+        ],
+        [
+          "shop-menu",
+          "Review menu structure",
+          "अपने ब्रांड के अनुसार उपलब्ध सेटअप विकल्प जांचें।"
+        ],
+        [
+          "shop-landing",
+          "Explore landing pages",
+          "ऑनलाइन दुकान दिखनी भी आपके ब्रांड जैसी चाहिए।"
+        ],
+        [
+          "shop-customers",
+          "Review customers",
+          "ग्राहक ने सवाल भेजा, उसे कहां देखें?"
+        ],
+        [
+          "shop-messages",
+          "Open messages workspace",
+          "कस्टमर, मैसेज और ऑर्डर हेल्प के वास्तविक पेज देखिए।"
+        ],
+        [
+          "shop-questions",
+          "View product questions",
+          "ग्राहक ने सवाल भेजा, उसे कहां देखें?"
+        ],
+        [
+          "shop-reviews",
+          "Review product reviews",
+          "प्रोडक्ट रिव्यू और सवाल का रिकॉर्ड कहां दिखाई देता है?"
+        ],
+        [
+          "shop-policies",
+          "Open policies workspace",
+          "नीतियों और शिकायत वर्कस्पेस के विकल्प भी जांचें।"
+        ],
+        [
+          "shop-grievances",
+          "View grievance page",
+          "प्रोडक्ट रिव्यू और सवाल का रिकॉर्ड कहां दिखाई देता है?"
+        ],
+        [
+          "shop-promotions",
+          "Open promotions",
+          "नई ऑफर लगानी है, पहले उसका सेटअप देखिए।"
+        ],
+        [
+          "shop-marketing",
+          "Review marketing workspace",
+          "प्रमोशन और मार्केटिंग पेज का वास्तविक डेमो देखें।"
+        ],
+        [
+          "shop-deals",
+          "Inspect deals",
+          "डील और बंडल के उपलब्ध विकल्प जांच सकते हैं।"
+        ],
+        [
+          "shop-bundles",
+          "Explore bundles",
+          "नई ऑफर लगानी है, पहले उसका सेटअप देखिए।"
+        ],
+        [
+          "shop-seo",
+          "Open SEO workspace",
+          "ऑनलाइन दुकान के एस ई ओ सेटअप का रिकॉर्ड कहां देखें?"
+        ]
+      ]
+    },
+    {
+      "key": "video-02",
+      "title": "Ecom Boutique v10.0.0 Hindi Fresh Installation | PHP, MariaDB, Licence and Admin",
+      "description": "Actual fresh local installation of released Ecom Boutique v10.0.0. PHP requirements, database, owner setup, optional email, licence, completion and genuine admin login. Real deployments require a valid purchased licence.",
+      "keywords": [
+        "Ecom Boutique",
+        "Ecommerce PHP installation",
+        "MariaDB installation",
+        "GetXTRA"
+      ],
+      "intro_voice": "अपने सर्वर पर सिंगल वेंडर ईकॉमर्स सॉफ्टवेयर कैसे इंस्टॉल करें? ईकॉम बुटीक की वास्तविक इंस्टॉलेशन प्रक्रिया देखते हैं।",
+      "outro_voice": "गेट एक्स्ट्रा पर ईकॉम बुटीक का वास्तविक डेमो और खरीदार गाइड देखें।",
+      "chapters": [
+        [
+          "install-requirements",
+          "Hosting requirements",
+          "पी एच पी और जरूरी एक्सटेंशन की जांच करें।"
+        ],
+        [
+          "install-database",
+          "Database connection",
+          "इस डेमो के लिए अलग नया डेटाबेस कॉन्फिगर किया जा रहा है।"
+        ],
+        [
+          "install-site",
+          "Store site and owner account",
+          "साइट की जानकारी और डेमो मोड चुनें।"
+        ],
+        [
+          "install-mail",
+          "Optional email",
+          "मेल सर्वर बाद में भी सेट किया जा सकता है।"
+        ],
+        [
+          "install-licence",
+          "Local demo licence",
+          "लाइव साइट के लिए वैध खरीदा हुआ लाइसेंस इस्तेमाल करें।"
+        ],
+        [
+          "install-done",
+          "Installation complete",
+          "इंस्टॉलेशन का वास्तविक पूरा होने वाला पेज देखें।"
+        ],
+        [
+          "install-login",
+          "Admin sign-in",
+          "अपने अधिकृत एडमिन अकाउंट से लॉग इन करें।"
+        ],
+        [
+          "install-first-dashboard",
+          "First dashboard",
+          "अब वास्तविक ईकॉम बुटीक का डैशबोर्ड खुल गया है।"
+        ]
+      ]
+    }
+  ],
+  "pack": {
+    "version": 1,
+    "folder": "ecommerce-portal-single-vendor",
+    "items": [
+      {
+        "no": 1,
+        "key": "video",
+        "kind": "video",
+        "feature": "Ecom Boutique v10.0.0 Hindi Features Demo | Online Store, Products, Orders, Stock and Cart"
+      },
+      {
+        "no": 2,
+        "key": "short-01",
+        "kind": "short",
+        "feature": "Online storefront"
+      },
+      {
+        "no": 3,
+        "key": "short-02",
+        "kind": "short",
+        "feature": "Cart and order journey"
+      },
+      {
+        "no": 4,
+        "key": "reel-01",
+        "kind": "reel",
+        "feature": "Online storefront"
+      },
+      {
+        "no": 5,
+        "key": "reel-02",
+        "kind": "reel",
+        "feature": "Product catalogue"
+      },
+      {
+        "no": 6,
+        "key": "reel-03",
+        "kind": "reel",
+        "feature": "Inventory and locations"
+      },
+      {
+        "no": 7,
+        "key": "reel-04",
+        "kind": "reel",
+        "feature": "Cart and order journey"
+      },
+      {
+        "no": 8,
+        "key": "reel-05",
+        "kind": "reel",
+        "feature": "Order management"
+      },
+      {
+        "no": 9,
+        "key": "reel-06",
+        "kind": "reel",
+        "feature": "Payments and tax setup"
+      },
+      {
+        "no": 10,
+        "key": "reel-07",
+        "kind": "reel",
+        "feature": "Packing and shipping"
+      },
+      {
+        "no": 11,
+        "key": "reel-08",
+        "kind": "reel",
+        "feature": "Store design and navigation"
+      },
+      {
+        "no": 12,
+        "key": "post-01",
+        "kind": "post",
+        "feature": "Online storefront field guide"
+      },
+      {
+        "no": 13,
+        "key": "post-02",
+        "kind": "post",
+        "feature": "Product catalogue field guide"
+      },
+      {
+        "no": 14,
+        "key": "post-03",
+        "kind": "post",
+        "feature": "Inventory and locations field guide"
+      },
+      {
+        "no": 15,
+        "key": "post-04",
+        "kind": "post",
+        "feature": "Cart and order journey field guide"
+      },
+      {
+        "no": 16,
+        "key": "post-05",
+        "kind": "post",
+        "feature": "Order management field guide"
+      },
+      {
+        "no": 17,
+        "key": "post-06",
+        "kind": "post",
+        "feature": "Payments and tax setup field guide"
+      },
+      {
+        "no": 18,
+        "key": "post-07",
+        "kind": "post",
+        "feature": "Packing and shipping field guide"
+      },
+      {
+        "no": 19,
+        "key": "post-08",
+        "kind": "post",
+        "feature": "Store design and navigation field guide"
+      },
+      {
+        "no": 20,
+        "key": "video-02",
+        "kind": "video",
+        "feature": "Ecom Boutique v10.0.0 Hindi Fresh Installation | PHP, MariaDB, Licence and Admin"
+      },
+      {
+        "no": 21,
+        "key": "reel-09",
+        "kind": "reel",
+        "feature": "Customer service and communication"
+      },
+      {
+        "no": 22,
+        "key": "reel-10",
+        "kind": "reel",
+        "feature": "Reviews and trust"
+      },
+      {
+        "no": 23,
+        "key": "reel-11",
+        "kind": "reel",
+        "feature": "Promotions and campaigns"
+      },
+      {
+        "no": 24,
+        "key": "reel-12",
+        "kind": "reel",
+        "feature": "SEO and content management"
+      },
+      {
+        "no": 25,
+        "key": "reel-13",
+        "kind": "reel",
+        "feature": "Customer rewards and membership"
+      },
+      {
+        "no": 26,
+        "key": "reel-14",
+        "kind": "reel",
+        "feature": "Growth and advanced commerce"
+      },
+      {
+        "no": 27,
+        "key": "reel-15",
+        "kind": "reel",
+        "feature": "Insights and business reporting"
+      },
+      {
+        "no": 28,
+        "key": "reel-16",
+        "kind": "reel",
+        "feature": "Store setup and access controls"
+      },
+      {
+        "no": 29,
+        "key": "post-09",
+        "kind": "post",
+        "feature": "Customer service and communication field guide"
+      },
+      {
+        "no": 30,
+        "key": "post-10",
+        "kind": "post",
+        "feature": "Reviews and trust field guide"
+      },
+      {
+        "no": 31,
+        "key": "post-11",
+        "kind": "post",
+        "feature": "Promotions and campaigns field guide"
+      },
+      {
+        "no": 32,
+        "key": "post-12",
+        "kind": "post",
+        "feature": "SEO and content management field guide"
+      },
+      {
+        "no": 33,
+        "key": "post-13",
+        "kind": "post",
+        "feature": "Customer rewards and membership field guide"
+      },
+      {
+        "no": 34,
+        "key": "post-14",
+        "kind": "post",
+        "feature": "Growth and advanced commerce field guide"
+      },
+      {
+        "no": 35,
+        "key": "post-15",
+        "kind": "post",
+        "feature": "Insights and business reporting field guide"
+      },
+      {
+        "no": 36,
+        "key": "post-16",
+        "kind": "post",
+        "feature": "Store setup and access controls field guide"
+      },
+      {
+        "no": 37,
+        "key": "story-01",
+        "kind": "story",
+        "feature": "Store design and navigation"
+      },
+      {
+        "no": 38,
+        "key": "story-02",
+        "kind": "story",
+        "feature": "Promotions and campaigns"
+      }
+    ]
+  }
+}

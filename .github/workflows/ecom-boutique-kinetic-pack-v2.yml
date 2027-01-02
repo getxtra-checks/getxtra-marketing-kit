@@ -1,0 +1,121 @@
+name: Ecom Boutique 38-item boutique retail editorial kinetic marketing rebuild
+on:
+  push:
+    branches: [rebuild/ecom-boutique-kinetic-20270102]
+    paths: ['.github/workflows/ecom-boutique-kinetic-pack-v2.yml']
+permissions:
+  contents: read
+jobs:
+  render:
+    if: github.repository == 'getxtra-checks/getxtra-marketing-kit'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        group: [reels-1, reels-2, reels-3, reels-4, shorts, stories, long-features, long-install, posts-1, posts-2, posts-3, posts-4]
+    env:
+      PACK_OUTPUT: staging-output
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore verified authorized capture bundles
+        working-directory: rebuild/ecom-boutique
+        run: for f in input-bundle-*.zip; do unzip -oq "$f"; done
+      - name: Verify exact capture and logo hashes
+        run: |
+          python - <<'PY'
+          import json,pathlib,hashlib
+          q=pathlib.Path('rebuild/ecom-boutique')
+          expected=json.loads((q/'input-manifest.json').read_text())
+          actual={p.relative_to(q).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in (q/'input').rglob('*') if p.is_file()}
+          assert actual==expected
+          assert actual['input/screens/brand-logo.png']=='b88fda45e0e2cad5ce0596344a05a29cadbc69884f278bf090c5a5c9113c7bd2'
+          print('PASS exact source captures',len(actual))
+          PY
+      - name: Prepare native rendering tools
+        run: |
+          python -m pip install --quiet pillow numpy edge-tts
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-dejavu-core
+      - run: python rebuild/ecom-boutique/kinetic.py "${{ matrix.group }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ecom-boutique-kinetic-${{ matrix.group }}
+          path: staging-output
+          if-no-files-found: error
+          retention-days: 7
+  verify:
+    needs: render
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      PACK_OUTPUT: staging-output
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - working-directory: rebuild/ecom-boutique
+        run: for f in input-bundle-*.zip; do unzip -oq "$f"; done
+      - run: |
+          python -m pip install --quiet pillow numpy scipy
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: ecom-boutique-kinetic-*
+          merge-multiple: true
+          path: staging-output
+      - name: Preserve exact picture and optimize long speech for transfer
+        run: |
+          python - <<'PY'
+          import subprocess as sp, pathlib as pl, json, hashlib, numpy as np
+          p=pl.Path('staging-output/youtube-videos/ecommerce-portal-single-vendor/ecommerce-portal-single-vendor.mp4')
+          old=p.with_name('original-transfer-check.mp4')
+          def sha(f):return hashlib.sha256(f.read_bytes()).hexdigest()
+          def video_sha(f):
+           return hashlib.sha256(sp.check_output(['ffmpeg','-v','error','-i',str(f),'-map','0:v:0','-c','copy','-bsf:v','h264_mp4toannexb','-f','h264','-'])).hexdigest()
+          def probe(f):
+           return json.loads(sp.check_output(['ffprobe','-v','error','-show_format','-show_streams','-of','json',str(f)]))
+          def pcm(f):
+           return np.frombuffer(sp.check_output(['ffmpeg','-v','error','-i',str(f),'-vn','-ac','1','-ar','16000','-f','s16le','-']),dtype='<i2').astype(np.float32)/32768
+          if p.stat().st_size<10400000:
+              pl.Path('transfer-qa.json').write_text(json.dumps({'video_stream_unchanged':True,'optimization_required':False,'source_bytes':p.stat().st_size,'final_bytes':p.stat().st_size},indent=2))
+              print('Transfer size already passes; no changes.')
+              raise SystemExit(0)
+          p.rename(old);orig=probe(old);source=sha(old);vs=video_sha(old)
+          sp.run(['ffmpeg','-v','error','-y','-i',str(old),'-map','0:v:0','-map','0:a:0','-c:v','copy','-c:a','aac','-ac','1','-b:a','64k','-movflags','+faststart',str(p)],check=True)
+          new=probe(p);a=pcm(old);b=pcm(p);n=min(len(a),len(b));a=a[:n];b=b[:n]
+          corr=float(np.corrcoef(a,b)[0,1]);peak=float(np.max(np.abs(b)));rms=float(np.sqrt(np.mean(b*b)))
+          assert p.stat().st_size<10400000,(p.stat().st_size,old.stat().st_size)
+          assert vs==video_sha(p),'video stream changed'
+          assert abs(float(orig['format']['duration'])-float(new['format']['duration']))<.12
+          assert corr>.98 and peak<.9999 and rms>.01,(corr,peak,rms)
+          sp.run(['ffmpeg','-v','error','-xerror','-i',str(p),'-f','null','-'],check=True)
+          proof={'source_sha256':source,'final_sha256':sha(p),'source_bytes':old.stat().st_size,'final_bytes':p.stat().st_size,'video_stream_sha256':vs,'video_stream_unchanged':True,'audio_voice_pcm_correlation':corr,'peak':peak,'rms':rms,'audio_only_optimization':'AAC speech mono, 64 kbps; no added or substituted voice/music','duration_unchanged':True}
+          pl.Path('transfer-qa.json').write_text(json.dumps(proof,indent=2))
+          old.unlink()
+          print('PASS transfer-only audio optimization, exact video',proof,flush=True)
+          PY
+      - name: Add verified original nonmusical effects to all reels and shorts
+        run: |
+          python rebuild/shared/kinetic_sfx.py staging-output ecommerce-portal-single-vendor sfx-patch
+          cp -a sfx-patch/instagram/. staging-output/instagram/
+          cp -a sfx-patch/yt-shorts/. staging-output/yt-shorts/
+      - run: python rebuild/ecom-boutique/qa.py
+      - run: cp sfx-patch/sfx-qa.json staging-output/sfx-qa.json && cp transfer-qa.json staging-output/transfer-qa.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ecom-boutique-kinetic-38-items-staging
+          path: staging-output
+          if-no-files-found: error
+          retention-days: 7
+
+
+
+
+
