@@ -1,0 +1,77 @@
+name: ChatBox Pro 38-item kinetic marketing rebuild staging
+on:
+  push:
+    branches: [rebuild/chatbox-pro-kinetic-20270102]
+    paths:
+      - '.github/workflows/chatbox-kinetic-pack-v2.yml'
+permissions:
+  contents: read
+jobs:
+  render:
+    if: github.repository == 'getxtra-checks/getxtra-marketing-kit'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        group: [reels-1, reels-2, reels-3, reels-4, shorts, stories, long-features, long-install, posts-1, posts-2, posts-3, posts-4]
+    env:
+      PACK_OUTPUT: ${{ runner.temp }}/pack
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify all authorized capture inputs
+        run: |
+          python - <<'PY'
+          import pathlib,json,hashlib
+          q=pathlib.Path('rebuild/chatbox-pro/input')
+          proof=json.loads((q/'input-manifest.json').read_text())
+          expected=proof['files']
+          actual={p.relative_to(q).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in q.rglob('*') if p.is_file() and p.name!='input-manifest.json'}
+          assert expected==actual
+          print('PASS exact source captures',len(actual))
+          PY
+      - name: Prepare render tools
+        run: |
+          python -m pip install --quiet pillow numpy edge-tts
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-dejavu-core
+      - name: Render refreshed group
+        run: python rebuild/chatbox-pro/kinetic.py "${{ matrix.group }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: new-chatbox-${{ matrix.group }}
+          path: ${{ runner.temp }}/pack
+          if-no-files-found: error
+          retention-days: 7
+  verify:
+    needs: render
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      PACK_OUTPUT: ${{ runner.temp }}/pack
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install --quiet pillow
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: new-chatbox-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/pack
+      - name: Full QA of 38-item staging pack
+        run: python rebuild/chatbox-pro/qa.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chatbox-pro-kinetic-38-items-staging
+          path: ${{ runner.temp }}/pack
+          if-no-files-found: error
+          retention-days: 7
