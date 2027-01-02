@@ -18,8 +18,8 @@
     "source_sha256": "b03c1cd9de0b9c11ded5cb1a7ab775fe1b10337dd3e59fc00ca4aa80c380f7d0"
   },
   "disclosure": {
-    "visible": "AI-ASSISTED / REAL PRODUCT UI",
-    "caption": "AI-generated narration and AI-assisted editing; actual software screenshots and illustrative demo data.",
+    "visible": "AI-GENERATED / REAL PRODUCT UI where shown",
+    "caption": "AI-generated narration; original conceptual motion graphics. Real software UI and synthetic demo data only where shown.",
     "official_required": true,
     "auto_publishing_requires_verified_supported_fields": true
   },
@@ -27,7 +27,7 @@
     {
       "key": "reel-01",
       "style": "cinematic-urgency",
-      "hook": "Customer aapka tha… order kisi aur ko?",
+      "hook": "Reply late? Order gaya?",
       "feature": "Customer aapka tha, lekin late reply?",
       "shots": [
         "inbox",
@@ -41,7 +41,7 @@
         "Dashboard aur mobile experience dekhein."
       ],
       "voice": [
-        "कस्टमर आपका था, लेकिन लेट रिप्लाई की वजह से ऑर्डर किसी और को मिल गया। कब तक?",
+        "व्हाट्सऐप पर मैसेज आ रहे हैं, फिर भी ग्राहक क्यों चले जाते हैं?",
         "अब हर कन्वर्सेशन, एक पावरफुल इनबॉक्स में।",
         "सारे कॉन्टैक्ट्स, एक ही जगह मैनेज करें।",
         "डैशबोर्ड और मोबाइल पर अपना वर्कस्पेस देखें।"
@@ -56,7 +56,7 @@
     {
       "key": "reel-02",
       "style": "technical-blueprint",
-      "hook": "Hosting par WhatsApp SaaS?",
+      "hook": "Code mil gaya. Hosting ready?",
       "feature": "Developers: install se workspace tak",
       "shots": [
         "install-requirements",
@@ -70,7 +70,7 @@
         "Cron or PM2 — never both"
       ],
       "voice": [
-        "डेवलपर हैं? होस्टिंग पर व्हाट्सऐप सी आर एम लगाना चाहते हैं?",
+        "सोर्स कोड मिल गया, लेकिन होस्टिंग तैयार है क्या?",
         "रिक्वायरमेंट्स में पी एच पी, माय एस क्यू एल आठ और नोड जे एस जाँचिए।",
         "नोड सेटअप और क्रॉन गाइड देखें। सी पैनल में एक क्रॉन लाइन या वी पी एस पर पी एम टू।"
       ],
@@ -84,7 +84,7 @@
     {
       "key": "reel-03",
       "style": "day-in-the-life",
-      "hook": "Dukaan khuli, inbox already busy?",
+      "hook": "Shop open. Inbox full?",
       "feature": "Ek shop team ka morning routine",
       "shots": [
         "workspace-dashboard",
@@ -97,7 +97,7 @@
         "Track leads in the pipeline"
       ],
       "voice": [
-        "सुबह दुकान खुली और इनबॉक्स में नए सवाल। पहले डैशबोर्ड देखिए।",
+        "दुकान खुलते ही कई ग्राहक के सवाल आ गए, अब कौन जवाब देगा?",
         "टीम अपने कन्वर्सेशन इनबॉक्स में सँभाल सकती है।",
         "लीड पाइपलाइन में स्टेज देखकर अगला कदम तय कीजिए।"
       ],
@@ -111,7 +111,7 @@
     {
       "key": "reel-04",
       "style": "myth-reveal",
-      "hook": "Bot matlab human reply band?",
+      "hook": "Bot ya insaan? Dono ka workflow.",
       "feature": "Automation aur human handover",
       "shots": [
         "welcome",
@@ -124,7 +124,7 @@
         "Use shared inbox for human follow-up"
       ],
       "voice": [
-        "क्या बॉट लगाने से इंसान का जवाब बंद हो जाता है? नहीं।",
+        "बॉट या इंसान, ग्राहक को सही जवाब कौन देगा?",
         "वेलकम और कीवर्ड रिप्लाई अपनी ज़रूरत के हिसाब से सेट करें।",
         "जहाँ इंसान की ज़रूरत हो, टीम इनबॉक्स से बातचीत सँभाले।"
       ],
@@ -138,7 +138,7 @@
     {
       "key": "reel-05",
       "style": "modular-mosaic",
-      "hook": "WhatsApp CRM mein kya-kya?",
+      "hook": "Chat se order tak ka safar",
       "feature": "Three business modules",
       "shots": [
         "catalog",
@@ -151,7 +151,7 @@
         "Appointment calendar"
       ],
       "voice": [
-        "सिर्फ चैट नहीं। अपना प्रोडक्ट कैटलॉग, ऑर्डर और अपॉइंटमेंट भी देखिए।",
+        "ग्राहक की चैट से ऑर्डर और अपॉइंटमेंट तक का रास्ता देखिए।",
         "यह वास्तविक कैटलॉग स्क्रीन है।",
         "ऑर्डर और अपॉइंटमेंट एक वर्कस्पेस में देखने के लिए मॉड्यूल खोलिए।"
       ],
@@ -165,7 +165,7 @@
     {
       "key": "reel-06",
       "style": "brand-reveal",
-      "hook": "ChatBox Pro v10.0.0",
+      "hook": "New look. Your workspace.",
       "feature": "A refreshed brand, actual UI",
       "shots": [
         "public-home",
@@ -178,7 +178,7 @@
         "System light/dark preference"
       ],
       "voice": [
-        "अब पहचान है चैटबॉक्स प्रो, बाय गेट एक्स्ट्रा।",
+        "नया ब्रांड, वही असली वर्कस्पेस। चैटबॉक्स प्रो का नया रूप देखिए।",
         "दस दशमलव शून्य दशमलव शून्य की असली प्रोडक्ट स्क्रीन देखें।",
         "डेस्कटॉप और मोबाइल, दोनों पर वर्कस्पेस का अनुभव देखिए।"
       ],
@@ -192,7 +192,7 @@
     {
       "key": "reel-07",
       "style": "analytics-lens",
-      "hook": "Business ka haal guess mat karo",
+      "hook": "Activity dekho. Guess nahi.",
       "feature": "Dashboard data explained",
       "shots": [
         "workspace-dashboard",
@@ -205,7 +205,7 @@
         "Review contact data"
       ],
       "voice": [
-        "बिज़नेस का हाल अंदाज़े से तय न करें। डैशबोर्ड में चौदह दिन की एक्टिविटी देखें।",
+        "आज बिज़नेस में क्या हुआ, अंदाज़ा मत लगाइए।",
         "एनालिटिक्स में अपने वर्कस्पेस का डेटा देखिए।",
         "कॉन्टैक्ट रिकॉर्ड से बातचीत को व्यवस्थित रखिए।"
       ],
@@ -219,7 +219,7 @@
     {
       "key": "reel-08",
       "style": "people-first",
-      "hook": "Customer ko wait mat karvao",
+      "hook": "Team inbox, kaun reply kare?",
       "feature": "Human support and teamwork",
       "shots": [
         "inbox",
@@ -232,7 +232,7 @@
         "Step-by-step guide"
       ],
       "voice": [
-        "हर ग्राहक को इंसान जैसा अनुभव चाहिए।",
+        "किस ग्राहक का जवाब बाकी है, टीम को पता होना चाहिए।",
         "चैटबॉक्स प्रो में साझा इनबॉक्स और टीम रोल हैं।",
         "गाइड में अपने वर्कस्पेस की सुविधाएँ समझिए, फिर अपनी टीम के हिसाब से सेट करें।"
       ],
@@ -246,7 +246,7 @@
     {
       "key": "reel-09",
       "style": "before-after",
-      "hook": "Festival campaign, contact list ready?",
+      "hook": "Broadcast se pehle audience!",
       "feature": "Audience selection before broadcast",
       "shots": [
         "contacts",
@@ -259,7 +259,7 @@
         "Prepare broadcast with audience preview"
       ],
       "voice": [
-        "फेस्टिवल कैंपेन से पहले हर कॉन्टैक्ट को एक जैसा मैसेज मत भेजिए।",
+        "कैंपेन भेजने से पहले सही ऑडियंस और उनकी अनुमति जाँचिए।",
         "सेगमेंट में सही समूह चुनिए।",
         "ब्रॉडकास्ट में ऑडियंस प्रीव्यू देखिए। केवल अनुमति वाले कॉन्टैक्ट्स को भेजें।"
       ],
@@ -273,7 +273,7 @@
     {
       "key": "reel-10",
       "style": "developer-inspect",
-      "hook": "Integration chahiye? Pehle API dekho",
+      "hook": "API key se pehle setup.",
       "feature": "API and integration settings",
       "shots": [
         "integrations",
@@ -286,7 +286,7 @@
         "Follow product guide"
       ],
       "voice": [
-        "डेवलपर, अपना इंटीग्रेशन शुरू करने से पहले कॉन्फ़िगरेशन समझिए।",
+        "ए पी आई जोड़ने से पहले सही सेटअप समझना ज़रूरी है।",
         "इंटीग्रेशन सेटिंग्स में उपलब्ध मॉड्यूल देखें।",
         "गाइड और API की सेटिंग्स से सही तरीके से जुड़िए। लाइव क्रेडेंशियल यहाँ इस्तेमाल नहीं हुए।"
       ],
@@ -300,7 +300,7 @@
     {
       "key": "reel-11",
       "style": "checklist-motion",
-      "hook": "Opening se pehle 3 checks",
+      "hook": "Subah ke 3 CRM checks",
       "feature": "A practical morning checklist",
       "shots": [
         "numbers",
@@ -313,7 +313,7 @@
         "Unassigned conversations"
       ],
       "voice": [
-        "दुकान खोलने से पहले तीन चेक। नंबर की स्थिति, डैशबोर्ड और इनबॉक्स।",
+        "सुबह तीन चीज़ें जाँचिए, नंबर, वर्कस्पेस और इनबॉक्स।",
         "वर्कस्पेस की एक्टिविटी देखिए।",
         "जिन बातचीतों पर ध्यान चाहिए, उन्हें इनबॉक्स में देखिए।"
       ],
@@ -327,7 +327,7 @@
     {
       "key": "reel-12",
       "style": "buyer-question",
-      "hook": "Multiple numbers? Pehle ye samjho",
+      "hook": "Ek number ya multiple?",
       "feature": "Buyer question: connection methods",
       "shots": [
         "numbers",
@@ -340,7 +340,7 @@
         "Read QR and Cloud API requirements"
       ],
       "voice": [
-        "एक से ज़्यादा व्हाट्सऐप नंबर चलाने हैं?",
+        "एक नंबर हो या कई, कनेक्शन की ज़रूरत पहले समझिए।",
         "नंबर मैनेजमेंट में अपना सेटअप देखिए।",
         "टीम का एक्सेस और गाइड जाँचिए। क्यू आर या क्लाउड ए पी आई के लिए अलग कॉन्फ़िगरेशन चाहिए।"
       ],
@@ -354,7 +354,7 @@
     {
       "key": "reel-13",
       "style": "screen-tour",
-      "hook": "One panel, teen screens",
+      "hook": "3 screens, one CRM.",
       "feature": "A quick workspace screen tour",
       "shots": [
         "workspace-dashboard",
@@ -367,7 +367,7 @@
         "Contact records"
       ],
       "voice": [
-        "एक वर्कस्पेस, तीन ज़रूरी स्क्रीन।",
+        "तीन स्क्रीन में समझिए चैटबॉक्स प्रो का वर्कस्पेस।",
         "डैशबोर्ड पर एक्टिविटी। इनबॉक्स पर बातचीत।",
         "कॉन्टैक्ट्स में अपना ग्राहक रिकॉर्ड। यह असली डेमो स्क्रीन है।"
       ],
@@ -381,7 +381,7 @@
     {
       "key": "reel-14",
       "style": "precision-zoom",
-      "hook": "Saved segments ka use karte ho?",
+      "hook": "Contact list phir search?",
       "feature": "Organize customer groups",
       "shots": [
         "contacts",
@@ -394,7 +394,7 @@
         "Use it when preparing a campaign"
       ],
       "voice": [
-        "हर बार वही कॉन्टैक्ट खोजते हैं? सेव्ड सेगमेंट समझिए।",
+        "हर बार वही कॉन्टैक्ट खोजने की ज़रूरत क्यों?",
         "कॉन्टैक्ट्स से ज़रूरत के हिसाब से समूह बनाइए।",
         "कैंपेन तैयार करते वक़्त संबंधित समूह देखिए। लाइव संदेश नहीं भेजा गया।"
       ],
@@ -408,7 +408,7 @@
     {
       "key": "reel-15",
       "style": "decision-matrix",
-      "hook": "CRM lene se pehle ye 3 dekho",
+      "hook": "CRM kharidne se pehle...",
       "feature": "Buyer checklist before choosing CRM",
       "shots": [
         "inbox",
@@ -421,7 +421,7 @@
         "Actual guide and requirements"
       ],
       "voice": [
-        "व्हाट्सऐप सी आर एम लेने से पहले तीन चीजें ज़रूर देखिए।",
+        "व्हाट्सऐप सी आर एम लेने से पहले डेमो में तीन चीज़ें देखिए।",
         "टीम का साझा इनबॉक्स, रोल और एक्सेस।",
         "असली डेमो और इंस्टॉलेशन गाइड देखिए, फिर फैसला कीजिए।"
       ],
@@ -435,7 +435,7 @@
     {
       "key": "reel-16",
       "style": "calm-editorial",
-      "hook": "AI replies? Setup pehle, claims baad mein",
+      "hook": "AI reply? Knowledge first.",
       "feature": "AI settings and knowledge base",
       "shots": [
         "ai",
@@ -448,7 +448,7 @@
         "Human inbox follow-up"
       ],
       "voice": [
-        "ए आई रिप्लाई चाहिए? पहले प्रोवाइडर और नॉलेज बेस का सेटअप देखिए।",
+        "ए आई से जवाब चाहिए, पहले सही जानकारी और प्रोवाइडर का सेटअप कीजिए।",
         "अपनी ज़रूरत के अनुसार नॉलेज बेस कॉन्फ़िगर करें।",
         "जहाँ ज़रूरत हो, टीम इनबॉक्स से बातचीत सँभाले। कोई लाइव ए आई कॉल नहीं हुई।"
       ],
@@ -464,7 +464,7 @@
     {
       "key": "short-01",
       "style": "fast-kinetic",
-      "hook": "Same question, phir wahi reply?",
+      "hook": "Same sawaal, same reply?",
       "feature": "Welcome and keyword reply settings",
       "shots": [
         "welcome",
@@ -477,7 +477,7 @@
         "Human inbox"
       ],
       "voice": [
-        "रोज वही सवाल? वेलकम और कीवर्ड रिप्लाई सेटिंग देखिए।",
+        "क्या आप दिन भर वही जवाब टाइप करते हैं?",
         "टीम इनबॉक्स से ज़रूरी बातचीत सँभाल सकती है।",
         "चैटबॉक्स प्रो, बाय गेट एक्स्ट्रा।"
       ],
@@ -490,7 +490,7 @@
     {
       "key": "short-02",
       "style": "sales-journey",
-      "hook": "Chat se order workflow tak",
+      "hook": "Enquiry se order tak",
       "feature": "Catalogue and orders with demo records",
       "shots": [
         "catalog",
@@ -503,7 +503,7 @@
         "Track lead stages"
       ],
       "voice": [
-        "चैट से आगे क्या? कैटलॉग और ऑर्डर वर्कस्पेस देखिए।",
+        "एक एन्क्वायरी को ऑर्डर तक कैसे व्यवस्थित रखेंगे?",
         "लीड पाइपलाइन में स्टेज की जानकारी मिलती है।",
         "चैटबॉक्स प्रो का असली डेमो देखिए।"
       ],
@@ -518,7 +518,7 @@
     {
       "key": "post-01",
       "style": "editorial",
-      "hook": "Stop losing useful enquiries",
+      "hook": "Customer ka next reply",
       "feature": "Shared inbox guide",
       "points": [
         "Review conversations",
@@ -558,7 +558,7 @@
     {
       "key": "post-02",
       "style": "blueprint",
-      "hook": "What powers ChatBox Pro?",
+      "hook": "Developer setup: pehle checklist",
       "feature": "Developer install overview",
       "points": [
         "PHP 8.1+ requirements",
@@ -598,7 +598,7 @@
     {
       "key": "post-03",
       "style": "timeline",
-      "hook": "A more organised shop morning",
+      "hook": "Shop ka morning workflow",
       "feature": "Illustrative workflow",
       "points": [
         "Open dashboard",
@@ -638,7 +638,7 @@
     {
       "key": "post-04",
       "style": "myth",
-      "hook": "Automation ≠ no human support",
+      "hook": "Automation ke saath human touch",
       "feature": "Human plus automation",
       "points": [
         "Welcome rules",
@@ -679,7 +679,7 @@
     {
       "key": "post-05",
       "style": "showcase",
-      "hook": "Your selling workspace",
+      "hook": "Catalogue se appointment tak",
       "feature": "Catalogue, orders and appointments",
       "points": [
         "Catalogue listing",
@@ -720,7 +720,7 @@
     {
       "key": "post-06",
       "style": "brand",
-      "hook": "Meet ChatBox Pro v10",
+      "hook": "Meet the new ChatBox Pro",
       "feature": "Current product identity",
       "points": [
         "ChatBox Pro by GetXTRA",
@@ -760,7 +760,7 @@
     {
       "key": "post-07",
       "style": "data",
-      "hook": "What can your dashboard show?",
+      "hook": "Activity chart samjho",
       "feature": "Activity and insights",
       "points": [
         "14-day chart",
@@ -800,7 +800,7 @@
     {
       "key": "post-08",
       "style": "calm",
-      "hook": "People behind every conversation",
+      "hook": "Team ka response workflow",
       "feature": "Team experience",
       "points": [
         "Shared inbox",
@@ -840,7 +840,7 @@
     {
       "key": "post-09",
       "style": "campaign",
-      "hook": "Before your next broadcast",
+      "hook": "Campaign before sending",
       "feature": "Campaign readiness",
       "points": [
         "Review consent",
@@ -880,7 +880,7 @@
     {
       "key": "post-10",
       "style": "technical",
-      "hook": "Inside your developer settings",
+      "hook": "Integration readiness guide",
       "feature": "Integration overview",
       "points": [
         "Review integration options",
@@ -920,7 +920,7 @@
     {
       "key": "post-11",
       "style": "checklist",
-      "hook": "Five opening-time checks",
+      "hook": "Daily workspace routine",
       "feature": "Workflow management",
       "points": [
         "Number connectivity",
@@ -961,7 +961,7 @@
     {
       "key": "post-12",
       "style": "faq",
-      "hook": "Connecting WhatsApp numbers",
+      "hook": "Connection method checklist",
       "feature": "Buyer readiness",
       "points": [
         "Choose number type",
@@ -1001,7 +1001,7 @@
     {
       "key": "post-13",
       "style": "tour",
-      "hook": "Super admin in five stops",
+      "hook": "Workspace controls explained",
       "feature": "Platform controls",
       "points": [
         "Overview",
@@ -1043,7 +1043,7 @@
     {
       "key": "post-14",
       "style": "tips",
-      "hook": "Settings worth reviewing",
+      "hook": "Saved groups, smart preparation",
       "feature": "Workspace configuration",
       "points": [
         "Team access",
@@ -1084,7 +1084,7 @@
     {
       "key": "post-15",
       "style": "decision",
-      "hook": "Choose CRM with a checklist",
+      "hook": "CRM buying checklist",
       "feature": "Buyer evaluation",
       "points": [
         "Actual feature demo",
@@ -1125,7 +1125,7 @@
     {
       "key": "post-16",
       "style": "people",
-      "hook": "AI can help; people decide",
+      "hook": "AI setup before reply",
       "feature": "Human-centered AI setup",
       "points": [
         "Review AI settings",
@@ -1167,7 +1167,7 @@
     {
       "key": "story-01",
       "style": "urgent-story",
-      "hook": "Late reply? Inbox check karo.",
+      "hook": "Inbox check. Reply ready?",
       "feature": "Shared inbox quick tour",
       "shots": [
         "inbox",
@@ -1178,7 +1178,7 @@
         "Explore ChatBox Pro"
       ],
       "voice": [
-        "इनबॉक्स में नए कन्वर्सेशन देखिए।",
+        "नए मैसेज को साझा इनबॉक्स में देखिए।",
         "चैटबॉक्स प्रो का लाइव डेमो देखें।"
       ],
       "keywords": [
@@ -1188,7 +1188,7 @@
     {
       "key": "story-02",
       "style": "technical-story",
-      "hook": "Install ka pehla step?",
+      "hook": "Install karne se pehle",
       "feature": "Installation requirements preview",
       "shots": [
         "install-requirements",
@@ -1199,7 +1199,7 @@
         "Follow the actual installer guide"
       ],
       "voice": [
-        "इंस्टॉलेशन से पहले सर्वर रिक्वायरमेंट्स जाँचिए।",
+        "इंस्टॉल करने से पहले रिक्वायरमेंट्स जाँचिए।",
         "चैटबॉक्स प्रो का इंस्टॉलेशन गाइड देखें।"
       ],
       "keywords": [
@@ -1210,7 +1210,7 @@
   "long": [
     {
       "key": "video",
-      "title": "ChatBox Pro v10.0.0 Full Demo | WhatsApp CRM, Inbox, Automation & SaaS Admin",
+      "title": "ChatBox Pro v10.0.0 Hindi Demo | WhatsApp CRM, Team Inbox & Marketing SaaS",
       "description": "Native walkthrough of ChatBox Pro v10.0.0 workspace and super admin with fictional local demo data. Covers actual screens and configurable modules. No live external WhatsApp, AI provider or payment is connected in this demo.",
       "keywords": [
         "ChatBox Pro",
@@ -1355,7 +1355,7 @@
     },
     {
       "key": "video-02",
-      "title": "ChatBox Pro v10.0.0 Installation | Actual Web Installer, MySQL 8 & First Login",
+      "title": "ChatBox Pro v10.0.0 Fresh Install (Hindi) | PHP, MySQL 8, Node Setup & Login",
       "description": "Genuine fresh installation of the exact verified buyer package on a private local MySQL 8 environment. Requirements, token, database setup, migrations, site/admin setup and first login. Valid production licence and SSL required; no live cPanel or WhatsApp provider operation performed. Also shows genuine independent local setup-guide recordings for Node.js, cPanel, Cron and update readiness; configuration screens only, never a fake successful provider setup.",
       "keywords": [
         "ChatBox Pro install",
