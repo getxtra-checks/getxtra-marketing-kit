@@ -110,25 +110,34 @@ def row(d,t,delay,y,kind,title,sub,p,tag='',tag_col=None,x=95,w=890,h=127):
  tx(d,x+145,y+91,sub,26,p['muted'],False,anchor='lm',a=a,limit=w-222)
  if tag:tx(d,x+w-27,y+h/2,tag,27,tag_col or p['accent'],True,anchor='rm',a=a,limit=240)
 def headline(d,s,t,p):
- a=reveal(t,0,.48);b=reveal(t,.19,.55)
+ a=reveal(t,0,.23 if s['scene']=='hook' else .48);b=reveal(t,.04 if s['scene']=='hook' else .19,.32 if s['scene']=='hook' else .55)
  tracked(d,W/2,229+24*(1-a),s['kicker'],23,p['muted'],a,5.3)
  tx(d,W/2,322+30*(1-a),s['head'],79,p['fg'],True,a=a,limit=970)
  tx(d,W/2,422+26*(1-b),s['accent'],96,p['accent'],True,True,a=b,limit=970)
 # Visual storyboard. Cards show conceptual examples, not actual product UI.
 def hook(d,t,s,p):
- a=reveal(t,.6,.65);r=136*pop(t,.55,.7);cx,cy=540,855;r*=1+.025*math.sin(t*3.4)
+ # Fast visual pattern interrupt: a live client call, scattered file records, urgency.
+ a=reveal(t,0,.28);r=98*max(.6,pop(t,.02,.38));cx,cy=540,706
  if a:
   for i in range(3):
-   rradius=r+46+i*38
-   d.ellipse((cx-rradius,cy-rradius,cx+rradius,cy+rradius),outline=rgba(p['accent'],a*(.12-i*.026)),width=2)
-  circ(d,cx,cy,r,p['accent'],a);icon(d,'file',cx,cy,75,(31,22,20),a)
-  # moving orbital question marker
-  angle=-.65+t*.72;px=cx+235*math.cos(angle);py=cy+235*math.sin(angle)
-  circ(d,px,py,50,p['card'],a,p['line'],2);icon(d,'clock',px,py,27,p['warm'],a)
- for i,(label,xx,y) in enumerate([('CLIENT CALL',90,650),('FILE KAHAN?',720,1120),('SEARCHING…',80,1235)]):
-  z=reveal(t,.95+i*.65,.43)
+   rad=r+23+i*26+(t*155+i*17)%38
+   d.ellipse((cx-rad,cy-rad,cx+rad,cy+rad),outline=rgba(p['accent'],a*(.20-i*.045)),width=3)
+  circ(d,cx,cy,r,p['accent'],a);icon(d,'phone',cx+3*math.sin(t*26)*max(0,1-t*.5),cy,72,(31,22,20),a)
+  tx(d,540,866,'CLIENT CALL',37,p['fg'],True,a=a)
+  tx(d,540,911,'ANSWER PENDING',24,p['warm'],True,a=a)
+ # Cards reveal and physically shift as the file-search bar appears.
+ for i,(label,xx,y) in enumerate([('CASE RECORD',112,990),('DOCUMENTS',588,990),('CALENDAR',112,1126),('NOT FOUND?',588,1126)]):
+  z=reveal(t,.44+i*.18,.34)
   if z:
-   rr(d,(xx,y+25*(1-z),xx+268,y+80+25*(1-z)),24,p['card'],z,p['line'],2);tx(d,xx+134,y+41+25*(1-z),label,24,p['warm'] if i==2 else p['muted'],True,a=z)
+   shift=18*(1-z);ox=xx+((i%2)*2-1)*shift
+   rr(d,(ox,y+shift,ox+380,y+108+shift),24,p['card'],z,p['line'],2)
+   icon(d,'file' if i<2 else 'calendar' if i==2 else 'clock',ox+50,y+54+shift,23,p['accent'],z)
+   tx(d,ox+216,y+55+shift,label,29,p['warm'] if i==3 else p['fg'],True,a=z,limit=290)
+ b=reveal(t,1.82,.32)
+ if b:
+  rr(d,(112,1290,968,1406),24,p['accent'],b)
+  tx(d,540,1348,'KAB TAK?',57,(31,22,20),True,a=b)
+ tracked(d,540,1491,'ILLUSTRATIVE OFFICE SCENARIO',20,p['muted'],reveal(t,2.02,.36),2)
 def messages(d,t,s,p):
  row(d,t,.65,635,'phone','Client call','Matter record needed',p,'NOW')
  row(d,t,1.8,790,'clock','Search in progress','Calendar in another place',p,'WAIT',p['warm'])
@@ -202,7 +211,7 @@ def cta(d,t,s,p):
 SCENES={'hook':hook,'messages':messages,'inbox':inbox,'reply':reply,'rule':rule,'contacts':contacts,'ownership':ownership,'cta':cta}
 # Roman Hindi caption phrases are word-timed using actual TTS offsets.
 CAPS={
- 'hook':[(0,'Client phone par hai','Client'),(5,'aur aap case file dhoondh rahe hain?','case file')],
+ 'hook':[(0,'Client ka phone aaya.','Client'),(4,'Jawaab dene ki jagah file dhoondh rahe hain?','file'),(13,'Kab tak?','Kab tak')],
  'messages':[(0,'Calendar, files aur office kaam','Calendar'),(7,'alag jagah hon to waqt lagta hai.','waqt')],
  'inbox':[(0,'Royal Counsel mein matter, client','Royal Counsel'),(6,'aur document records ka workspace.','workspace')],
  'reply':[(0,'Matter register kholo','Matter register'),(4,'related records aur documents dekho.','documents')],
@@ -266,6 +275,10 @@ def add(t,y):
  j=max(0,int(t*sr));n=min(len(y),len(fx)-j)
  if n>0:fx[j:j+n]+=y[:n]
 for i,s in enumerate(T):
+ if i==0:
+  # Short, original phone-vibration and low impact foley, no musical audio.
+  n=round(.21*sr);x=np.arange(n)/sr;add(s['start']+.03,.036*rng_sfx.normal(0,1,n)*np.sin(np.pi*x/.21)**2)
+  n=round(.17*sr);x=np.arange(n)/sr;add(s['start']+1.84,.052*np.sin(2*np.pi*(120*x-65*x*x))*np.exp(-x*23)*(1-np.exp(-x*240)))
  n=round(.24*sr);x=np.arange(n)/sr;en=np.sin(np.pi*x/.24)**2
  noise=rng_sfx.normal(0,1,n);sm=np.convolve(noise,np.ones(15)/15,mode='same')
  add(s['start']+.035,.043*sm*en)

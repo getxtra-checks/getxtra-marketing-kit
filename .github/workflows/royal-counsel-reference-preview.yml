@@ -1,4 +1,4 @@
-name: Royal Counsel ChatBox-reference creative preview
+name: Royal Counsel stronger hook Reel V2
 on:
   push:
     branches: [concept/royal-counsel-reference-20270102]
